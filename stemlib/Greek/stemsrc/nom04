@@ -335,7 +335,7 @@
 :no:koufo-n oos_oon stem_acc
 
 :le:kou=fos
-:aj:kou_f os_h_on
+:aj:kouf os_h_on
 
 :le:ko/finos
 :no:kofi^n os_ou masc
@@ -437,6 +437,7 @@
 @ dat sg
 @ pl nom
 :wd:krh=qen irreg_decl3 gen sg epic
+:wd:krhti/ irreg_decl3 neut dat sg ionic
 
 :le:kra=sis
 :no:kra_s is_ews fem attic r_e_i_alpha
@@ -627,6 +628,7 @@
 
 :le:krh/guos
 :aj:krhgu os_on
+:aj:krhgu os_h_on fem
 
 :le:krh/demnon
 :no:krh-demn os_ou neut
@@ -867,7 +869,7 @@
 :no:krot os_ou    masc
 
 :le:krou=ma
-:no:krou_ ma_matos neut
+:no:krou ma_matos neut
 
 :le:kroumatiko/s
 :aj:kroumatik os_h_on suff_acc
@@ -882,10 +884,10 @@
 :no:krouno-xutro-lhrai os_ou masc
 
 :le:krou=sis
-:no:krou_s is_ews fem
+:no:krous is_ews fem
 
 :le:krou=sma
-:no:krou_s ma_matos neut
+:no:krous ma_matos neut
 
 :le:kroustiko/s
 :aj:kroustik os_h_on suff_acc
@@ -1116,6 +1118,7 @@
 :no:*kuane h_hs,fem,pl
 :no:kuane h_hs,fem,pl
 @ gen
+:no:*kuane h_hs fem pl stem_acc late
 
 :le:kuane/mbolos
 :aj:kua^n-embol os_on
@@ -1168,7 +1171,10 @@
 
 :le:kuano/xroos
 :no:kua^no-xr oos_oon stem_acc
-:aj:kuano-xrw s_tos ant_acc
+:aj:kuano-xrw s_tos ant_acc masc fem neut
+:no:kuano-xro s_os masc fem neut epic ant_acc
+:no:kuanoxr ws_wn_long nom acc sg
+:aj:kuanoxrwt os_on late
 
 :le:kuanw/phs
 :no:kua^n-wp hs_es stem_acc    masc
@@ -1453,7 +1459,7 @@
 :no:*ku_ma^to-lhg h_hs stem_acc fem
 
 :le:kumatoplh/c
-:no:ku_ma^to-plh_ c_gos stem_acc masc fem
+:no:ku_ma^to-plh c_gos stem_acc masc fem
 
 :le:kumatwgh/
 :no:ku_ma^t-wg h_hs suff_acc fem
@@ -1614,7 +1620,7 @@
 :aj:ku^no-sparakt os_on
 
 :le:kunou=xos
-:no:kun-ou_x os_ou stem_acc masc
+:no:kun-oux os_ou stem_acc masc
 
 :le:kuno/frwn
 :aj:ku^no-fr wn_on stem_acc
@@ -2338,9 +2344,9 @@
 :no:lampa^di os_ou neut   diminutive
 
 :le:lampadou=xos
-:aj:lampa^d-ou_x os_on stem_acc
+:aj:lampa^d-oux os_on stem_acc
 
-:le:lampa/s1
+:le:lampa/s
 :no:lampa s_dos stem_acc    fem
 
 :le:lampa/s2
@@ -2965,7 +2971,7 @@
 :no:leuko-i+ os_ou neut
 
 :le:leukoku/mwn
-:aj:leu_ko-kum wn_on stem_acc
+:aj:leuko-kum wn_on stem_acc
 
 :le:leuko/linon
 :no:leuko-li^n os_ou neut
@@ -3034,6 +3040,9 @@
 
 :le:leuko/xroos
 :no:leuko-xr oos_oon stem_acc
+:no:leuko-xro s_os masc fem neut epic ant_acc
+:no:leukoxr ws_wn_long nom acc sg
+
 
 :le:leuko/xrws
 :no:leuko-xrw s_tos ant_acc    masc  fem
@@ -3156,6 +3165,7 @@
 :le:lh/ion
 :no:lhi os_ou neut
 :no:lai_ os_ou neut  doric
+:no:la_| os_ou neut doric
 
 :le:lhi/+s
 :no:lh is_idos suff_acc fem
@@ -3200,17 +3210,22 @@
 :le:lh=mma
 :no:lh_m ma_matos neut
 
+:le:*lhmnia/s
+:no:*lamnia s_dos stem_acc fem doric
+:no:*lhmnia s_dos stem_acc fem
+
 :le:*lh/mnios
 :aj:*lhmni os_h_on
+:aj:*la_mni os_h_on
 
 :le:lhmni/skos
 :no:lhmnisk os_ou stem_acc masc
 
-:le:*lhmno/qen
-:wd:*lhmno/qen	adverb
-
 :le:*lh=mnos
 :no:*lh_mn os_ou fem
+:no:*la_mn os_ou fem
+:wd:*lhmno/qen  adverb
+:wd:*lamno/qen  adverb doric
 
 :le:*lh=nai
 :no:*lhn h_hs masc fem  pl
@@ -3530,7 +3545,7 @@
 :aj:li^qor-ri_n os_on
 
 :le:li/qos
-:no:li^q os_ou    masc
+:no:li^q os_ou    masc fem
 
 :le:liqospadh/s
 :no:li^qo-spa^d hs_es suff_acc
@@ -3764,8 +3779,11 @@
 :le:lipo/news
 :aj:li^po-ne ws_wn
 
+:le:lipo/pais
+:aj:lipopai s_dos masc fem neut
+
 :le:lipo/patris
-:no:li^po-patr is_idos fem
+:no:li^po-patr is_idos masc fem neut
 
 :le:lipopa/twr
 :no:li^po-pa^t wr_oros stem_acc    masc  fem
@@ -4007,12 +4025,14 @@
 
 :le:loimo/s
 :no:loim os_ou suff_acc masc
+:aj:loim os_h_on suff_acc rare
 
 :le:loimw/dhs
 :aj:loim-wd hs_es stem_acc
 
 :le:loipo/s
 :aj:loip os_h_on suff_acc
+:aj:loip os_h_on aeolic
 
 :le:loisqh/ios
 :aj:loisqhi os_on
@@ -4972,14 +4992,21 @@
 :le:malaki/a
 :no:ma^la^ki h_hs stem_acc fem
 
+:le:malakismo/s
+:no:malakism os_ou suff_acc masc 
+ 
 :le:malako/geios
 :aj:ma^la^ko-gei os_on
 
 :le:malakognw/mwn
 :aj:ma^la^ko-gnwm wn_on stem_acc
 
+:le:malako/qric
+:no:malako qric_trixos masc fem neut stem_acc
+
 :le:malako/s
 :aj:ma^la^k os_h_on suff_acc
+:aj:ma^la^k os_h_on aeolic
 
 :le:malako/ths
 :no:ma^la^koth s_tos ant_acc fem
@@ -5402,6 +5429,7 @@
 
 :le:ma/xh
 :no:ma^x h_hs fem
+:wd:ma/xhnde adverb
 
 :le:maxh/mwn
 :no:ma^xhm wn_on stem_acc
@@ -5440,7 +5468,7 @@
 :wd:ma/y	adverb
 
 :le:mayau=rai
-:no:may-au_r h_hs stem_acc masc fem  pl
+:no:may-aur h_hs stem_acc fem  pl
 
 :le:mayi/dios
 :aj:mayidi os_on
@@ -5767,7 +5795,7 @@
 :no:mequ^-pi_da c_kos ant_acc    masc  fem
 
 :le:mequplh/c
-:no:mequ-plh_ c_gos stem_acc masc fem
+:no:mequ-plh c_gos stem_acc masc fem
 
 :le:me/qusis
 :no:mequ^s is_ews fem
@@ -5888,10 +5916,9 @@
 
 :le:mela/gxroos
 :no:melagxr oos_oon stem_acc
-
-:le:mela/gxrws
-:no:melag-xrw s_tos ant_acc masc fem
-:wd:mela/g-xroes irreg_adj3 masc fem nom pl
+:no:melag-xrw s_tos ant_acc masc fem neut
+:no:melag-xro s_os masc fem neut epic ant_acc
+:no:melagxr ws_wn_long nom acc sg
 
 :le:me/laqron
 :no:melaqr os_ou,neut
@@ -5974,17 +6001,14 @@
 
 :le:mela/gxroos
 :no:mela^no-xr oos_oon stem_acc
-:wd:mela^no/-xroes irreg_adj3 nom pl masc
-
-:le:melano/xrws
 :no:mela^no-xrw s_tos ant_acc masc fem
+:no:melano-xro s_os masc fem neut epic ant_acc
+:no:melanoxr ws_wn_long nom acc sg
+
 
 :le:melanteixh/s
 :aj:melan-teix hs_es suff_acc
 :aj:melano-teix hs_es suff_acc
-
-:le:mela/nteros
-:aj:melanter os_h_on
 
 :le:melanthri/a
 :no:melanthri h_hs stem_acc fem
@@ -5999,6 +6023,10 @@
 :aj:mel as_aina_an
 :wd:mei/lani irreg_adj3 dat sg epic
 :aj:melain os_h_on fem late
+:aj:melanter os_h_on irreg_comp
+:aj:melantat os_h_on irreg_superl
+:aj:melan os_h_on late suff_accent
+:aj:melainotat os_h_on irreg_superl
 
 :le:me/lasma
 :no:melas ma_matos neut
@@ -6237,7 +6265,8 @@
 :aj:melixr-wd hs_es stem_acc
 
 :le:meli/xrws
-:no:meli-xrw s_tos ant_acc masc fem
+:no:meli-xrw s_tos ant_acc masc fem neut
+:no:meli-xro s_os masc fem neut epic ant_acc
 
 :le:mellei/rhn
 :no:mell-eir hn_enos stem_acc masc
@@ -7200,7 +7229,7 @@
 :aj:mhlo-trof os_on stem_acc
 
 :le:mhlou=xos
-:no:mhl-ou_x os_ou stem_acc masc
+:no:mhl-oux os_ou stem_acc masc
 
 :le:mhlofo/nos
 :aj:mhlo-fon os_on stem_acc
@@ -7505,7 +7534,7 @@
 :aj:mi_kr-aiti os_on
 
 :le:mikrau=lac
-:no:mi_kr-au_la c_kos ant_acc    masc  fem
+:no:mi_kr-aula c_kos ant_acc    masc  fem
 
 :le:mikre/mporos
 :no:mi_kr-empor os_ou masc
@@ -7573,6 +7602,7 @@
 :le:*mi/lhtos
 :no:*mi_lht os_ou fem
 :no:*millat os_ou fem aeolic
+:no:*milat os_ou fem doric
 
 :le:milia/rion
 :no:miliari os_ou neut
@@ -7930,9 +7960,10 @@
 :aj:mi^t-wd hs_es stem_acc
 
 :le:mna=
-:no:mn ah_ahs,fem  	suff_acc
-@ nom pl
-@ nom sg ionic end:e/a
+#:no:mn ah_ahs,fem  	suff_acc
+#@ nom pl
+#@ nom sg ionic end:e/a
+:no:mn eh_ehs fem contr ionic
 
 :le:mnaai=os
 :aj:mna_ai_ os_h_on stem_acc
@@ -7975,6 +8006,7 @@
 
 :le:mnhmo/sunon
 :no:mnhmosun os_ou neut
+:no:mna_mosun os_ou neut
 
 :le:mnh/mwn
 :aj:mnhm wn_on masc fem
@@ -8243,11 +8275,12 @@
 :aj:mouno-kelh s_tos,masc ionic	ant_acc
 
 :le:mono/kerws
-:aj:mono-ker w^s_w^n masc fem neut
+:aj:mono-ker ws_wn masc fem neut
 :aj:monokerw s_tos masc fem neut
 :aj:monokerat os_on masc fem neut
-:aj:monoker os_on pl late neut
-:aj:mounoker os_on pl poetic
+:aj:monoker os_on late 
+:aj:mounoker os_on  poetic
+:aj:mouno-ker ws_wn masc fem neut
 :no:monokerw^ s_tos masc
 
 :le:mono/klautos
@@ -8452,6 +8485,7 @@
 
 :le:morfh/eis
 :aj:morf heis_hessa suff_acc
+:aj:morfa_ eis_essa stem_acc doric
 
 :le:mo/rfnos
 :no:morfn os_ou masc
@@ -8497,10 +8531,10 @@
 :wd:mouna/c	adverb
 
 :le:*mounixi/a
-:no:*mouni^xi h_hs stem_acc fem
+:no:*mouni^xi h_hs stem_acc fem sg
 :no:*mounixi os_ou neut
 :wd:*mounixi/a_si	adverb
-:no:*mounu^xi h_hs stem_acc fem
+:no:*mounu^xi h_hs stem_acc fem sg
 :no:*mounuxi os_ou neut
 :wd:*mounuxi/a_si	adverb
 :wd:*mounixi/aze adverb
@@ -8513,7 +8547,7 @@
 :no:*mouni^xiw n_nos stem_acc masc
 
 :le:*mou=sai
-:no:mou_s a_hs fem
+:no:mous a_hs fem
 :no:*mous a_hs fem
 :no:mws a_hs fem doric
 :no:mois a_hs fem aeolic
@@ -8531,8 +8565,10 @@
 :no:mois-a_get hs_ou stem_acc masc  doric
 
 :le:*mousei=on
-:no:*mousei_ os_ou stem_acc neut
-:no:mousei_ os_ou stem_acc neut
+:no:*mousei os_ou stem_acc neut
+:no:mousei os_ou stem_acc neut
+:no:*moush=i os_ou neut
+#adscript
 
 :le:*mou/seios
 :aj:*mousei os_on
@@ -8649,6 +8685,7 @@
 
 :le:muelo/s
 :no:muel os_ou suff_acc masc
+:no:muel os_ou aeolic masc
 
 :le:mu/qeuma
 :no:muqeu ma_matos neut
@@ -8900,6 +8937,7 @@
 
 :le:mu/rmhc
 :no:murmh c_kos masc
+:no:murma_ c_kos masc doric
 
 :le:muro/eis
 :aj:mu^ro eis_essa stem_acc
@@ -9024,17 +9062,14 @@
 :le:muxmo/s
 :no:muxm os_ou suff_acc masc
 
-:le:muxo/qen
-:wd:mu^xo/qen adverb
-
 :le:muxoi/tatos
 :aj:mu^xoitat os_h_on   irreg_superl
 
-:le:muxo/nde
-:wd:mu^xo/nde adverb
-
 :le:muxo/s
 :no:mu^x os_ou suff_acc masc
+:no:mux os_ou aeolic
+:wd:mu^xo/nde adverb
+:wd:mu^xo/qen adverb
 
 :le:muxw/dhs
 :aj:mu^x-wd hs_es stem_acc
@@ -9129,6 +9164,7 @@
 
 :le:*naciourgh/s
 :aj:*naci-ourg hs_es suff_acc
+:aj:naci-ourg hs_es suff_acc
 
 :le:*na/cos
 :no:*nac os_ou fem
@@ -9239,8 +9275,8 @@
 :no:na^u-krat wr_oros stem_acc masc fem
 
 :le:nau=los
-:no:nau_l os_ou masc
-:no:nau_l os_ou neut
+:no:naul os_ou masc
+:no:naul os_ou neut
 
 :le:nau/loxos
 :aj:nau-lox os_on
@@ -9303,7 +9339,8 @@
 :aj:nhusi^-pera_t os_on
 
 :le:nausi/pompos
-:aj:nausi^-pomp os_on
+:aj:nausi^-pomp os_on suff_acc
+#following Diggle
 
 :le:nausi/poros
 :aj:nausi^-por os_on
@@ -9630,6 +9667,7 @@
 :le:nemeshto/s
 :aj:nemesht os_h_on suff_acc
 :aj:nemessht os_h_on suff_acc   poetic
+:aj:nemessa_t os_h_on suff_acc  doric  poetic
 
 :le:ne/mesis
 :no:nemes is_ews fem
@@ -9658,6 +9696,7 @@
 
 :le:neogilo/s
 :aj:neo-gi_l os_h_on suff_acc
+:aj:neo-gill os_h_on suff_acc
 
 :le:neogno/s
 :aj:neogn os_on suff_acc
@@ -9848,6 +9887,7 @@
 :no:neossi h_hs suff_acc fem
 :no:neotti h_hs suff_acc fem  attic
 :no:nossi a_hs suff_acc fem
+:no:nossi h_hs fem ionic rare
 
 :le:neo/ssion
 :no:neossi os_ou neut  diminutive
@@ -9866,6 +9906,7 @@
 :le:neosso/s
 :no:neoss os_ou suff_acc masc
 :no:neott os_ou suff_acc masc  attic
+:no:noss os_ou suff_acc masc
 
 :le:neo/strofos
 :aj:neo-strof os_on
@@ -9947,7 +9988,7 @@
 :no:nert os_ou masc
 
 :le:neu=ma
-:no:neu_ ma_matos neut
+:no:neu ma_matos neut
 
 :le:neura/
 :no:neur h_hs suff_acc fem
@@ -9964,7 +10005,7 @@
 :aj:neuro-la^l os_on stem_acc
 
 :le:neu=ron
-:no:neu_r os_ou neut
+:no:neur os_ou neut
 
 :le:neuroplekh/s
 :aj:neuro-plek hs_es suff_acc
@@ -11227,7 +11268,9 @@
 :wd:a(/_de demonstr  nom fem sg aeolic doric 
 :wd:to/de demonstr  neut nom voc acc sg 
 :wd:oi(/de demonstr  nom masc pl 
+:wd:oi)/de demonstr  nom masc pl ionic rare
 :wd:ai(/de demonstr  nom fem pl 
+:wd:ai)/de demonstr  nom fem pl ionic rare
 :wd:ta/de demonstr  nom neut pl 
 :wd:toi/de demonstr  nom pl masc epic
 :wd:tai/de demonstr  nom pl fem epic
@@ -11357,12 +11400,21 @@
 :wd:o)gdoh/konta  numeral
 :wd:o)gdw/konta  numeral epic ionic doric
 
+:le:o)gdohkontae/n
+:wd:o)gdohkontae/n  numeral
+
+:le:o)gdohkontae/c
+:wd:o)gdohkontae/c  numeral
+
+
 :le:o)gdohkontate/ssares
 :no:o)gdohkonta-tessa r_ros pl
 
 :le:o)gdohkontou/ths
 :aj:o)gdohkont-out hs_es stem_acc
 :aj:o)gdwkonta-et hs_es stem_acc
+:aj:o)gdohkonta-et hs_es stem_acc
+:aj:o)gdohkonta-et hs_es suff_acc late
 
 :le:o)gdohkosto/s
 :aj:o)gdohkost os_h_on suff_acc
@@ -11529,6 +11581,10 @@
 :le:o(/qen
 :wd:o(/qen  adverb
 :wd:o(/qenper  adverb
+:wd:o(qendhpotou=n adverb
+:wd:o(qendh/ adverb
+:wd:o(qendh/pote adverb
+:wd:o(qenou=n adverb
 
 :le:o(/qi
 :wd:o(/qi^ adverb
@@ -11546,6 +11602,9 @@
 
 :le:o(qou/neka
 :wd:o(q-ou/neka conj
+:wd:o(q-ou/neken conj
+:wd:o)teu/neken conj ionic
+:wd:o)teu/neka conj ionic
 
 :le:o)/qric
 :no:o) qric_trixos masc fem
@@ -11565,10 +11624,6 @@
 :le:oi)/ac
 :no:oi)a_ c_kos   masc
 :no:oi)h c_kos   masc epic ionic
-
-:le:oi)a/ths
-:no:oi)a_t hs_ou stem_acc masc
-:no:oi)a_t is_idos stem_acc fem
 
 :le:oi)/dhma
 :no:oi)dh ma_matos neut
@@ -11834,8 +11889,8 @@
 :le:oi)ktirmo/s
 :no:oi)ktirm os_ou suff_acc masc
 
-:le:oi)ktirmwn
-:no:oi)ktirm wn_onos masc
+:le:oi)kti/rmwn
+:no:oi)ktirm wn_on  stem_acc
 
 :le:oi)/ktisma
 :no:oi)ktis ma_matos neut
@@ -11951,7 +12006,7 @@
 :aj:oi)no-plhq hs_es suff_acc
 
 :le:oi)noplh/c
-:no:oi)no-plh_ c_gos stem_acc masc fem
+:no:oi)no-plh c_gos stem_acc masc fem
 
 :le:oi)nopoth/r
 :no:oi)no-poth r_ros stem_acc masc
@@ -11964,7 +12019,7 @@
 :aj:oi)no-trof os_on stem_acc
 
 :le:oi)nou=tta
-:no:oi)nou_tt a_hs stem_acc fem
+:no:oi)noutt a_hs stem_acc fem
 
 :le:oi)nofagi/a
 :no:oi)no-fa^gi h_hs stem_acc fem
@@ -12067,40 +12122,79 @@
 @ ionic
 #:le:oi(osdh/pote
 :aj:oi) os_h_on aeolic
-:wd:oi(os-dh/pote os_h_on masc nom sg
-:wd:oi(on-dh/pote os_h_on masc acc sg 
-:wd:oi(on-dh/pote os_h_on neut nom acc sg
-:wd:oi(w|-dh/pote os_h_on masc neut dat sg
-:wd:oi(ou-dh/pote os_h_on masc neut gen sg
-:wd:oi(as-dh/pote os_h_on fem acc pl
-:wd:oi(as-dh/pote os_h_on fem gen sg
-:wd:oi(an-dh/pote os_h_on fem acc sg
-:wd:oi(ou-dh/ os_h_on masc neut gen sg
-:wd:oi(ou-dh/pote os_h_on masc neut gen sg
-:wd:oi(ou-dh/tinos os_h_on masc neut gen sg
-:wd:oi(as-dhpotou=n os_h_on fem gen sg
-:wd:oi(as-dhpotou=n os_h_on fem acc pl
-:wd:oi(ou-dhpotou=n os_h_on masc neut gen sg
-:wd:oi(ou-ou=n os_h_on masc neut gen sg
-:wd:oi(ous-dh/pote os_h_on masc acc pl
-:wd:oi(ous-dh/tinas os_h_on masc acc pl
-:wd:oi(wn-dh/pote os_h_on masc fem neut gen pl
-:wd:oi(wn-dh/ os_h_on masc fem neut gen pl
-:wd:oi(wn-dh/tinwn os_h_on masc fem neut gen pl
-:wd:oi(wn-dhpotou=n os_h_on masc fem neut gen pl
-:wd:oi(on-ou=n os_h_on masc acc sg
-:wd:oi(on-ou=n os_h_on neut nom acc sg
-:wd:oi(as-ou=n os_h_on fem gen sg
-:wd:oi(as-ou=n os_h_on fem acc pl
-:wd:oi(an-ou=n os_h_on fem acc sg
-:wd:oi(os-ou=n os_h_on masc nom sg
-:wd:oi(as-pot-ou=n os_h_on fem gen sg
-:wd:oi(as-pot-ou=n os_h_on fem acc pl
-:wd:oi(w|-pot-ou=n os_h_on masc neut dat sg
-:wd:oi(as-dh-pot-ou=n os_h_on fem gen sg
-:wd:oi(as-dh-pot-ou=n os_h_on fem acc pl
-:wd:oi(ais-ou=n os_h_on fem dat pl
+:wd:oi(os-dh/pote relative masc nom sg
+:wd:oi(on-dh/pote relative masc acc sg 
+:wd:oi(on-dh/pote relative  neut nom acc sg
+:wd:oi(w|-dh/pote relative masc neut dat sg
+:wd:oi(ou-dh/pote relative masc neut gen sg
+:wd:oi(as-dh/pote relative fem acc pl
+:wd:oi(as-dh/pote relative fem gen sg
+:wd:oi(an-dh/pote relative fem acc sg
+:wd:oi(ou-dh/ relative masc neut gen sg
+:wd:oi(ou-dh/pote relative masc neut gen sg
+:wd:oi(ou-dh/tinos relative masc neut gen sg
+:wd:oi(as-dhpotou=n relative fem gen sg
+:wd:oi(as-dhpotou=n relative fem acc pl
+:wd:oi(ou-dhpotou=n relative masc neut gen sg
+:wd:oi(ou-ou=n relative masc neut gen sg
+:wd:oi(ous-dh/pote relative masc acc pl
+
+:wd:oi(adh/pote relative neut nom acc pl
+:wd:oi(adh/pote relative fem nom sg
+:wd:oi(a|dh/pote relative fem dat sg
+:wd:oi(aidh/pote relative fem nom pl
+:wd:oi(aisdh/pote relative fem dat pl
+:wd:oi(anoundh/pote relative fem acc sg
+:wd:oi(oisdh/pote relative masc neut dat pl
+
+
+:wd:oi(ous-dh/tinas relative masc acc pl
+:wd:oi(wn-dh/pote relative masc fem neut gen pl
+:wd:oi(wn-dh/ relative masc fem neut gen pl
+:wd:oi(wn-dh/tinwn relative  masc fem neut gen pl
+:wd:oi(wn-dhpotou=n relative masc fem neut gen pl
+:wd:oi(on-ou=n relative masc acc sg
+:wd:oi(on-ou=n relative neut nom acc sg
+:wd:oi(as-ou=n relative fem gen sg
+:wd:oi(as-ou=n relative fem acc pl
+:wd:oi(an-ou=n relative fem acc sg
+:wd:oi(os-ou=n relative masc nom sg
+:wd:oi(as-pot-ou=n relative fem gen sg
+:wd:oi(as-pot-ou=n relative fem acc pl
+:wd:oi(w|-pot-ou=n relative masc neut dat sg
+:wd:oi(as-dh-pot-ou=n relative fem gen sg
+:wd:oi(as-dh-pot-ou=n relative fem acc pl
+:wd:oi(ais-ou=n relative fem dat pl
 :wd:oi(ws-dh/pote adverb
+:wd:oi(adhpotou=n relative fem nom sg
+:wd:oi(adhpotou=n relative neut nom acc pl
+:wd:oi(a|dhpotou=n relative fem dat sg
+:wd:oi(aidhpotou=n relative fem nom pl
+:wd:oi(andhpotou=n relative fem acc sg
+:wd:oi(oisdhpotou=n relative masc neut dat pl
+:wd:oi(ondhpotou=n relative masc acc sg
+:wd:oi(ondhpotou=n relative neut nom acc sg
+:wd:oi(ondh/ti relative neut nom acc sg
+:wd:oi(osdhpotou=n relative masc nom sg
+:wd:oi(w|dhpotou=n relative masc neut dat sg
+:wd:oi(widhpotou=n relative masc neut dat sg
+
+:wd:oi(adh/tina relative neut nom acc pl
+:wd:oi(a|dh/tini relative fem dat sg
+:wd:oi(adh/tis relative fem nom sg
+:wd:oi(adhtisou=n relative fem nom sg
+:wd:oi(aidh/tines relative fem nom pl
+:wd:oi(aisdh/tisi relative fem dat pl
+:wd:oi(aisdh/ relative fem dat pl
+:wd:oi(andh/tina relative fem acc sg
+:wd:oi(asdh/tinas relative fem acc pl
+:wd:oi(asdh/tinos relative fem gen sg
+:wd:oi(oisdh/tisi relative masc neut dat pl
+:wd:oi(oisdh/ relative masc neut dat pl
+:wd:oi(oisdh/tisin relative masc neut dat pl
+:wd:oi(ondh/tina relative masc acc sg
+:wd:oi(w|dh/tini relative masc neut dat sg
+
 
 
 :le:oi)oxi/twn
@@ -12159,7 +12253,7 @@
 :aj:oi)_stro-dinht os_on
 
 :le:oi)stroplh/c
-:no:oi)stro-plh_ c_gos stem_acc masc fem
+:no:oi)stro-plh c_gos stem_acc masc fem
 
 :le:oi)=stros
 :no:oi)_str os_ou masc
@@ -12411,7 +12505,7 @@
 :aj:o)li^garxik os_h_on suff_acc
 
 :le:o)ligau=lac
-:no:o)li^g-au_la c_kos ant_acc    masc  fem
+:no:o)li^g-aula c_kos ant_acc    masc  fem
 
 :le:o)ligaxo/qen
 :wd:o)li^ga^xo/qen	adverb
@@ -12572,6 +12666,7 @@
 :aj:o)l oeis_oessa suff_acc
 :aj:o)lwi+ os_h_on
 :aj:o)lo os_h_on aeolic
+:wd:o)le/ os_h_on masc voc sg aeolic
 
 :le:o)loo/frwn
 :aj:o)loo-fr wn_on stem_acc
@@ -12582,9 +12677,12 @@
 :le:o)lo/s
 :no:o)l os_ou suff_acc masc
 
-:le:o(/loc
+:le:o(/los
 :aj:o(l os_h_on
 :aj:ou)_l os_h_on   ionic
+:aj:o)l os_h_on aeolic
+:wd:ou)do/lws adverb late
+:wd:ou)do/lou adverb late
 
 :le:o(losfu/rhtos
 :aj:o(lo-sfu_rht os_on
@@ -12598,6 +12696,9 @@
 
 :le:o(lo/sxoinos
 :no:o(lo-sxoin os_ou masc
+
+:le:o)lofuggw/n
+:no:o)lofugg wn_onos suff_acc fem
 
 :le:o)lofugdw/n
 :no:o)lofugd wn_onos suff_acc fem
@@ -12720,8 +12821,8 @@
 :no:o(m-asp is_idos masc fem
 
 :le:o(mau=lac
-:no:o(m-au_la c_kos ant_acc masc
-:no:o(m-w_la c_kos   doric  masc  fem 	ant_acc
+:no:o(m-aula c_kos ant_acc masc
+:no:o(m-wla c_kos   doric  masc  fem 	ant_acc
 
 :le:o(mauli/a
 :no:o(mauli h_hs stem_acc fem
@@ -12946,6 +13047,7 @@
 :aj:o(moi os_on stem_acc  
 :aj:o(moii+ os_h_on   epic
 :aj:o(moii+ os_on   epic
+:wd:o)moi/ws adverb ionic rare
 
 :le:o(moiote/leutos
 :aj:o(moio-teleut os_on
@@ -13348,6 +13450,7 @@
 
 :le:o)ci/nhs
 :no:o)ci^n hs_ou stem_acc masc
+:no:o)cin os_h_on late
 
 :le:o)ci/s
 :no:o)c is_idos suff_acc fem
@@ -13436,12 +13539,14 @@
 
 :le:o)cu/prw|ros
 :aj:o)cu-prw|r os_on
+:aj:o)cu-prwr os_on late
 
 :le:o)cu/pteros
 :aj:o)cu-pter os_on
 
 :le:o)cureph/s
 :aj:o)cu^-rep hs_es suff_acc
+:aj:o)currep hs_es suff_acc
 
 :le:o)cu/rropos
 :aj:o)cur-rop os_on
@@ -13521,14 +13626,18 @@
 :wd:o(/pph	adverb epic
 :wd:o(/pph|	adverb epic
 :wd:o(ph|dh/	adverb
+:wd:o(phdh/  adverb
 :wd:o(ph|ou=n adverb
 :wd:o(ph|per adverb
 :wd:o(ph|tioun adverb
 :wd:o)/ppa adverb aeolic
 :wd:o)/ppa| adverb aeolic
+:wd:o(phdh/pote adverb
+:wd:o(ph|dh/pote adverb
 
 :le:o(phni/ka
 :wd:o(phni/ka^	adverb
+:wd:o(pa_ni/ka^  adverb
 
 :le:o)pi/as
 :no:o)pi hs_ou,stem_acc,masc
@@ -13602,6 +13711,7 @@
 
 :le:o(plh/
 :no:o(pl h_hs,suff_acc,fem
+:no:o)pl h_hs,suff_acc,fem ionic rare
 
 :le:*(/oplhtes
 :no:*(oplh s_tos,masc,pl
@@ -13669,6 +13779,8 @@
 :wd:o(ppo/qen	adverb epic
 :wd:o(ko/qen	adverb ionic
 :wd:o(poqenou=n	adverb
+:wd:o(poqendhpotou=n adverb
+:wd:o(poqendh/ adverb
 
 :le:o(po/qi
 :wd:o(po/qi^	adverb
@@ -13687,24 +13799,64 @@
 :aj:o(poi_ os_h_on stem_acc
 :aj:o(ppoi_ os_h_on stem_acc   epic
 :aj:o(koi_ os_h_on stem_acc   ionic
-:wd:o(poiosou=n	os_h_on masc nom sg
-:wd:o(poionou=n os_h_on masc acc sg
-:wd:o(poioustinasou=n os_h_on acc pl 
-:wd:o(poiandh/pote os_h_on fem acc sg
-:wd:o(poiasdh/pote os_h_on fem gen sg
-:wd:o(poiasdh/pote os_h_on fem acc pl
-:wd:o(poiousdh/pote os_h_on masc acc pl
-:wd:o(poiw|dh/pote os_h_on dat sg masc neut
-:wd:o(poiaisou=n os_h_on dat pl fem
-:wd:o(poiaou=n os_h_on nom sg fem
-:wd:o(poiaou=n os_h_on nom acc pl neut
-:wd:o(poia|ou=n os_h_on dat sg fem
-:wd:o(poianou=n os_h_on acc sg fem
-:wd:o(poiasou=n os_h_on gen fem sg 
-:wd:o(poiasou=n os_h_on acc fem pl 
-:wd:o(poiouou=n os_h_on gen masc sg 
-:wd:o(poiw|ou=n os_h_on dat masc neut sg
-:wd:o(poiwnou=n os_h_on masc fem neut gen pl
+:wd:o(poiosou=n	relative masc nom sg
+:wd:o(poionou=n relative masc acc sg
+:wd:o(poioustinasou=n relative masc acc pl 
+:wd:o(poiandh/pote relative fem acc sg
+:wd:o(poianpotou=n relative fem acc sg
+:wd:o(poiasdh/pote relative fem gen sg
+:wd:o(poiasdh/pote relative fem acc pl
+:wd:o(poiousdh/pote relative masc acc pl
+:wd:o(poiw|dh/pote relative dat sg masc neut
+:wd:o(poiadh/pote relative fem nom sg
+:wd:o(poia|dh/pote relative fem dat sg
+:wd:o(poia|potou=n relative fem dat sg
+:wd:o(poiondh/pote relative masc acc sg
+:wd:o(poiondh/pote relative neut nom acc sg
+:wd:o(poioudh/pote relative masc neut gen sg
+:wd:o(poiwndh/pote relative masc fem neut gen pl
+:wd:o(poiwsdh/pote adverb
+
+:wd:o(poiaisou=n relative  dat pl fem
+:wd:o(poiaou=n relative  nom sg fem
+:wd:o(poiaou=n relative  nom acc pl neut
+:wd:o(poia|ou=n relative dat sg fem
+:wd:o(poianou=n relative acc sg fem
+:wd:o(poiasou=n relative gen fem sg 
+:wd:o(poiaiou=n relative nom fem pl
+:wd:o(poiasou=n relative  acc fem pl 
+:wd:o(poiouou=n relative  gen masc neut sg
+:wd:o(poioisou=n relative  dat pl masc neut
+:wd:o(poiw|ou=n relative  dat masc neut sg
+:wd:o(poioiou=n relative  nom pl masc
+:wd:o(poioisou=n relative  dat pl masc neut
+:wd:o(poiousou=n relative  acc pl masc 
+:wd:o(poiwnou=n relative  masc fem neut gen pl
+:wd:o(poia|dhpotou=n relative  fem dat sg
+:wd:o(poiaidhpotou=n relative  fem nom pl
+:wd:o(poiandhpotou=n relative  fem acc sg
+:wd:o(poiasdhpotou=n relative  fem gen  sg
+:wd:o(poiasdhpotou=n relative  fem acc pl
+:wd:o(poioudhpotou=n relative  masc neut gen sg
+:wd:o(poiw|dhpotou=n relative  masc neut dat sg
+:wd:o(poiwndhpotou=n relative  masc fem neut gen pl
+:wd:o(poiw|potou=n relative  masc neut dat sg
+:wd:o(poiwnpotou=n relative  masc fem neut gen pl
+
+:wd:o(poiandh/ relative fem acc sg
+:wd:o(poiasdh/ relative fem acc pl
+:wd:o(poiasdh/ relative fem acc pl
+:wd:o(poiondh/ relative neut nom acc sg
+:wd:o(poiondh/ relative masc acc sg
+
+:wd:o(poiaidh/tines relative fem nom pl
+:wd:o(poiaisdh/tisin relative fem dat pl
+:wd:o(poiandh/tina relative fem acc sg
+:wd:o(poiasdh/tinas relative fem acc pl
+:wd:o(poiasdh/tinos relative fem gen sg
+:wd:o(poiondh/tina relative masc acc sg
+:wd:o(poioudh/tinos relative masc neut gen sg
+:wd:o(poiwndh/tinwn relative masc fem neut gen pl
 
 
 :le:o)po/s
@@ -13714,6 +13866,7 @@
 :wd:o(posa/^ki^s	adverb
 :wd:o(possa/^ki^n  aeolic      adverb
 :wd:o(ppossa/^ki^n  aeolic      adverb
+:wd:o)ppo/ssa^ki^n  aeolic      adverb
 
 :le:o(posa/pous
 :aj:o(posa pous_podos stem_acc
@@ -13727,7 +13880,9 @@
 
 :le:o(po/sos
 :aj:o(pos os_h_on stem_acc
+:aj:o)pos os_h_on aeolic
 :aj:o(kos os_h_on stem_acc   ionic
+:aj:o)kos os_h_on stem_acc ionic rare
 :aj:o(ppos os_h_on stem_acc   epic
 :aj:o(poss os_h_on stem_acc   epic
 :wd:o(posoiou=n os_h_on nom pl masc
@@ -13754,6 +13909,7 @@
 :le:o(po/tan
 :wd:o(po/ta^n	adverb
 :wd:o(ko/ta^n	adverb ionic
+:wd:o(ppo/ta^n   adverb poetic
 
 :le:o(po/te
 :wd:o(po/te	adverb
@@ -13761,6 +13917,8 @@
 :wd:o(ppo/te	adverb epic
 :wd:o(ppo/te	adverb epic
 :wd:o)/ppota    adverb aeolic
+:wd:o(po/ka     adverb doric
+:wd:o(ppo/ka     adverb doric
 
 :le:o(po/teros
 :aj:o(poter os_h_on
@@ -13773,6 +13931,7 @@
 :wd:o(poteronou=n os_h_on masc acc sg
 :wd:o(poteroiou=n os_h_on nom pl masc
 :wd:o(poteroisou=n os_h_on dat pl masc neut
+:aj:ou)dopoter os_h_on
 
 :le:o(pote/rwqe
 :wd:o(pote/rwqe	adverb
@@ -13783,13 +13942,18 @@
 
 :le:o(pote/rwse
 :wd:o(pote/rwse	adverb
+:wd:ou)dopote/rwse adverb
 
 :le:o(/pou
 :wd:o(/pou adverb
 :wd:o(/kou adverb ionic
+:wd:o)/kou adverb ionic rare
+:wd:o)/kouper adverb ionic rare
 :wd:o(pouou=n adverb
+:wd:o(poudhpotou=n adverb
 :wd:o(/pouge adverb
 :wd:o(/pouper adverb
+:wd:o(poudh/ adverb
 :wd:o(poudh/pote adverb
 :wd:o(pou= adverb late
 :wd:o(pou/ adverb late
@@ -13841,15 +14005,22 @@
 :wd:o(/ppws conj epic
 :wd:o)/ppws conj aeolic 
 :wd:o(/kws conj ionic
+:wd:o)/kws conj ionic rare
+:wd:o)/kwsper conj ionic rare
+:wd:o)/pws conj ionic rare
 :wd:o(pwsdh/pote adverb
+:wd:o(pwsoundh/pote adverb
+:wd:o(pwsdhpotou=n adverb
 :wd:o(pwsdh/ adverb
 :wd:o(pw/spote adverb
 :wd:o(pwspoteou=n adverb
 :wd:o(pwspotou=n adverb
 
 :le:o(pwsou=n
-:wd:o(pwsou=n conj
-:wd:o(pwstiou=n conj
+:wd:o(pwsou=n adverb
+:wd:o(pwstiou=n adverb
+:wd:ou)dopwstiou=n adverb
+:wd:ou)dopwsou=n adverb
 
 :le:o(/rama
 :no:o(ra_ ma_matos neut
@@ -14181,7 +14352,7 @@
 :no:o(rk os_ou masc
 
 :le:o(rkou=ros
-:no:o(rk-ou_r os_ou stem_acc masc
+:no:o(rk-our os_ou stem_acc masc
 
 :le:o(/rkwma
 :no:o(rkw ma_matos neut
@@ -14521,13 +14692,14 @@
 
 :le:o(/s
 :wd:o(/ rel_pron neut nom voc acc sg
+:wd:o)/ rel_pron neut nom voc acc sg aeolic
 :wd:o(ou= rel_pron gen sg masc neut epic
 :wd:o(/ou rel_pron gen sg masc neut epic
 :wd:e(ou= rel_pron gen sg masc neut epic
 :wd:e(h=s rel_pron gen sg fem epic
 :wd:e(oi= rel_pron dat sg masc neut epic
-:wd:o(/nde adverb acc sg masc epic
 :wd:o(/s   relative masc nom sg
+:wd:o)/s   relative masc nom sg aeolic
 :wd:h(/   relative fem nom sg attic homeric ionic
 :wd:a(_/   relative fem nom sg doric aeolic
 :wd:ou(=   relative masc/neut gen sg
@@ -14550,12 +14722,11 @@
 :wd:a(_/   relative fem acc dual
 :wd:oi(/   relative masc nom pl
 :wd:ai(/   relative fem nom pl
-:wd:a(/   relative neut nom pl
-:wd:w(=n   relative masc/neut gen pl
+:wd:a(/   relative neut nom acc pl
+:wd:w(=n   relative masc/fem/neut gen pl
 :wd:e(/wn   relative masc/fem gen pl ionic
 :wd:a(=n   relative masc/fem gen pl doric
 :wd:a(/wn   relative masc/fem gen pl homeric doric
-:wd:w(=n   relative fem gen pl
 :wd:oi(=s   relative masc/neut dat pl
 :wd:oi(=si   relative masc/neut dat pl homeric ionic aeolic
 :wd:oi(=sin   relative masc/neut dat pl homeric ionic aeolic nu_movable
@@ -14565,18 +14736,46 @@
 :wd:h(=|sin   relative fem dat pl homeric ionic nu_movable
 :wd:h(=|si   relative fem dat pl homeric ionic
 :wd:ou(/s   relative masc acc pl
+:wd:ou)/s   relative masc acc pl ionic rare
 :wd:w(/s   relative masc acc pl doric
-:wd:a(_/s   relative fem acc pl
-:wd:a(/   relative neut acc pl
+:wd:a(/_s   relative fem acc pl
+:wd:a)/_s   relative fem acc pl ionic 
+:wd:a)/   relative neut nom acc pl ionic rare
+
+:wd:o(dh/pote relative neut nom acc pl
+:wd:a(dh/pote relative neut nom acc pl
+:wd:a(sdh/pote relative fem acc pl
+:wd:h(sdh/pote relative fem gen sg
+:wd:h(|dh/pote relative fem dat sg
+:wd:h(ndh/pote relative fem acc sg
+:wd:o(ndh/pote relative masc acc sg
+:wd:ou(dh/pote relative masc neut gen sg
+:wd:w(|dh/pote relative masc neut dat sg
+:wd:w(ndh/pote relative masc fem neut gen pl
+
+:wd:ai(sdhpotou=n relative fem dat pl
+:wd:a(sdhpotou=n relative fem acc pl
+:wd:h(ndhpotou=n relative fem acc sg
+:wd:h(sdhpotou=n relative fem gen sg
+:wd:o(dhpotou=n relative neut nom acc sg
+:wd:oi(sdhpotou=n relative masc neut dat pl
+:wd:o(ndhpotou=n relative masc acc sg
+:wd:ou(dhpotou=n relative masc neut gen sg
+:wd:w(ndhpotou=n relative masc fem neut gen pl
+
+#would be nice to call these indefinites..
 
 :le:o(/s2
 :no:( os_h_on suff_acc
 :no:v os_h_on aeolic
+:wd:o(/nde adverb acc sg masc epic
 
 :le:o(sa/kis
 :wd:o(sa/^kis  adverb
 :wd:o(ssa/^ki  adverb epic
 :wd:o(ssa/^kis adverb poetic
+:wd:o(sakisdh/pote adverb
+:wd:o(sakisou=n adverb 
 
 :le:o(saxh=
 :wd:o(sa^xh=   adverb
@@ -14602,20 +14801,50 @@
 :no:o)dm h_hs suff_acc fem
 
 :le:o(/sos
-:wd:o(son-ou=n	os_h_on neut nom acc sg
-:wd:o(son-w=n	os_h_on neut nom acc sg ionic
-:wd:o(son-ou=n  os_h_on masc acc sg
-:wd:o(son-w=n   os_h_on masc acc sg ionic
-:wd:o(sosou=n	os_h_on masc nom sg
-:wd:o(swndh/pote  os_h_on masc fem neut gen pl
-:wd:o(sasdh/pote  os_h_on fem acc pl
+:wd:o(son-ou=n	relative neut nom acc sg
+:wd:o(son-w=n	relative  neut nom acc sg ionic
+:wd:o(son-ou=n  relative  masc acc sg
+:wd:o(son-w=n  relative masc acc sg ionic
+:wd:o(sosou=n	relative masc nom sg
+:wd:o(sw|ou=n   relative masc neut dat sg
+:wd:o(swnou=n   relative masc fem neut gen pl
+:wd:o(swndh/pote  relative masc fem neut gen pl
+:wd:o(sasdh/pote  relative fem acc pl
+:wd:o(sadh/pote relative neut nom acc pl
+:wd:o(saidh/pote relative fem nom pl
+:wd:o(sandh/pote relative fem acc sg doric
+:wd:o(sh|dh/pote relative fem dat sg
+:wd:o(shndh/pote relative fem acc sg
+:wd:o(soidh/pote relative masc nom pl
+:wd:o(sondh/pote relative masc acc sg
+:wd:o(sondh/pote relative neut nom acc sg
+:wd:o(sosdh/pote relative masc nom sg
+:wd:o(soudh/pote relative masc neut gen sg
+:wd:o(sousdh/pote relative masc acc pl
+
+:wd:o(sadhpotou=n relative  neut nom acc pl
+:wd:o(saidhpotou=n relative fem nom pl
+:wd:o(soidhpotou=n relative  masc nom pl
+:wd:o(soisdhpotou=n relative  masc neut dat pl
+:wd:o(sondhpotou=n relative  masc acc sg
+:wd:o(sondhpotou=n relative neut nom acc sg
+:wd:o(sousdhpotou=n relative masc acc pl
+
+:wd:o(saidh/ relative fem nom pl
+:wd:o(saisdh/ relative fem dat pl
+:wd:o(shdh/ relative fem nom sg
+:wd:o(swndh/ relative masc fem neut gen pl
+
+:wd:o(shndh/tina relative fem acc sg
+:wd:o(sousdh/tinas relative masc acc pl
+
 
 :le:o(/sos
-:aj:o(s os_h_on
-:aj:o(ss os_h_on   epic
+:aj:o(s os_h_on 
+:aj:o(ss os_h_on    epic
 :wd:o(sonou/ conj
 :aj:o)ss os_h_on  aeolic
-:aj:o)s os_h_on  aeolic
+:aj:o)s os_h_on  aeolic 
 
 :le:o)/sprion
 :no:o)spri os_ou neut
@@ -14651,12 +14880,14 @@
 #:wd:o)steo/fi os_ou neut dat pl epic
 #:wd:o)steo/fin os_ou neut dat pl epic
 :no:o)sti os_ou aeolic 
+:no:o)sti os_ou doric stem_acc
 
 :le:o)/stinos
 :aj:o)sti^n os_h_on
 
 :le:o(/stis
 :wd:o(/stis relative masc sg nom
+:wd:o)/stis relative masc sg nom ionic rare
 :wd:o)/ttis relative masc  sg nom aeolic
 :wd:o(stisou=n relative masc sg nom
 :wd:o(stisdh/pote relative masc sg nom
@@ -14666,27 +14897,41 @@
 :wd:o(/tti relative neut sg nom acc
 :wd:o)/tti relative neut sg nom acc aeolic
 :wd:o(tiou=n relative neut sg nom acc
+:wd:o(tioundh/pote relative neut sg nom acc
+:wd:o(tipotou=n relative neut sg nom acc
 :wd:o(tidh/pote relative neut sg nom acc
 :wd:ou(tinosou=n relative masc neut sg gen
 :wd:ou(=tinos relative masc neut sg gen
+:wd:w(=tinos relative masc neut sg gen doric
 :wd:o(/tteo relative masc neut sg gen epic ionic
 :wd:o)/ttw relative masc neut sg gen aeolic
 :wd:o(/teu relative masc neut sg gen epic ionic
+:wd:o)/teu relative masc neut sg gen epic ionic rare
 :wd:o(/tou relative masc neut sg gen
 :wd:o(toudh/pote relative masc neut sg gen
+:wd:o(toudh/ relative masc neut sg gen
 :wd:o(touou=n relative masc neut sg gen
 :wd:o(/tteu relative masc neut sg gen epic ionic
 :wd:o(/teo relative masc neut sg gen epic
 :wd:w(=|tini relative masc neut sg dat
+:wd:o(/tini relative masc neut sg dat
 :wd:w(|tiniou=n relative masc neut sg dat
+:wd:w(|tiniw=n relative masc neut sg dat ionic
 :wd:o(/tew| relative masc neut sg dat epic
+:wd:o)/tew| relative masc neut sg dat epic ionic rare
+:wd:o)te/w| relative masc neut sg dat epic ionic rare
 :wd:o(/tw| relative masc neut sg dat
 :wd:o(tw|dh/pote relative masc neut sg dat
+:wd:o(tw|dh/ relative masc neut sg dat
 :wd:o(twndh/pote relative masc neut pl gen
 :wd:o(tw|ou=n relative masc neut sg dat
 :wd:o(/ntina relative masc sg acc
+:wd:o)/ntina relative masc sg acc ionic rare
 :wd:o)/ttina relative masc sg acc aeolic
 :wd:o(ntinaou=n relative masc sg acc
+:wd:o(ntinw=n relative masc sg acc ionic
+:wd:o(ntinadh/pote relative masc acc sg
+:wd:o(ntinadh/ relative masc acc sg
 :wd:o(ntinou=n relative masc sg acc
 #
 :wd:oi(=ntinoin relative masc neut dual dat gen
@@ -14695,8 +14940,10 @@
 :wd:o(/tina relative neut pl nom acc epic
 :wd:o)/ttina relative neut pl nom acc aeolic
 :wd:a(/tta relative neut pl nom acc attic
+:wd:a(ttadh/pote relative neut pl nom acc attic
 :wd:a(/ssa relative neut pl nom acc
 :wd:oi(/tines relative masc pl nom
+:wd:oi)/tines relative masc pl nom ionic rare
 :wd:o)/ttines relative masc pl nom aeolic
 :wd:o)/ttinas relative masc pl acc aeolic
 :wd:w(ntinwnou=n relative masc/fem/neut pl gen
@@ -14705,6 +14952,7 @@
 :wd:w(ntinw=n relative mas/fem/neut pl gen bad late
 :wd:o(/twn relative masc/neut pl gen
 :wd:o(/tewn relative masc/neut pl gen epic
+:wd:o(te/wn relative masc/neut pl gen ionic
 :wd:oi(stisinou=n relative masc neut pl dat
 :wd:oi(=stisi relative masc neut pl dat
 :wd:o(/tois relative masc neut pl dat
@@ -14715,18 +14963,21 @@
 :wd:ou(stinasou=n relative masc pl acc
 #
 :wd:h(/tis relative fem sg nom
+:wd:h)/tis relative fem sg nom ionic rare
 :wd:h(tisou=n relative fem sg nom
 :wd:a_(/tis relative fem sg nom doric
 :wd:h(=|tini relative fem sg dat
 :wd:h(|tinidh/ relative fem sg dat
 :wd:h(|tinidh/pote relative fem sg dat
 :wd:h(|tiniou=n relative fem sg dat
+:wd:h(|tiniw=n relative fem sg dat
 :wd:a(=|tini relative fem sg dat doric
 :wd:h(=stinos relative fem sg gen
 :wd:h(stinosou=n relative fem sg gen
 :wd:a(=stinos relative fem sg gen doric
 :wd:h(ntinou=n relative fem sg acc
 :wd:h(ntinaou=n relative fem sg acc
+:wd:h(ntinaw=n relative fem sg acc
 :wd:h(/ntina relative fem sg acc
 :wd:h(ntinadh/pote relative fem sg acc
 :wd:a_(/ntina relative fem sg acc doric
@@ -14737,6 +14988,14 @@
 :wd:ai(stisinou=n relative fem pl dat
 :wd:a(/stinas relative fem pl acc
 :wd:a(stinasou=n relative fem pl acc
+#
+:wd:o(tidhpotou=n relative neut nom acc sg
+:wd:o(toudhpotou=n relative masc neut gen sg
+:wd:o(tw|dhpotou=n relative masc neut dat sg
+
+:wd:o(toudh/tinos relative  masc neut gen sg
+:wd:o(tw|dh/tini relative  masc neut dat sg
+:wd:w(|dh/tini relative  masc neut dat sg
 
 :le:o)stofuh/s
 :aj:o)sto-fu hs_es suff_acc
@@ -14798,13 +15057,17 @@
 :le:o(/tan
 :wd:o(/tan conj
 :wd:o(/tanper conj
-:wd:o(/kka_ conj
+:wd:o(/kka_ conj doric
+:wd:o)/tan conj aeolic
 
 :le:o(/te
 :wd:o(/te conj
 :wd:o(/ka conj doric
 :wd:o(/kka^ conj doric
 :wd:o)/ta conj aeolic
+:wd:o(/ta conj doric
+:wd:o(tedh/ adverb
+:wd:o(tedh/pote adverb
 
 :le:o(te/
 :wd:o(te/ adverb
@@ -14820,7 +15083,7 @@
 :wd:o)/tti^ conj aeolic
 :wd:o(/tiper conj
 :wd:o(tih/ conj
-#merged this last one
+:wd:o)/ti^ conj aeolic poetic
 
 #:le:o(tiou=n
 #:wd:o(ti-ou=n adverb
@@ -14880,6 +15143,8 @@
 :wd:ou)da^mh=  adverb
 :wd:ou)da^ma=  adverb doric
 :wd:ou)da^mh=|  adverb
+:wd:ou)qa^mh=|  adverb
+:wd:ou)qa^mh=  adverb
 
 :le:ou)dama/
 :wd:ou)dama/ adverb
@@ -14887,6 +15152,7 @@
 
 :le:ou)damo/qen
 :wd:ou)da^mo/qen	adverb
+:wd:ou)qa^mo/qen        adverb
 
 :le:ou)damo/qi
 :wd:ou)da^mo/qi^ adverb  ionic
@@ -14902,9 +15168,11 @@
 
 :le:ou)damou=
 :wd:ou)da^mou=	adverb
+:wd:ou)qa^mou=  adverb
 
 :le:ou)damw=s
 :wd:ou)damw=s	adverb
+:wd:ou)qamw=s   adverb
 
 :le:ou)=das
 :wd:ou)=das irreg_decl3,neut	nom voc acc sg epic
@@ -14931,6 +15199,7 @@
 :le:ou)de/pote
 :wd:ou)de/-pote	adverb
 :wd:ou)de/-kote	adverb ionic
+:wd:ou)de/-poka adverb doric
 
 :le:ou)de/pw
 :wd:ou)de/-pw	adverb
@@ -15038,12 +15307,15 @@
 :le:ou(/neka
 :wd:ou(/neka conj
 :wd:ou(/neken conj poetic
+:wd:ou)/neken conj poetic ionic rare
+:wd:w(/neka conj doric
 
 :le:ou(=per
 :wd:ou(=per	adverb
 
 :le:ou)/ph
 :wd:ou)/-ph adverb
+:wd:ou)/-pa adverb doric
 
 :le:ou)/pote
 :wd:ou)/pote	adverb
@@ -15079,6 +15351,7 @@
 
 :le:*ou)rani/dhs
 :no:*ou)ra^nid hs_ou stem_acc masc
+:no:ou)ra^nid hs_ou stem_acc masc
 
 :le:ou)ra/nios
 :aj:ou)ra^ni os_h_on
@@ -15121,7 +15394,7 @@
 :no:o)ra^n os_ou  masc suff_acc late aeolic
 
 :le:ou)ranou=xos
-:aj:ou)ra^n-ou_x os_on stem_acc
+:aj:ou)ra^n-oux os_on stem_acc
 
 :le:ou)reo/foitos
 :aj:ou)reo-foit os_on   poetic
@@ -15205,8 +15478,8 @@
 :le:ou(/tws
 :wd:ou(/tws	adverb
 :wd:ou(/tw	adverb
-:wd:ou)/tws     adverb
-:wd:ou)/tw      adverb
+:wd:ou)/tws     adverb ionic aeolic
+:wd:ou)/tw      adverb ionic aeolic
 :wd:ou(tws-i/ adverb
 
 :le:o)feile/ths

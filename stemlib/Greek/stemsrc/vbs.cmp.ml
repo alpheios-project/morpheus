@@ -309,6 +309,7 @@ a)na/-a)rxai/zw a)narxai/zw
 a)na/-a)selgai/nw a)naselgai/nomai
 a)na/-a)spa/zomai a)naspa/zousin
 a)na/-a)sqmai/nw a)nasqmai/nw
+a)na/-a)stalu/zw a)nastalu/zw
 a)na/-a)steri/zw a)nasteri/zw
 a)na/-a)stra/ptw a)nastra/ptw
 a)na/-a)tmi/zw a)natmi/zomai
@@ -356,7 +357,7 @@ a)na/-bouleu/w a)nabouleu/omai
 a)na/-bra/ssw a)nabra/ssw
 a)na/-bra/zw a)nabra/zw
 a)na/-bradu/nw a)nabradu/nw
-a)na/-braxei=n a)nabraxei=n
+a)na/-braxei=n a)ne/braxe
 a)na/-bre/xw a)nabre/xomai
 a)na/-bro/xw a)nabro/xw
 a)na/-brome/w a)nabrome/w
@@ -1390,6 +1391,7 @@ a)nti/,ei)s-oi)ki/zw a)nteisoiki/zw
 a)nti/,ei)s-tre/xw a)nteistre/xw
 a)nti/,kata/-a)/gw a)ntikata/gw
 a)nti/,kata/-a)lla/ssw a)ntikatalla/ssomai
+a)nti/,kata/-a)ra/omai a)ntikatara/omai
 a)nti/,kata/-ai(re/w a)ntikaqaire/w
 a)nti/,kata/-ba/llw a)ntikataba/llw
 a)nti/,kata/-du/w a)ntikatadu/nw
@@ -1549,6 +1551,7 @@ a)nti/,pro/s-kale/w a)ntiproskale/omai
 a)nti/,pro/s-kri/nw a)ntiproskri/nw
 a)nti/,pro/s-kune/w a)ntiproskune/w
 a)nti/,pro/s-xwre/w a)ntiprosxwre/w
+a)nti/,su/n-a(/ptw a)ntisuna/ptw
 a)nti/,su/n-a)/gw a)ntisuna/gw
 a)nti/,su/n-a)lei/fw a)ntisunalei/fw
 a)nti/,su/n-a)nta/w a)ntisunanta/w
@@ -1673,6 +1676,7 @@ a)nti/-boa/w a)ntiboa/w
 a)nti/-bohqe/w a)ntibohqe/w
 a)nti/-bole/w a)ntibole/w
 a)nti/-bombe/w a)ntibombe/w
+a)nti/-boukole/w a)ntiboukole/w
 a)nti/-bouleu/w a)ntibouleu/omai
 a)nti/-bradu/nw a)ntibradu/nw
 a)nti/-bri/qw a)ntibri/qw
@@ -1719,6 +1723,7 @@ a)nti/-dwre/w a)ntidwre/omai
 a)nti/-dwrofore/w a)ntidwrofore/w
 a)nti/-e(/lkw a)nqe/lkw
 a)nti/-e(/pomai a)nqe/pomai
+a)nti/-e(li/ssw a)nqeli/ssw
 a)nti/-e(rmhneu/w a)nqermhneu/w
 a)nti/-e(stia/w a)nqestia/w
 a)nti/-e(toima/zw a)nqetoima/zw
@@ -1816,10 +1821,12 @@ a)nti/-i)a/xw a)ntia/xw
 a)nti/-i)axe/w a)ntiaxe/w
 a)nti/-i)sa/zw a)ntisa/zw
 a)nti/-i)so/w a)ntiso/omai
+a)nti/-i)sofari/zw a)ntisofari/zw
 a)nti/-i)sxu/w a)ntisxu/w
 a)nti/-i)sxuri/zomai a)ntisxuri/zomai
 a)nti/-ka/mptw a)ntika/mptw
 a)nti/-ka/qhmai a)ntika/qhmai
+a)nti/-kai/w a)ntikai/w
 a)nti/-kako/w a)ntikako/w
 a)nti/-kakourge/w a)ntikakourge/w
 a)nti/-kale/w a)ntikale/w
@@ -1943,6 +1950,7 @@ a)nti/-o(mologe/w a)nqomologe/omai
 a)nti/-o(pli/zw a)nqopli/zw
 a)nti/-o(ra/w a)nqora/w
 a)nti/-o(ri/zw a)nqori/zw
+a)nti/-o(rki/zw a)nqorki/zw
 a)nti/-o(rma/w a)nqorma/w
 a)nti/-o(rme/w a)nqorme/w
 a)nti/-o)/mnumi a)nto/mnumi
@@ -1962,6 +1970,7 @@ a)nti/-o)rxe/omai a)ntorxe/omai
 a)nti/-o)xe/w a)ntoxe/omai
 a)nti/-o)xeu/w a)ntioxeu/omai
 a)nti/-o)xuro/w a)ntoxuro/w
+a)nti/-oi)/omai a)ntoi/omai
 a)nti/-oi)ke/w a)ntoike/w
 a)nti/-oi)ki/zw a)ntoiki/zw
 a)nti/-oi)kodome/w a)ntoikodome/w
@@ -2039,6 +2048,8 @@ a)nti/-qh/gw a)ntiqh/gw
 a)nti/-qli/bw a)ntiqli/bw
 a)nti/-qnh/|skw a)ntiqnh/|skw
 a)nti/-qrhne/w a)ntiqrhne/w
+a)nti/-qrule/w a)ntiqrule/w
+a)nti/-qrw/|skw a)ntiqrw/|skw
 a)nti/-qu/w a)ntiqu/w
 a)nti/-qumia/w a)ntiqumia/w
 a)nti/-qumo/w a)ntiqumo/omai
@@ -2048,6 +2059,8 @@ a)nti/-r(e/w a)ntirre/w
 a)nti/-r(h/gnumi a)ntirrh/gnumi
 a)nti/-r(htoreu/w a)ntirrhtoreu/w
 a)nti/-r(i/ptw a)ntirri/ptw
+a)nti/-r(izo/w a)ntirrizo/w
+a)nti/-r(usia/zw a)ntirrusia/zw
 a)nti/-saghneu/w a)ntisaghneu/w
 a)nti/-se/bomai a)ntise/bomai
 a)nti/-seba/zomai a)ntiseba/zomai
@@ -2063,6 +2076,7 @@ a)nti/-siwpa/w a)ntisiwpa/w
 a)nti/-skaiwre/w a)ntiskaiwre/w
 a)nti/-skeda/nnumi a)ntiskeda/nnumi
 a)nti/-skeua/zw a)ntiskeua/zomai
+a)nti/-skope/w a)ntiskope/w
 a)nti/-skote/w a)ntiskote/w
 a)nti/-skw/ptw a)ntiskw/ptw
 a)nti/-sobe/w a)ntisobe/w
@@ -2079,6 +2093,7 @@ a)nti/-state/w a)ntistate/w
 a)nti/-ste/fw a)ntiste/fw
 a)nti/-ste/llw a)ntiste/llw
 a)nti/-ste/rgw a)ntiste/rgw
+a)nti/-sth/kw a)ntisth/kw
 a)nti/-sthri/zw a)ntisthri/zw
 a)nti/-sti/lbw a)ntisti/lbw
 a)nti/-sto/rnumi a)ntistore/nnumi
@@ -2398,6 +2413,7 @@ a)po/-a)rne/omai a)parne/omai
 a)po/-a)ro/w a)paro/w
 a)po/-a)rotria/w a)parotria/w
 a)po/-a)rqro/w a)parqro/omai
+a)po/-a)rreno/omai a)parreno/w
 a)po/-a)rta/w a)parta/w
 a)po/-a)rti/zw a)parti/zw
 a)po/-a)ru/w a)paru/w
@@ -2589,7 +2605,7 @@ a)po/-e)me/w a)peme/w
 a)po/-e)mpola/w a)pempola/w
 a)po/-e)nantio/omai a)penantio/omai
 a)po/-e)nari/zw a)penari/zw
-a)po/-e)ne/pw a)pene/pw
+a)po/-e)ne/pw a)penne/pw
 a)po/-e)neo/w a)peneo/w
 a)po/-e)niaute/w a)peniaute/w
 a)po/-e)niauti/zomai a)peniauti/zw
@@ -2921,6 +2937,7 @@ a)po/-leukai/nw a)poleukai/nw
 a)po/-leuko/w a)poleuko/w
 a)po/-lh/gw a)polh/gw
 a)po/-lhke/w a)polhke/w
+a)po/-lhkuqi/zw a)polhkuqi/zw
 a)po/-lhre/w a)polhre/w
 a)po/-liba/zw a)poliba/zw
 a)po/-ligai/nw a)poligai/nw
@@ -3005,6 +3022,7 @@ a)po/-mu/ssomai a)pomu/ssw
 a)po/-mu/w a)pomu/w
 a)po/-muka/omai a)pomuka/omai
 a)po/-mukthri/zw a)pomukthri/zw
+a)po/-mullai/nw a)pomullai/nw
 a)po/-muouri/zw a)pomuouri/zw
 a)po/-muqe/omai a)pomuqe/omai
 a)po/-muri/zw a)pomuri/zw
@@ -3139,6 +3157,7 @@ a)po/-peraio/w a)poperaio/w
 a)po/-perato/w a)poperato/w
 a)po/-perona/w a)poperona/w
 a)po/-peta/nnumi a)popeta/nnumi
+a)po/-petalo/w a)popetalo/w
 a)po/-petro/w a)popetro/omai
 a)po/-ph/gnumi a)poph/gnumi
 a)po/-phda/w a)pophda/w
@@ -3175,6 +3194,7 @@ a)po/-poreu/w a)poporeu/omai
 a)po/-pori/zw a)popori/zw
 a)po/-porpa/w a)poporpa/w
 a)po/-pra/ssw a)popra/ssw
+a)po/-pragmateu/omai a)popragmateu/omai
 a)po/-prati/zomai a)poprati/zomai
 a)po/-prau/+nw a)poprau/+nw
 a)po/-presbeu/w a)popresbeu/w
@@ -3255,6 +3275,7 @@ a)po/-r(api/zw a)porrapi/zw
 a)po/-r(aqume/w a)porra|qume/w
 a)po/-r(ayw|de/w a)porrayw|de/w
 a)po/-r(e/gkw a)pore/gxw
+a)po/-r(e/mbw a)porre/mbomai
 a)po/-r(e/pw a)pore/pw
 a)po/-r(e/w a)porre/w
 a)po/-r(e/zw a)porre/zw
@@ -3269,6 +3290,7 @@ a)po/-r(izo/w a)porrizo/w
 a)po/-r(ofe/w a)porrofe/w
 a)po/-r(oibde/w a)porroibde/w
 a)po/-r(u/ptw a)porru/ptw
+a)po/-r(ui/+skomai a)porrui/+skw
 a)po/-r(upa/w a)porrupo/w
 a)po/-sa/ttw a)posa/ttw
 a)po/-safe/w a)posafe/w
@@ -3302,8 +3324,10 @@ a)po/-shmai/nw a)poshmai/nw
 a)po/-shmeio/w a)poshmeio/omai
 a)po/-siga/w a)posiga/w
 a)po/-sigalo/w a)posigalo/w
+a)po/-sikxai/nw a)posikxai/nw
 a)po/-simo/w a)posimo/w
 a)po/-site/w a)posite/w
+a)po/-siti/zomai a)positi/zomai
 a)po/-siwpa/w a)posiwpa/w
 a)po/-ska/llw a)poska/llw
 a)po/-ska/ptw a)poska/ptw
@@ -3392,6 +3416,7 @@ a)po/-stere/w a)postere/w
 a)po/-stereo/w a)postereo/w
 a)po/-steri/skw a)posteri/skw
 a)po/-sterni/zw a)posterni/zw
+a)po/-sthlo/w a)posthlo/w
 a)po/-sthqi/zw a)posthqi/zw
 a)po/-sthri/zw a)posthri/zomai
 a)po/-sti/lbw a)posti/lbw
@@ -3852,6 +3877,7 @@ dia/-a)ndragaqe/w diandragaqe/w
 dia/-a)nemo/w dianemo/omai
 dia/-a)nia/omai diania/omai
 dia/-a)nia/w diania/omai
+dia/-a)noi/gnumi dianoi/gw
 dia/-a)nqe/w dianqe/w
 dia/-a)nqi/zw dianqi/zw
 dia/-a)ntle/w diantle/w
@@ -4237,6 +4263,7 @@ dia/-kosme/w diakosme/w
 dia/-koufi/zw diakoufi/zw
 dia/-kra/zw diakra/zw
 dia/-kradai/nw diakradai/nw
+dia/-krana/w diakrana/w
 dia/-krate/w diakrate/w
 dia/-kratu/nw diakratu/nw
 dia/-kre/kw diakre/kw
@@ -4355,6 +4382,7 @@ dia/-morfo/w diamorfo/w
 dia/-moto/w diamoto/w
 dia/-moxleu/w diamoxleu/w
 dia/-muda/w diamuda/w
+dia/-mudai/nw diamudai/nw
 dia/-mukthri/zw diamukthri/zw
 dia/-mullai/nw diamullai/nw
 dia/-muqologe/w diamuqologe/w
@@ -5160,6 +5188,7 @@ e)k-a)ra/omai e)cara/omai
 e)k-a)ra/ssw e)cara/ssw
 e)k-a)raio/w e)caraio/w
 e)k-a)re/skw e)care/skomai
+e)k-a)reskeu/omai e)careskeu/omai
 e)k-a)rge/w e)carge/w
 e)k-a)rguri/zw e)carguri/zw
 e)k-a)rguro/w e)carguro/w
@@ -5524,6 +5553,7 @@ e)k-i(keteu/w e)ciketeu/w
 e)k-i(kne/omai e)cikne/omai
 e)k-i(la/skomai e)cila/skomai
 e)k-i(laro/w e)cilaro/w
+e)k-i(laru/nw e)cilaru/nw
 e)k-i(ppa/zomai e)cippa/zomai
 e)k-i(ppeu/w e)cippeu/w
 e)k-i(store/w e)cistore/w
@@ -5650,6 +5680,7 @@ e)k-ku/ptw e)kku/ptw
 e)k-kubeu/w e)kkubeu/omai
 e)k-kubista/w e)kkubista/w
 e)k-kue/w e)kkue/w
+e)k-kuka/w e)kkuka/w
 e)k-kukle/w e)kkukle/w
 e)k-kuli/ndw e)kkuli/ndw
 e)k-kuli/w e)kkuli/omai
@@ -5842,12 +5873,15 @@ e)k-o)fruo/omai e)cofruo/w
 e)k-o)gke/w e)cogke/w
 e)k-o)gko/w e)cogko/w
 e)k-o)ke/llw e)coke/llw
+e)k-o)lbi/zw e)colbi/zw
+e)k-o)le/kw e)cole/kw
 e)k-o)leqreu/w e)coleqreu/w
 e)k-o)ligwre/w e)coligwre/w
 e)k-o)lisqa/nw e)colisqa/nw
 e)k-o)lolu/zw e)cololu/zw
 e)k-o)loqreu/w e)coloqreu/w
 e)k-o)mbre/w e)combre/w
+e)k-o)mbri/zw e)combri/zw
 e)k-o)mmato/w e)commato/w
 e)k-o)mo/rgnumi e)como/rgnumi
 e)k-o)neidi/zw e)coneidi/zw
@@ -5910,6 +5944,7 @@ e)k-palai/w e)kpalai/w
 e)k-palaio/w e)kpalaio/w
 e)k-pale/w e)kpale/w
 e)k-panourge/w e)kpanourge/w
+e)k-paqai/nw e)kpaqai/nomai
 e)k-paroine/w e)kparoine/w
 e)k-parqeneu/w e)kparqeneu/w
 e)k-passaleu/w e)kpassaleu/w
@@ -6277,6 +6312,7 @@ e)k-w)keani/zw e)cwkeani/zw
 e)k-w)mi/zomai e)cwmi/zw
 e)k-w)ne/omai e)cwne/omai
 e)k-w)qe/w e)cwqe/w
+e)k-xa/skw e)kxa/skw
 e)k-xala/w e)kxala/w
 e)k-xalino/w e)kxalino/w
 e)k-xalkeu/w e)kxalkeu/w
@@ -6334,6 +6370,7 @@ e)n,a)na/-kli/nw e)nanakli/nomai
 e)n,a)na/-pau/w e)nanapau/w
 e)n,a)na/-stre/fw e)nanastre/fomai
 e)n,a)na/-te/llw e)nante/llw
+e)n,a)na/-yu/xw e)nanayu/xw
 e)n,a)po/,kata/-h(=mai e)napoka/qhmai
 e)n,a)po/-a(/ptw e)nafa/ptw
 e)n,a)po/-a)/rxw e)napa/rxw
@@ -6382,6 +6419,7 @@ e)n,a)po/-kla/w e)napokla/w
 e)n,a)po/-klei/w e)napoklei/w
 e)n,a)po/-kli/nw e)napokli/nw
 e)n,a)po/-klu/zw e)napoklu/zw
+e)n,a)po/-komi/zw e)napokomi/zw
 e)n,a)po/-kru/ptw e)napokru/ptw
 e)n,a)po/-ktei/nw e)napoktei/nw
 e)n,a)po/-kubeu/w e)napokubeu/w
@@ -6498,6 +6536,8 @@ e)n,dia/-tri/bw e)ndiatri/bw
 e)n,dia/-xe/w e)ndiaxe/w
 e)n,dia/-xeima/zw e)ndiaxeima/zw
 e)n,e)k-e)me/w e)neceme/w
+e)n,e)k-h(ge/omai e)nechge/omai
+e)n,e)k-o(rki/zw e)necorki/zw
 e)n,e)k-ou)sia/zw e)necousia/zw
 e)n,e)k-plu/nw e)nekplu/nw
 e)n,e)n-poreu/w e)nemporeu/omai
@@ -6509,6 +6549,7 @@ e)n,e)pi/-h)rea/zw e)nephrea/zw
 e)n,e)pi/-me/nw e)nepime/nw
 e)n,e)pi/-noe/w e)nepinoe/w
 e)n,e)pi/-o(rke/w e)nepiorke/w
+e)n,e)pi/-skh/ptw e)nepiskh/ptomai
 e)n,e)pi/-ti/qhmi e)nepiti/qemai
 e)n,e)pi/-xeire/w e)nepixeire/w
 e)n,kata/-a(/ptw e)gkaqa/ptw
@@ -6621,6 +6662,7 @@ e)n,kata/-r(h/gnumi e)gkatarrh/gnumi
 e)n,kata/-r(izo/w e)gkatarrizo/w
 e)n,kata/-sbe/nnumi e)gkatasbe/nnumi
 e)n,kata/-sei/w e)gkatasei/w
+e)n,kata/-seiro/w e)gkataseiro/w
 e)n,kata/-sfa/zw e)gkatasfa/ssw
 e)n,kata/-sh/pw e)gkatash/pomai
 e)n,kata/-shko/w e)gkatashko/w
@@ -6723,6 +6765,7 @@ e)n-a(marta/nw e)namarta/nw
 e)n-a(milla/omai e)namilla/omai
 e)n-a(rmo/zw e)narmo/zw
 e)n-a)/gw e)na/gw
+e)n-a)/gxw e)na/gxw
 e)n-a)/rxw e)na/rxomai
 e)n-a)coni/zw e)naconi/zw
 e)n-a)dhmone/w e)nadhmone/w
@@ -6740,16 +6783,21 @@ e)n-a)gge/llw e)nagge/llw
 e)n-a)gkali/zomai e)nagkali/zomai
 e)n-a)gkula/w e)nagkula/w
 e)n-a)gkuli/zomai e)nagkuli/zw
+e)n-a)gkulo/w e)nagkulo/w
 e)n-a)gkwni/zw e)nagkwni/zw
 e)n-a)glai/+zw e)naglai/+zomai
 e)n-a)gora/zw e)nagora/zein
 e)n-a)grupne/w e)nagrupne/w
 e)n-a)gwni/zomai e)nagwni/zomai
+e)n-a)gwnia/w e)nagwnia/w
 e)n-a)i/+ssw e)nai/+ssw
 e)n-a)ke/omai e)nake/omai
 e)n-a)kma/zw e)nakma/zw
+e)n-a)kolastai/nw e)nakolastai/nw
 e)n-a)konti/zw e)nakonti/zw
 e)n-a)kou/w e)nakou/w
+e)n-a)kroa/omai e)nakroa/omai
+e)n-a)lazoneu/omai e)nalazoneu/omai
 e)n-a)ldai/nw e)naldai/nw
 e)n-a)lei/fw e)nalei/fw
 e)n-a)linde/w e)nalinde/omai
@@ -6763,6 +6811,8 @@ e)n-a)mblu/nw e)namblu/nw
 e)n-a)mbluw/ssw e)nambluw/ssw
 e)n-a)me/lgw e)name/lgw
 e)n-a)mei/bw e)namei/bw
+e)n-a)mhxane/w e)namhxane/w
+e)n-a)mpuki/zw e)nampuki/zw
 e)n-a)nqe/w e)nanqe/w
 e)n-a)nqrwpe/w e)nanqrwpe/w
 e)n-a)nqrwpi/zw e)nanqrwpi/zw
@@ -6803,6 +6853,7 @@ e)n-a)sxhmone/w e)nasxhmone/w
 e)n-a)sxole/w e)nasxole/omai
 e)n-a)teni/zw e)nateni/zw
 e)n-a)treme/w e)natreme/w
+e)n-a)tone/w e)natone/w
 e)n-a)ttiki/zw e)nattiki/zw
 e)n-ai(ma/ssw e)naima/ssw
 e)n-ai(mato/w e)naimato/w
@@ -6890,6 +6941,7 @@ e)n-de/xomai e)nde/xomai
 e)n-decio/omai e)ndecio/omai
 e)n-dei/knumi e)ndei/knumi
 e)n-deka/zw e)ndeka/zw
+e)n-dendi/llw e)ndendi/llein
 e)n-desmeu/w e)ndesmeu/w
 e)n-deu/w e)ndeu/w2
 e)n-dhlo/w e)ndhlo/w
@@ -7100,6 +7152,7 @@ e)n-kanaxe/w e)gkanaxe/omai
 e)n-kaqai/rw e)gkaqai/rw
 e)n-kaqe/zomai e)gkaqe/zomai
 e)n-kaqi/zw e)gkaqi/zw
+e)n-karpi/zw e)gkarpi/zw
 e)n-karpo/w e)gkarpo/omai
 e)n-kartere/w e)gkartere/w
 e)n-kaule/w e)gkaule/w
@@ -7258,13 +7311,12 @@ e)n-nekro/w e)nnekro/omai
 e)n-neme/qw e)nneme/qomai
 e)n-neo/w e)nneo/w
 e)n-neosseu/w e)nneosseu/w
+e)n-neossopoie/w e)nnossopoie/omai
 e)n-neu/w e)nneu/w
 e)n-newteri/zw e)nnewteri/zw
 e)n-nh/fw e)nnh/fw
 e)n-nh/xw e)nnh/xomai
 e)n-noe/w e)nnoe/w
-e)n-nosseu/w e)nnosseu/w
-e)n-nossopoie/omai e)nnossopoie/omai
 e)n-nuktereu/w e)nnuktereu/w
 e)n-nuxeu/w e)nnuxeu/w
 e)n-nwti/zw e)nnwti/zomai
@@ -7315,6 +7367,7 @@ e)n-pala/ssw e)mpala/ssomai
 e)n-palaio/w e)mpalaio/omai
 e)n-paleu/w e)mpaleu/w
 e)n-panhguri/zw e)mpanhguri/zw
+e)n-paqai/nw e)mpaqai/nomai
 e)n-paroine/w e)mparoine/w
 e)n-parrhsia/zomai e)mparrhsia/zomai
 e)n-pata/ssw e)mpatage/w
@@ -8106,6 +8159,7 @@ e)pi/,peri/-tre/pw e)piperitre/pw
 e)pi/,pro/-ba/llw e)piproba/llw
 e)pi/,pro/-bai/nw e)piprobai/nw
 e)pi/,pro/-blw/skw e)pipromolei=n
+e)pi/,pro/-e)/xw e)piproe/xomai
 e)pi/,pro/-fai/nw e)piprofai/nomai
 e)pi/,pro/-fe/rw e)piprofe/rw
 e)pi/,pro/-fhteu/w e)piprofhteu/w
@@ -8935,6 +8989,7 @@ e)pi/-nefe/w e)pine/fw
 e)pi/-nefelo/omai e)pinefelo/omai
 e)pi/-nemesa/w e)pinemesa/w
 e)pi/-neo/w e)pineo/w
+e)pi/-neossopoie/w e)pinossopoie/omai
 e)pi/-neu/w e)pineu/w
 e)pi/-neusta/zw e)pineusta/zw
 e)pi/-newteri/zw e)pinewteri/zw
@@ -8951,7 +9006,6 @@ e)pi/-noe/w e)pinoe/w
 e)pi/-nomoqete/w e)pinomoqete/w
 e)pi/-noqeu/w e)pinoqeu/w
 e)pi/-nose/w e)pinose/w
-e)pi/-nossopoie/omai e)pinossopoie/omai
 e)pi/-noste/w e)pinoste/w
 e)pi/-noti/zw e)pinoti/zw
 e)pi/-nu/ssw e)pinu/ssw
@@ -9329,6 +9383,7 @@ e)pi/-stena/zw e)pistena/zw
 e)pi/-stenaxi/zw e)pistenaxi/zw
 e)pi/-steno/w e)pisteno/w
 e)pi/-stereo/w e)pistereo/w
+e)pi/-sth/kw e)pisth/kw
 e)pi/-sthlo/w e)pisthlo/omai
 e)pi/-sthri/zw e)pisthri/zw
 e)pi/-sti/lbw e)pisti/lbw
@@ -9581,6 +9636,7 @@ ei)s-a(rpa/zw ei)sarpa/zw
 ei)s-a)/gw ei)sa/gw
 ei)s-a)ei/rw ei)saei/romai
 ei)s-a)fa/ssw ei)safa/ssw
+ei)s-a)fi/hmi ei)safi/hmi
 ei)s-a)fu/ssw ei)safu/ssw
 ei)s-a)gei/rw ei)sagei/rw
 ei)s-a)gge/llw ei)sagge/llw
@@ -9752,6 +9808,7 @@ kata/,a)mfi/-e)/xw katampe/xw
 kata/,a)mfi/-kalu/ptw katamfikalu/ptw
 kata/,a)na/-a(li/skw katanali/skw
 kata/,a)na/-ai)simo/w katanaisimo/w
+kata/,a)na/-gignw/skw katanagignw/skw
 kata/,a)na/-i(/sthmi katani/stamai
 kata/,a)na/-oi)/gw katanoi/gnumi
 kata/,a)na/-pau/w katanapau/w
@@ -9947,6 +10004,7 @@ kata/-a)mele/w katamele/w
 kata/-a)mfia/zw katamfia/zw
 kata/-a)mfie/nnumi katamfie/nnumi
 kata/-a)mhxane/w katamhxana/omai
+kata/-a)mplakei=n kataplakw/n
 kata/-a)mu/ssw katamu/ssw
 kata/-a)nagka/zw katanagka/zw
 kata/-a)nagra/fw katanagrafe/w
@@ -10886,7 +10944,6 @@ kata/-qe/lgw kataqe/lgw
 kata/-qe/rw kataqe/rw
 kata/-qe/w kataqe/w
 kata/-qea/omai kataqea/omai
-kata/-qea/w kataqea/omai
 kata/-qei/nw kate/pefnon
 kata/-qemati/zw kataqemati/zw
 kata/-qemelio/w kataqemelio/w
@@ -10978,6 +11035,7 @@ kata/-sidhro/w katasidhro/w
 kata/-siga/w katasiga/w
 kata/-siga/zw katasiga/zw
 kata/-sikeli/zw katasikeli/zw
+kata/-sillai/nw katasillai/nw
 kata/-site/w katasite/omai
 kata/-siwpa/w katasiwpa/w
 kata/-ska/ptw kataska/ptw
@@ -11403,6 +11461,7 @@ meta/-fwti/zw metafwti/zomai
 meta/-genna/w metagenna/w
 meta/-gi/gnomai metagi/gnomai
 meta/-gignw/skw metagignw/skw
+meta/-glwtti/zw metaglwtti/zw
 meta/-gra/fw metagra/fw
 meta/-grammati/zw metagrammati/zw
 meta/-h(/kw meqh/kw
@@ -11459,6 +11518,7 @@ meta/-misqo/w metamisqo/w
 meta/-morfo/w metamorfo/w
 meta/-mosxeu/w metamosxeu/w
 meta/-muqeu/w metamuqeu/omai
+meta/-nai/w metanai/w
 meta/-naieta/w metanaieta/w
 meta/-ne/omai metane/omai
 meta/-ne/w metane/omai
@@ -11507,6 +11567,7 @@ meta/-pipi/skw metapipi/skw
 meta/-pipra/skw metapipra/skw
 meta/-pla/ssw metapla/ssw
 meta/-pla/zw metapla/ssw
+meta/-plana/w metaplana/omai
 meta/-ple/kw metaple/kw
 meta/-ple/w metaple/w
 meta/-pne/w metapne/w
@@ -11686,6 +11747,7 @@ para/,e)k-gi/gnomai parekgi/gnomai
 para/,e)k-h(ge/omai parechge/omai
 para/,e)k-i(/hmi pareci/hmi
 para/,e)k-i(/sthmi pareci/sthmi
+para/,e)k-i)sa/zw parecisa/zw
 para/,e)k-i)so/w pareciso/w
 para/,e)k-kale/w parekkale/w
 para/,e)k-kaqai/rw parekkaqai/rw
@@ -11774,6 +11836,7 @@ para/,e)n-poreu/w paremporeu/omai
 para/,e)n-qume/w parenqume/omai
 para/,e)n-saleu/w parensaleu/w
 para/,e)n-sfhno/w parensfhno/omai
+para/,e)n-shmai/nw parenshmai/nw
 para/,e)n-skh/ptw parenskh/ptw
 para/,e)n-spei/rw parenspei/rw
 para/,e)n-sta/zw parensta/zw
@@ -11908,6 +11971,7 @@ para/,u(po/-i(/sthmi parufi/sthmi
 para/,u(po/-i(za/nw parufiza/nw
 para/,u(po/-kle/ptw parupokle/ptw
 para/,u(po/-kli/nw parupokli/nw
+para/,u(po/-krou/w parupokrou/w
 para/,u(po/-kru/ptw parupokru/ptw
 para/,u(po/-lamba/nw parupolamba/nw
 para/,u(po/-me/nw parupome/nw
@@ -12082,6 +12146,7 @@ para/-e(/lkw pare/lkw
 para/-e(/pomai pare/pomai
 para/-e(/pw pare/pomai
 para/-e(/rpw pare/rpw
+para/-e(/yw pare/yw
 para/-e(/zomai pare/zomai
 para/-e(dreu/w paredreu/w
 para/-e(drh/ssw paredrh/ssw
@@ -12553,6 +12618,7 @@ para/-sth/kw parasth/kw
 para/-sti/lbw parasti/lbw
 para/-sti/zw parasti/zw
 para/-sto/rnumi parastore/nnumi
+para/-stomo/w parastomo/w
 para/-stoxa/zomai parastoxa/zomai
 para/-straggeu/omai parastraggeu/omai
 para/-strateu/w parastrateu/omai
@@ -13741,6 +13807,7 @@ pro/,dia/-a)gge/llw prodiagge/llw
 pro/,dia/-a)goreu/w prodiagoreu/w
 pro/,dia/-a)gwni/zomai prodiagwni/zomai
 pro/,dia/-a)lla/ssw prodialla/ssw
+pro/,dia/-a)noi/gnumi prodianoi/gnumi
 pro/,dia/-a)ntle/w prodiantle/omai
 pro/,dia/-a)nu/w prodianu/w
 pro/,dia/-a)pore/w2 prodiapore/omai
@@ -14474,6 +14541,7 @@ pro/-a)dike/w proadike/w
 pro/-a)dunate/w proadunate/w
 pro/-a)ei/dw proa/|dw
 pro/-a)fani/zw proafani/zomai
+pro/-a)fi/hmi proafi/hmi
 pro/-a)fri/zw proafri/zw
 pro/-a)fwne/w proafwne/w
 pro/-a)gallia/w proagallia/w
@@ -14527,6 +14595,7 @@ pro/-a)riqme/w proariqme/w
 pro/-a)rista/w proarista/w
 pro/-a)risteu/w proaristeu/w
 pro/-a)ro/w proaro/w
+pro/-a)rotria/w proarotria/w
 pro/-a)rotrio/w proarotrio/w
 pro/-a)rqrembole/w proarqrembole/w
 pro/-a)rrwste/w proarrwste/w
@@ -15077,6 +15146,7 @@ pro/-paideu/w propaideu/w
 pro/-paidopoie/w propaidopoie/w
 pro/-palai/w propalai/w
 pro/-palaio/w propalaio/w
+pro/-paqai/nw propaqai/nomai
 pro/-pate/w propate/w
 pro/-pau/w propau/w
 pro/-pe/mpw prope/mpw
@@ -19618,6 +19688,7 @@ su/n-palai/w sumpalai/w
 su/n-palama/omai sumpalama/omai
 su/n-panhguri/zw sumpanhguri/zw
 su/n-panourge/w sumpanourge/w
+su/n-paqai/nw sumpaqai/nomai
 su/n-paqe/w sumpaqe/w
 su/n-parqeneu/w sumparqeneu/w
 su/n-pata/ssw sumpata/ssw

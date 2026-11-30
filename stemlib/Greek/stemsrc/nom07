@@ -1116,17 +1116,11 @@
 :le:tripto/s
 :aj:tript os_h_on suff_acc
 
-:le:trwkto/s
-:aj:trwgali os_h_on
-
 :le:u(perai/sios
 :aj:u(per-aisi os_h_on
 
 :le:u(pnale/os
 :aj:u(pnale os_h_on stem_acc
-
-:le:u(yike/rws
-:aj:u(yi-ke/ra_ s_tos
 
 :le:u(yi/wn
 :aj:u(yi wn_on_comp
@@ -1137,7 +1131,7 @@
 :aj:fere-mhl os_on
 
 :le:fere/polis
-:aj:fere-pol is_ews
+:aj:fere-pol is_ews masc fem
 
 :le:fe/rtatos
 :aj:ferter os_h_on irreg_comp
@@ -1166,7 +1160,7 @@
 :aj:fu^go-cein os_on   poetic
 
 :le:xalke/oy
-:aj:xalkeo y_pos ant_acc
+:aj:xalkeo y_pos ant_acc masc fem
 
 :le:xalkoa/ras
 :no:xalkoa_r hs_ou,masc,stem_acc

@@ -31,7 +31,7 @@
 
 :le:*)atrei/dhs
 :no:*)atrei+d hs_ou masc stem_acc
-:no:*)atreid hs_ou masc
+:no:*)atreid hs_ou masc stem_acc
 
 :le:*au)geiai/
 :no:*au)gei h_hs fem pl suff_acc
@@ -266,9 +266,6 @@
 
 :le:*qrasumh/dhs
 :no:*qrasumhd hs_eos masc
-
-:le:*qw=nos
-:wd:*qw=nos  irreg_decl3 gen sg epic
 
 :le:*)iasi/wn
 :no:*)iasiw n_nos masc
@@ -712,7 +709,7 @@
 :le:*te/nedos
 :no:*tened os_ou fem geog_name
 
-:le: *thle/pulos
+:le:*thle/pulos
 :no: *thlepul os_ou fem geog_name
 
 :le:*th/reia

@@ -350,6 +350,7 @@
 
 :le:*)abennh=ros
 :no:*)abennhr	os_ou masc stem_acc
+:wd:*)abennh/r  indecl_noun masc
 
 
 :le:*)abia/qaros
@@ -525,15 +526,6 @@
 
 :le:*)antu/llios
 :no:*)antulli	os_ou masc
-
-
-:le:*)antu/llos
-:no:*)antull	os_ou masc
-
-
-:le:*)apenni=nos
-:no:*)apenni_n	os_ou masc stem_acc
-
 
 :le:*)api/wn
 :no:*)apiw	n_nos masc
