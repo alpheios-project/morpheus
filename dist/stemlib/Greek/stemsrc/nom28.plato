@@ -1698,12 +1698,6 @@
 :le:o)/a
 :no:o) h_hs fem
 
-:le:o(qendh/
-:wd:o(qendh/ adverb
-
-:le:o(qenou=n
-:wd:o(qenou=n adverb
-
 :le:oi)/dhsis
 :no:oi)dhs is_ews fem
 
@@ -1787,6 +1781,13 @@
 
 :le:o(phli/kos
 :aj:o(phlik os_h_on stem_acc
+:wd:o(phlikosdh/pote relative masc nom sg
+:wd:o(phlikaou=n relative neut nom acc pl
+:wd:o(phlikhnou=n relative fem acc sg
+:wd:o(phlikhou=n relative fem nom sg
+:wd:o(phlikonou=n relative masc acc sg
+:wd:o(phlikonou=n relative neut nom acc sg
+:wd:o(phlikw|ou=n relative masc neut dat sg
 
 :le:o)pisqo/tonos
 :no:o)pisqoton os_ou masc
@@ -2566,9 +2567,6 @@
 
 :le:fw/nhsis
 :no:fwnhs is_ews fem
-
-:le:xalestrai=os
-:aj:xalestrai os_h_on stem_acc
 
 :le:xalkotupikh/
 :no:xalkotupik h_hs fem suff_acc

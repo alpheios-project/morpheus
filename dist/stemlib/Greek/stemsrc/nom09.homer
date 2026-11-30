@@ -177,10 +177,10 @@
 :no:*dhmole wn_ontos masc sg
 
 :le:*dioklh=s
-:no:*dio klehs_kleous masc  sg
+:no:*dio klehs_kleous masc
 
 :le:*diomh/dhs
-:no:*diomhd hs_eos masc sg
+:no:*diomhd hs_eos masc
 
 :le:*diomh/dh
 :no:*diomhd h_hs fem nom sg sg
@@ -218,6 +218,10 @@
 
 :le:*(eli/kh
 :no:*(elik h_hs fem geog_name sg
+:wd:*(eli/khqen adverb
+
+:le:*(elisou=s
+:no:*(elis oeis_oentos masc suff_acc sg contr
 
 :le:*(/elos
 :no:*(el hs_eos neut geog_name sg
@@ -242,6 +246,7 @@
 
 :le:*)epi/dauros
 :no:*)epidaur os_ou fem geog_name sg
+:wd:kh)pi/dauron os_ou fem acc sg geog_name
 
 :le:*)epi/dauros2
 :no:*)epidaur os_ou masc pers_name sg
@@ -282,8 +287,7 @@
 :no:*)etewn os_ou masc suff_acc sg
 
 :le:*)eteoklh=s
-:no:*)eteo klehs_kleous masc suff_acc sg
-:no:*)eteoklhei os_h_on  sg
+:no:*)eteo klehs_kleous masc  sg
 
 :le:*eu)a/nqhs
 :no:*eu)anq hs_eos masc sg
@@ -308,19 +312,13 @@
 
 :le:*ze/leia
 :no:*zelei a_hs fem geog_name sg
-
-:le:*(/hlios
-:no:*(hli os_ou sg
-:no:*)heli os_ou epic sg
+:no:*zel h_hs fem geog_name sg late
 
 :le:*)heti/wn
 :no:*)hetiw n_nos masc sg
 
 :le:*)hi+w/n
 :no:*)hi+ wn_onos masc suff_acc geog_name sg
-
-:le:*)=hlis
-:no:*)hl is_idos fem geog_name sg
 
 :le:*)hlei=os
 :no:*)hlei os_h_on stem_acc is_ethnic
@@ -358,6 +356,7 @@
 :le:*qw=n
 :wd:*qw=n irreg_decl3 masc nom sg pers_name
 :wd:*qw=nos irreg_decl3 masc gen sg pers_name
+:no:*q wCn_wCntos masc suff_acc late
 
 :le:*)iasi/wn
 :no:*)iasiw n_nos masc sg
@@ -659,6 +658,7 @@
 
 :le:*)oloossw/n
 :no:*)olooss wn_onos fem suff_acc geog_name sg
+:wd:*)oloossoni/hqen adverb
 
 :le:*)opo/eis
 :no:*)op oeis_oentos fem suff_acc sg
@@ -713,6 +713,7 @@
 
 :le:*pellh/nh
 :no:*pellhn h_hs fem geog_name sg
+:no:*pella_n h_hs fem geog_name sg doric
 
 :le:*perih/rhs
 :no:*perihr hs_eos masc sg
@@ -894,7 +895,10 @@
 :no:*faino y_pos masc sg
 
 :le:*fa=ris
-:no:*fa_r is_ews fem geog_name sg
+:no:*fa_r is_idos fem geog_name sg
+
+:le:*fa=ris
+:no:*fa_r is_ews masc sg
 
 :le:*feai/
 :no:*fe h_hs fem pl suff_acc geog_name 

@@ -6,15 +6,21 @@
 :no:*)anapous a_hs stem_acc fem
 #unclear place, but not a verb
 
+:le:*)anhtou=ssa
+:no:*)anhtouss a_hs fem stem_acc
+
+:le:*)anhtoussai=os
+:no:*)anhtoussai os_h_on stem_acc
+
 :le:*)annai/a
 :no:*)annai h_hs fem
 :no:*)anai h_hs fem
 :aj:*)annai os_h_on
 :aj:*)anai os_h_on
-:aj:*)anait hs_ou masc ethnic
+:aj:*)anait hs_ou masc stem_acc ethnic
 
-:le:*(/alentos
-:no:*(alent os_ou masc
+:le:*(/aleis
+:no:*(al eis_essa masc sg
 
 :le:*(/almuris
 :no:*(almur is_idos fem
@@ -56,14 +62,14 @@
 :le:*(/ernikoi
 :no:*(ernik os_ou masc pl
 
-:le:*(/gkara
-:no:*(gkar a_hs fem
+:le:*)/agkara
+:no:*)agkar a_hs fem
 
 :le:*(/hrios
 :no:*(hri os_ou masc
 
-:le:*(/ippana
-:no:*(ippan a_hs fem
+:le:*(ippa/na
+:no:*(ippan a_hs fem stem_acc
 
 :le:*(/ipparis
 :no:*(ippar is_idos fem
@@ -76,11 +82,11 @@
 
 #noanalysis:*(/uantes
 
-:le:*(/udata
-:no:*(udat a_hs fem
-
 :le:*(/udissa
 :no:*(udiss a_hs fem
+
+:le:*(udisso/s
+:no:*(udiss os_ou fem suff_acc
 
 :le:*(/udra
 :no:*(udr a_hs fem
@@ -158,6 +164,9 @@
 :wd:*(alh=qen adverb
 :wd:*(alh/nde adverb
 
+:le:*(alaeu/s
+:no:*(ala eus_ews suff_acc masc
+
 :le:*(alasa/rnh
 :no:*(alasarn h_hs fem
 
@@ -179,7 +188,7 @@
 #noanalysis:*(aliei=s
 
 :le:*(aliku/ai
-:no:*(aliku h_hs fem pl
+:no:*(aliku h_hs fem pl stem_acc
 :no:*(alikuai os_h_on stem_acc
 :no:*)alikuai os_h_on stem_acc
 
@@ -266,13 +275,13 @@
 :no:*(elenai_ os_ou masc
 
 :le:*(eleni/ths
-:no:*(elenit hs_ou masc
+:no:*(elenit hs_ou masc stem_acc
 
 :le:*(elikeu/s
 :no:*(elik eus_ews masc suff_acc suff_acc
 
 :le:*(elissou=s
-:no:*(eliss oos_oou masc suff_acc suff_acc
+:no:*(eliss oeis_oentos masc suff_acc
 
 :le:*(ellhno/polis
 :no:*(ellhnopol is_ews fem geog_name
@@ -308,37 +317,34 @@
 :le:*(erkuni/a
 :no:*(erkuni a_hs stem_acc fem
 
-:le:*(ermeopoli/ths
-:no:*(ermeopoli_t hs_ou masc
-:no:*(ermopoli_t hs_ou masc
-:no:*(ermoupoli_t hs_ou masc
+:le:*(ermou/polis
+:no:*(ermopol is_ews fem
+:no:*(ermoupol is_ews fem
+
+:le:*(ermoupoli/ths
+:no:*(ermeopoli_t hs_ou masc stem_acc
+:no:*(ermopoli_t hs_ou masc stem_acc
+:no:*(ermoupoli_t hs_ou masc stem_acc
 
 :le:*(ermioniko/s
 :no:*(ermionik os_ou masc suff_acc suff_acc
 
-#noanalysis:*(ermioniko\s
-
 :le:*(ermo/ndoroi
 :no:*(ermondor os_ou masc pl
-
-#:le:*(ermopoli/ths
-#:no:*(ermopoli_t hs_ou stem_acc masc
-
-:le:*(ermw/naktos
-:no:*(ermwnakt os_ou masc
 
 :le:*(ermw/nassa
 :no:*(ermwnass a_hs fem
 
 :le:*(estiaiw=tis
 :no:*(estiaiwt is_idos fem stem_acc
+:no:*(estiaia_t is_idos fem stem_acc late
 
 :le:*(ete/ra
 :no:*(eter a_hs fem stem_acc
 stemacc:*(ete/ra
 
-:le:*(hdnfw=n
-:no:*(hdnf wCn_wCntos masc suff_acc suff_acc
+:le:*(hdufw=n
+:no:*(hduf wCn_wCntos masc suff_acc
 
 :le:*(hliotro/pion
 :no:*(hliotropi os_ou neut
@@ -351,10 +357,6 @@ stemacc:*(ete/ra
 :no:*(hlioupol is_ews fem
 :no:*(hliopol is_ews fem
 
-:le:*(hmixa/ra
-:no:*(hmixar a_hs fem stem_acc
-stemacc:*(hmixa/ra
-
 #noanalysis:*(hndw/r
 
 :le:*(hraeu/s
@@ -363,11 +365,8 @@ stemacc:*(hmixa/ra
 :le:*(hraia=tis
 :no:*(hraia_t is_idos fem stem_acc
 
-#:le:*(hra/kleos
-#:no:*(hrakle os_ou masc
-
 :le:*(hrakleopoli/ths
-:no:*(hrakleopoli_t hs_ou masc
+:no:*(hrakleopoli_t hs_ou masc stem_acc
 
 :le:*(hru/temis
 :no:*(hrutem is_idos fem
@@ -404,9 +403,9 @@ stemacc:*(hmixa/ra
 :le:*(iero/n
 :no:*(ier os_ou neut suff_acc suff_acc
 
-:le:*(imixa/ra
-:no:*(imixar a_hs fem stem_acc
-stemacc:*(imixa/ra
+:le:*)imi/xara
+:no:*)imixar a_hs fem
+stemacc:*(imixa/ra false see Harpers and Ptol
 
 :le:*(ipphmolgoi/
 :no:*(ipphmolg os_ou masc suff_acc pl suff_acc
@@ -428,7 +427,7 @@ stemacc:*(imixa/ra
 #noanalysis:*(ippw\n
 
 :le:*(ippwnia/ths
-:no:*(ippwniat hs_ou masc
+:no:*(ippwniat hs_ou masc stem_acc
 
 :le:*(ippwnieu/s
 :no:*(ippwni eus_ews masc suff_acc suff_acc
@@ -442,8 +441,8 @@ stemacc:*(imixa/ra
 :le:*(isto/nion
 :no:*(istoni os_ou neut
 
-:le:*(omhri/tai
-:no:*(omhrit h_hs fem pl
+:le:*(omhri=tai
+:no:*(omhri_t  hs_ou masc stem_acc
 
 :le:*(omo/lion
 :no:*(omoli os_ou neut
@@ -451,8 +450,41 @@ stemacc:*(imixa/ra
 :le:*(ra/bana
 :no:*(raban a_hs fem
 
+:le:*(rabbata/mana
+:no:*(rabbataman os_ou neut pl
+:no:*(rabbatamman os_ou neut pl
+
+:le:*(rabbatammanhno/s
+:no:*(rabbatammanhn os_h_on suff_acc
+
 :le:*(ra/benna
-:no:*(rabenn a_hs fem
+:no:*(rabenn a_hs fem sg
+:no:*(rabenn h_hs fem sg
+:no:*(raouenn a_hs fem sg
+:no:*(raouenn h_hs fem sg
+:no:*(ra/ouenn a_hs fem sg
+#consonantal ou
+
+:le:*(rabenna/ths
+:no:*(rabennat hs_ou stem_acc
+
+:le:*(rabennai=os
+:no:*(rabennai os_h_on stem_acc
+
+:le:*(rabennh/sios
+:no:*(rabennhsi os_h_on
+
+:le:*(rabenni/s
+:no:*(rabenn is_idos fem suff_acc
+
+:le:*(radanousi/a
+:no:*(radanousi h_hs fem stem_acc
+
+:le:*(radanousieu/s
+:no:*(radanousi eus_ews suff_acc masc
+
+:le:*(ra/digis
+:no:*(radig is_idos masc
 
 :le:*(ra/feia
 :no:*(rafei a_hs fem
@@ -511,7 +543,7 @@ stemacc:*(imixa/ra
 :no:*(raitin os_ou neut
 
 :le:*(raite/ai
-:no:*(raite h_hs fem pl
+:no:*(raite h_hs fem pl stem_acc
 
 :le:*(raiti/a
 :no:*(raiti a_hs stem_acc fem
@@ -524,7 +556,8 @@ stemacc:*(imixa/ra
 :wd:*(rama=|  indecl_noun neut sg
 :wd:*(rama=  indecl_noun neut sg
 
-#noanalysis:*(ramani=tai.
+:le:*(rabani=tai
+:no:*(rabani_t hs_ou masc stem_acc
 
 #noanalysis:*(ramaqa/
 
@@ -537,14 +570,20 @@ stemacc:*(imixa/ra
 :le:*(rame/sshs
 :no:*(rame/ss hs_ou stem_acc masc pers_name
 
-:le:*(raou/enna
-:no:*(raouenn a_hs fem
-
 :le:*(raou/ios
-:no:*(raoui os_ou masc stem_acc
-stemacc:*(raou/ios
+:no:*(raoui os_ou masc
 
-#noanalysis:*(rapta/
+:le:*(raou/sion
+:no:*(raousi os_ou neut
+:wd:*(raous i_iou stem_acc late
+
+:le:*(ra/pta
+:no:*(rapt os_ou neut pl
+#stephbyz
+
+:le:*(ra/ptos
+:no:*(rapt os_ou masc sg
+#stephbyz
 
 :le:*(rara/ssa
 :no:*(rarass a_hs fem
@@ -588,10 +627,11 @@ stemacc:*(raou/ios
 :le:*(re/sina
 :no:*(resin a_hs fem
 
-#noanalysis:*(rea/te
-
-:le:*(rea/tos
-:no:*(reat os_ou masc
+:le:*(rea=te
+:wd:*(rea=te indecl_noun neut sg
+:no:*(reat os_ou masc sg
+:no:*(reati os_ou neut sg
+#masc questionable but whatev
 
 :le:*(reati=nos
 :no:*(reati_n os_ou masc stem_acc
@@ -612,7 +652,8 @@ stemacc:*(raou/ios
 :no:*(rerigoni os_ou masc
 
 :le:*(resina/ths
-:no:*(resinat hs_ou masc
+:no:*(resinat hs_ou masc stem_acc
+
 
 #noanalysis:*(rh/dones
 
@@ -643,6 +684,9 @@ stemacc:*(raou/ios
 :no:*(rhgisouill a_hs fem
 
 #noanalysis:*(rhi+/dones
+
+:le:*(rhginiko/s
+:no:*(rhginik os_h_on suff_acc
 
 :le:*(rhmoi/
 :no:*(rhm os_ou masc suff_acc pl suff_acc
@@ -675,7 +719,7 @@ stemacc:*(riki/na
 :no:*(rinokorour a_hs fem sg
 
 :le:*(rinokourouri/ths
-:no:*(rinokourourit hs_ou masc
+:no:*(rinokourourit hs_ou masc stem_acc 
 
 :le:*(riousiau/a
 :no:*(riousiau a_hs fem
@@ -692,9 +736,6 @@ stemacc:*(riza/na
 
 :le:*(rizofa/goi
 :no:*(rizofag os_ou masc pl
-
-:le:*(rizou=s
-:no:*(riz oos_oou masc suff_acc suff_acc
 
 :le:*(ro/gana
 :no:*(rogan a_hs fem
@@ -738,12 +779,20 @@ stemacc:*(riza/na
 :le:*(rogandanoi/
 :no:*(rogandan os_ou masc suff_acc pl suff_acc
 
-:le:*(roi/tion
+:le:*(roi/teion
 :no:*(roiti os_ou neut
 
 :le:*(roiki/lon
 :no:*(roikil os_ou neut stem_acc
 stemacc:*(roiki/lon
+
+:le:*(ro/pousa
+:no:*(ropous a_hs fem
+
+:le:*(rwcolanoi/
+:no:*(rwcolan os_ou masc suff_acc
+:no:*(rocolan os_ou masc stem_acc
+#spelling varies
 
 :le:*(oro/skopa
 :no:*(oroskop os_ou neut pl
@@ -754,29 +803,30 @@ stemacc:*(roiki/lon
 :le:*(rou/sion
 :no:*(rousi os_ou neut
 
+:le:*(routi/kleioi
+:no:*(routiklei os_ou masc pl
+
 :le:*(rou/touloi
 :no:*(routoul os_ou masc pl
+:no:*(rotol os_ou masc pl
 
 :le:*(rou=goi
 :no:*(rou_g os_ou masc pl
 
 :le:*(rou=spai
-:no:*(rou_sp h_hs fem pl
-
+:no:*(rousp h_hs fem pl
+:wd:*(rou=spe indecl_noun
 #noanalysis:*(rou=spe
 
 :le:*(roua/na
 :no:*(rouan a_hs fem stem_acc
 stemacc:*(roua/na
 
-:le:*(roubikwn
-:no:*(roubik wn_onos masc
+:le:*(roubrika/ta
+:no:*(roubrikat a_hs fem stem_acc
 
-:le:*(roubri/kata
-:no:*(roubrikat a_hs fem
-
-:le:*(roubri/katos
-:no:*(roubrikat os_ou masc
+:le:*(roubrika/tos
+:no:*(roubrikat os_ou masc stem_acc
 
 :le:*(roudi/a
 :no:*(roudi a_hs stem_acc fem
@@ -794,13 +844,13 @@ stemacc:*(roua/na
 :no:*(roumisian a_hs fem
 
 :le:*(rounika=tai
-:no:*(rounika_t h_hs fem pl
+:no:*(rounika_t hs_ou masc stem_acc pl
 
 :le:*(rouse/llai
-:no:*(rousell h_hs fem pl
+:no:*(rousell h_hs fem pl stem_acc
 
-:le:*(rousi/kada
-:no:*(rousikad a_hs fem
+:le:*(rousika/da
+:no:*(rousikad a_hs fem stem_acc
 
 :le:*(rousibi/s
 :no:*(rousib is_idos fem suff_acc suff_acc
@@ -815,7 +865,7 @@ stemacc:*(roua/na
 :no:*(rouspi_n os_ou neut stem_acc
 
 :le:*(roussokko/rai
-:no:*(roussokkor h_hs fem pl
+:no:*(roussokkor h_hs fem pl stem_acc
 
 :le:*(rousti/kana
 :no:*(roustikan a_hs fem
@@ -826,22 +876,22 @@ stemacc:*(roua/na
 :le:*(routh=noi
 :no:*(routh_n os_ou masc pl
 
-:le:*(routou/piai
-:no:*(routoupi h_hs fem pl
+:le:*(routoupi/ai
+:no:*(routoupi h_hs fem pl stem_acc
 
 #noanalysis:*(row/b
 
 :le:*(ru/esion
 :no:*(ruesi os_ou neut
 
-:le:*(ru/pai
-:no:*(rup h_hs fem pl
+:le:*(ru/pes
+:no:*(ru y_pos fem pl
+:no:*(ru_ y_pos fem pl
+:no:*(rup h_hs fem nom pl late
+#quant varies aesch
 
-:le:*(ru/pos
-:no:*(rup os_ou masc
-
-:le:*(ru/y
-:no:*(ruy y_pos masc ant_acc
+:le:*(rupai=os
+:no:*(rupai os_h_on stem_acc
 
 :le:*(rubasteino/s
 :no:*(rubastein os_ou masc suff_acc suff_acc
@@ -874,6 +924,18 @@ stemacc:*(roua/na
 
 #noanalysis:*(rw=s
 
+:le:*(rwgw/
+:no:*(rwg w_oos fem suff_acc
+
+:le:*(rw/gioi
+:no:*(rwgi os_ou masc
+
+:le:*(rwgmoi/
+:no:*(rwgm os_ou masc pl suff_acc
+
+:le:*(rwgmi/ths
+:no:*(rwgmi_t hs_ou masc stem_acc
+
 :le:*(rwcolanoi/
 :no:*(rwcolan os_ou masc suff_acc pl suff_acc
 
@@ -889,6 +951,13 @@ stemacc:*(roua/na
 :le:*(rwme/lios
 :no:*(rwmeli os_ou masc
 #not found what data error?
+
+:le:*(rwso/s
+:no:*(rws os_ou fem suff_acc
+
+:le:*(rwsiko/s
+:no:*(rwsik os_h_on suff_acc
+:no:*(rwssik os_h_on suff_acc
 
 :le:*(spani/a
 :no:*(spani a_hs stem_acc fem
@@ -909,16 +978,29 @@ stemacc:*(roua/na
 :no:*(udrami eus_ews masc suff_acc
 
 :le:*(udrea/ths
-:no:*(udreat hs_ou masc
+:no:*(udreat hs_ou masc stem_acc
 
 :le:*(udriako/s
 :no:*(udriak os_ou masc suff_acc
 
+:le:*(udrou=s
+:no:*(udr oeis_oentos contr suff_acc masc fem sg
+
+:le:*(udrou/ntios
+:no:*(udrounti os_h_on
+
 :le:*(udrou=ssa
-:no:*(udrou_ss a_hs fem
+:no:*(udrouss a_hs fem stem_acc
+:no:*(udrous a_hs fem stem_acc
+:no:*(udrous a_hs fem late
+
+:le:*(udrousai=os
+:no:*(udrousai os_h_on  stem_acc
+:no:*(udrousi os_h_on  stem_acc
+
 
 :le:*(uelh/ths
-:no:*(uelht hs_ou masc
+:no:*(uelht hs_ou masc stem_acc
 
 #noanalysis:*(ugrei=s
 
@@ -935,7 +1017,7 @@ stemacc:*(roua/na
 :no:*(ule h_hs fem
 
 :le:*(uli/as
-:no:*(uli hs_ou masc
+:no:*(uli hs_ou masc stem_acc
 
 :le:*(ulofa/goi
 :no:*(ulofag os_ou masc pl
@@ -958,8 +1040,11 @@ stemacc:*(roua/na
 :le:*(uperbo/reioi
 :no:*(uperborei os_ou masc pl
 
+:le:*(uperde/cion
+:no:*(uperdeci os_ou neut
+
 :le:*(uria/ths
-:no:*(uriat hs_ou masc
+:no:*(uriat hs_ou masc stem_acc
 
 :le:*(ursaki/na
 :no:*(ursakin a_hs fem stem_acc
@@ -975,13 +1060,13 @@ stemacc:*(ursaki/na
 :no:*(uyhl h_hs fem
 
 :le:*(uyhli/ths
-:no:*(uyhlit hs_ou masc
+:no:*(uyhli_t hs_ou masc stem_acc
 
 :le:*(uyhlopoli/ths
 :no:*(uyhlopoli_t hs_ou masc stem_acc
 
 :le:*(uyou=s
-:no:*(uy oos_oou masc suff_acc suff_acc
+:no:*(uy oeis_oentos masc suff_acc
 
 :le:*(wri/a
 :no:*(wri a_hs stem_acc fem
@@ -1033,6 +1118,9 @@ stemacc:*(ursaki/na
 
 :le:*)agarhnoi/
 :no:*)agarhn os_ou masc suff_acc
+
+:le:*)agalassei=s
+:no:*)agalass eus_ews masc suff_acc
 
 :le:*)/agaroi
 :no:*)agar os_ou masc pl
@@ -1138,6 +1226,7 @@ stemacc:*(ursaki/na
 
 :le:*)/amastris
 :no:*)amastr is_idos fem
+:no:*)amastr is_ews fem
 
 :le:*)/ambason
 :no:*)ambas os_ou neut
@@ -1167,8 +1256,8 @@ stemacc:*(ursaki/na
 :le:*)/amneios
 :no:*)amnei os_ou masc
 
-:le:*)/amnias
-:no:*)amni hs_ou masc doric aeolic
+:le:*)amni/as
+:no:*)amni hs_ou masc stem_acc doric aeolic
 
 :le:*)/amustis
 :no:*)amust is_idos fem
@@ -1218,16 +1307,17 @@ stemacc:*(ursaki/na
 :le:*)/aqlibis
 :no:*)aqlib is_idos fem
 
-:le:*)/aquras
-:no:*)aqur hs_ou masc
-
-#noanalysis:*)/arabes
+:le:*)aqu/ras
+:no:*)aqur hs_ou masc stem_acc
 
 :le:*)/arabis
 :no:*)arab is_idos fem
 
 :le:*)/araca
 :no:*)arac a_hs fem
+
+:le:*)/aragos
+:no:*)arag os_ou masc
 
 :le:*)/arados
 :no:*)arad os_ou masc
@@ -1250,11 +1340,6 @@ stemacc:*(ursaki/na
 
 :le:*)/araxqos
 :no:*)araxq os_ou masc
-
-#noanalysis:*)/aray;this one exists now
-
-:le:*)/areias
-:no:*)arei hs_ou masc doric aeolic
 
 :le:*)/argennon
 :no:*)argenn os_ou neut
@@ -1285,6 +1370,9 @@ stemacc:*(ursaki/na
 
 :le:*)/arsa
 :no:*)ars a_hs fem
+
+:le:*)/arsamos
+:no:*)arsam os_ou masc geog_name
 
 :le:*)/arshsa
 :no:*)arshs a_hs fem
@@ -1421,9 +1509,6 @@ stemacc:*(ursaki/na
 
 :le:*)/elaios
 :no:*)elai os_ou masc
-
-:le:*)/elaiou=s
-:no:*)elai oos_oou masc suff_acc suff_acc
 
 :le:*)/elgios
 :no:*)elgi os_ou masc
@@ -1568,6 +1653,17 @@ stemacc:*(ursaki/na
 #:le:*)oa/seis
 #:no:*)oas is_ews fem
 
+:le:*)/oanos
+:no:*)oan os_ou masc fem
+
+:le:*)/oacos
+:no:*)oac os_ou fem suff_acc
+:no:*)oac os_ou masc
+
+:le:*)oa/cios
+:no:*)oaci os_h_on
+
+
 :le:*)/oboulh/nsioi
 :no:*)oboulhnsi os_ou masc pl
 
@@ -1622,8 +1718,18 @@ stemacc:*(ursaki/na
 :no:*)ol oeis_oentos fem
 #gender guess
 
+:le:*)omanoi/
+:no:*)oman os_ou masc pl suff_acc
+
 :le:*)/omana
-:no:*)oman a_hs fem
+:no:*)oman os_ou neut
+#also omanon it looks like
+
+:le:*)omaneu/s
+:no:*)oman eus_ews masc suff_acc
+
+:le:*)omanitiko/s
+:no:*)omanitik os_h_on
 
 :le:*)/omboi
 :no:*)omb os_ou masc pl
@@ -1717,7 +1823,11 @@ stemacc:*(ursaki/na
 :no:*)abakaini_n os_ou masc stem_acc
 
 :le:*)abali/ths
-:no:*)abalit hs_ou masc
+:no:*)abali_t hs_ou masc stem_acc
+
+:le:*)abarneu/s
+:no:*)abarn eus_ews suff_acc masc
+:no:*)abarnai os_h_on stem_acc
 
 :le:*)abasgoi/
 :no:*)abasg os_ou masc suff_acc pl suff_acc
@@ -1735,12 +1845,12 @@ stemacc:*(ursaki/na
 :no:*)abilhn os_ou masc suff_acc suff_acc
 
 :le:*)abo/rras
-:no:*)aborr hs_ou masc
+:no:*)aborr hs_ou masc stem_acc
 
 #noanalysis:*)aborigi=nes
 
 :le:*)abou/ras
-:no:*)abour hs_ou masc
+:no:*)abour hs_ou masc stem_acc
 
 :le:*)aboudi/akon
 :no:*)aboudiak os_ou neut
@@ -1767,7 +1877,7 @@ stemacc:*(ursaki/na
 :no:*)aci a_hs fem
 
 :le:*)acia/khs
-:no:*)aciak hs_ou masc
+:no:*)aciak hs_ou masc stem_acc
 
 :le:*)aciou/polis
 :no:*)acioupol is_ews fem geog_name
@@ -1776,10 +1886,8 @@ stemacc:*(ursaki/na
 :no:*)ac os_ou masc suff_acc suff_acc
 
 :le:*)acoumi/ths
-:no:*)acoumit hs_ou masc
-
-:le:*)acwmi/ths
-:no:*)acwmit hs_ou masc
+:no:*)acoumi_t hs_ou masc stem_acc
+:no:*)acwmi_t hs_ou masc stem_acc
 
 :le:*)ada/nh
 :no:*)adan h_hs fem
@@ -1797,7 +1905,7 @@ stemacc:*(ursaki/na
 :no:*)adan eus_ews masc suff_acc suff_acc
 
 :le:*)adi/as
-:no:*)adi hs_ou masc
+:no:*)adi hs_ou masc stem_acc
 
 :le:*)adi/s
 :no:*)ad is_idos fem suff_acc suff_acc
@@ -1806,10 +1914,11 @@ stemacc:*(ursaki/na
 :no:*)adiachn h_hs fem suff_acc suff_acc
 
 :le:*)adou/as
-:no:*)adou hs_ou masc doric aeolic
+:no:*)adou hs_ou masc doric aeolic stem_acc
+:no:*)ado hs_ou masc doric aeolic stem_acc
 
 :le:*)adou/las
-:no:*)adoul hs_ou masc doric aeolic
+:no:*)adoul hs_ou masc stem_acc doric aeolic
 
 #noanalysis:*)adou/lei
 
@@ -1830,7 +1939,7 @@ stemacc:*(ursaki/na
 #noanalysis:*)adrai+stai/
 
 :le:*)adrami=tai
-:no:*)adrami_t h_hs fem pl
+:no:*)adrami_t hs_ou masc stem_acc
 
 :le:*)adramu/ttion
 :no:*)adramuttei os_ou neut
@@ -1843,14 +1952,16 @@ stemacc:*(ursaki/na
 :no:*)adramutin os_h_on  suff_acc late
 
 :le:*)adrani/ths
-:no:*)adranit hs_ou masc
+:no:*)adrani_t hs_ou masc stem_acc
+:no:*(adrani_t hs_ou masc stem_acc
 
 :le:*)adrasso/s
 :no:*)adrass os_ou masc suff_acc suff_acc
 
-:le:*)aela/tai
-:no:*)aelat h_hs fem pl
-
+:le:*)arela=te
+:no:*)arelat h_hs fem
+:wd:*)arela=te indecl_noun
+:no:*)arelat os_ou neut
 #noanalysis:*)aendw/r
 
 :le:*)afetai=os
@@ -1904,7 +2015,7 @@ stemacc:*(ursaki/na
 :no:*)agkwni os_ou masc
 
 :le:*)agkwni/ths
-:no:*)agkwnit hs_ou masc
+:no:*)agkwni_t hs_ou masc stem_acc
 
 #noanalysis:*)agraei=s
 
@@ -1997,7 +2108,7 @@ stemacc:*)aki/la
 #noanalysis:*)akraioi\
 
 :le:*)akria/ths
-:no:*)akriat hs_ou masc
+:no:*)akria_t hs_ou masc stem_acc
 
 #noanalysis:*)akriai/
 
@@ -2015,7 +2126,7 @@ stemacc:*)aki/la
 :no:*)akroqw os_ou masc
 
 :le:*)akroqwi/ths
-:no:*)akroqwit hs_ou masc
+:no:*)akroqwi_t hs_ou masc stem_acc
 
 :le:*)akrw/reia
 :no:*)akrwrei a_hs fem
@@ -2049,9 +2160,6 @@ stemacc:*)aki/la
 #noanalysis:*)alabastra\
 
 #noanalysis:*)alabastrino\n
-
-:le:*)alalkom/enai
-:no:*)alalkomen h_hs fem pl
 
 :le:*)alanoi/
 :no:*)alan os_ou masc suff_acc pl suff_acc
@@ -2094,7 +2202,8 @@ stemacc:*)aki/la
 :no:*)aletri os_ou neut
 
 :le:*)alea/ths
-:no:*)aleat hs_ou masc
+:no:*)alea_t hs_ou masc stem_acc
+:no:*)alea_t is_idos fem stem_acc
 
 :le:*)alei=os
 :no:*)alei_ os_ou masc
@@ -2109,12 +2218,12 @@ stemacc:*)aki/la
 :no:*)alhti os_ou neut
 
 :le:*)ali/feira
-:no:*)alifeir a_hs fem
-:no:*)alifhr a_hs fem
+:no:*)alifeir a_hs fem sg
+:no:*)alifhr a_hs fem sg
 
 :le:*)alifeireu/s
-:no:*)alifeir eus_ews masc suff_acc is_ethnic
-:no:*)alifhr eus_ews masc suff_acc is_ethnic
+:no:*)alifeir eus_ews masc suff_acc
+:no:*)alifhr eus_ews masc suff_acc 
 
 :le:*)alifhrai=os
 :no:*)alifhrai_ os_ou masc
@@ -2137,21 +2246,20 @@ stemacc:*)aki/la
 :no:*)allaliai_ os_ou masc
 
 :le:*)allari/a
-:no:*)allari a_hs stem_acc fem
+:no:*)allari h_hs stem_acc fem
 
 :le:*)allaria/ths
-:no:*)allariat hs_ou masc
+:no:*)allaria_t hs_ou masc
 
 #noanalysis:*)allifai/
 
-#noanalysis:*)allo/briges
+:le:*)allo/briges
+:no:*)allobri c_gos ant_acc masc
+:no:*)allobro c_gos ant_acc masc
+:no:*)allobru c_gos ant_acc masc
 
-#noanalysis:*)allo/broges
-
-#noanalysis:*)allo/bruges
-
-:le:*)allo/trigai
-:no:*)allotrig h_hs fem pl
+:le:*)allo/triges
+:no:*)allotri c_gos ant_acc masc
 
 :le:*)allo/eira
 :no:*)alloeir a_hs fem
@@ -2169,7 +2277,7 @@ stemacc:*)aki/la
 :no:*)alop eus_ews masc suff_acc suff_acc
 
 :le:*)alopi/ths
-:no:*)alopit hs_ou masc
+:no:*)alopi_t hs_ou masc stem_acc
 
 :le:*)alou/ntion
 :no:*)alounti os_ou neut
@@ -2177,23 +2285,21 @@ stemacc:*)aki/la
 :le:*)alpeina/
 :no:*)alpein os_ou neut suff_acc pl
 
-:le:*)alphno/s
-:no:*)alphn os_ou masc suff_acc suff_acc
-
 :le:*)apene/stai
 :no:*)apenest h_hs stem_acc fem
 #decl unclear
 
 :le:*)apenni=nos
-:no:*)apenni_n os_ou masc stem_acc place
+:no:*)apenni_n os_h_on stem_acc
+:no:*)apenni_n os_h_on
+:no:*)apennei os_h_on
+:no:*)apennni os_h_on
 
 :le:*)eruqrai/
 :no:*)eruqr	h_hs fem pl suff_acc geog_name
 
-#noanalysis:*)alphno\s
-
 :le:*)alphnoi/
-:no:*)alphn os_ou masc suff_acc pl suff_acc
+:no:*)alphn os_ou masc suff_acc
 
 :le:*)alqai=os
 :no:*)alqai_ os_ou masc
@@ -2216,9 +2322,10 @@ stemacc:*)aki/la
 :no:*)alwpekonnhs os_ou fem
 
 :le:*)alwri/ths
-:no:*)alwrit hs_ou masc
+:no:*)alwri_t hs_ou masc stem_acc
+:no:*)alwri_t is_idos fem stem_acc
 
-:le:*)ama/rdos
+:le:*)/amardos
 :no:*)amard os_ou masc
 
 :le:*)ama/runqos
@@ -2228,7 +2335,7 @@ stemacc:*)aki/la
 :no:*)amasei a_hs fem
 
 :le:*)amalhki=tai
-:no:*)amalhki_t hs_ou masc pl
+:no:*)amalhki_t hs_ou masc pl stem_acc
 
 :le:*)amani/des
 :no:*)aman is_idos fem suff_acc pl suff_acc
@@ -2259,19 +2366,32 @@ stemacc:*)aki/la
 
 #noanalysis:*)amaqa/
 
+:le:*)/amaqa
+:no:*)amaq os_ou neut pl
+
+:le:*)ama/qh
+:no:*)amaq h_hs fem stem_acc sg
+
+:le:*)/amaqos
+:no:*)amaq os_ou masc
+
+:le:*)amaqou=sa
+:no:*)amaqous a_hs stem_acc fem
+
 :le:*)amaqou/sios
 :aj:*)amaqousi os_h_on
 :aj:*)amaqounti os_h_on
+:aj:*(amaqousi os_h_on rare
 
 :le:*)amaqou=s
 :no:*)amaq oeis_oentos masc fem suff_acc
-:no:*)amaq oos_oou masc fem suff_acc rare
+:wd:*)amaqou=n oeis_oentos fem acc late
 
 :le:*)amardoi/
 :no:*)amard os_ou masc suff_acc pl suff_acc
 
 :le:*)amaria/kai
-:no:*)amariak h_hs fem pl
+:no:*)amariak hs_ou masc stem_acc
 
 :le:*)amaru/sios
 :no:*)amarusi os_ou masc
@@ -2289,19 +2409,19 @@ stemacc:*)aki/la
 :no:*)amastrian os_ou masc suff_acc suff_acc
 
 :le:*)ambasi/ths
-:no:*)ambasit hs_ou masc
+:no:*)ambasi_t hs_ou masc stem_acc
 
 :le:*)amba/stai
-:no:*)ambast hs_ou masc pl stem_acc
+:no:*)ambast hs_ou masc  stem_acc
 
 :le:*)amba/sths
 :no:*)ambast hs_ou masc sg stem_acc
 
 :le:*)ambau=tai
-:no:*)ambaut hs_ou masc pl stem_acc
+:no:*)ambaut hs_ou masc  stem_acc
 
 :le:*)ambianoi/
-:no:*)ambian os_ou masc pl suff_acc
+:no:*)ambian os_ou masc  suff_acc
 
 :le:*)ambladeu/s
 :no:*)amblad eus_ews masc suff_acc suff_acc
@@ -2384,14 +2504,17 @@ stemacc:*)aki/la
 :no:*)amidhn os_ou masc suff_acc suff_acc
 
 :le:*)amishno/s
-:no:*)amishn os_ou masc suff_acc suff_acc
+:no:*)amishn os_h_on suff_acc suff_acc
+
+:le:*)amisei=s
+:no:*)amis eus_ews masc suff_acc
 
 :le:*)amiso/s
-:no:*)amis os_ou masc suff_acc suff_acc
+:no:*)amis os_ou fem suff_acc
+:no:*)amiss os_ou fem suff_acc
 
 :le:*)ammai/dara
 :no:*)ammaidar a_hs fem
-
 
 :le:*)amma=n
 :wd:*)amma=n indecl_noun neut sg
@@ -2399,7 +2522,7 @@ stemacc:*)aki/la
 :le:*)ammani=tai
 :no:*)ammani_t hs_ou masc stem_acc
 :no:*)ammaneit hs_ou masc stem_acc
-:no:*)ammanit hs_ou masc stem_acc
+:no:*)ammanit hs_ou masc stem_acc late
 
 #noanalysis:*)ammaou=s.
 
@@ -2414,7 +2537,7 @@ stemacc:*)aki/la
 :no:*)amwri os_ou neut
 
 :le:*)amorgi/ths
-:no:*)amorgit hs_ou masc
+:no:*)amorgit hs_ou masc stem_acc
 
 :le:*)amorgi=nos
 :no:*)amorgi_n os_ou masc stem_acc
@@ -2477,7 +2600,7 @@ stemacc:*)aki/la
 :no:*)anak h_hs stem_acc fem
 
 :le:*)anaria/kai
-:no:*)anariak h_hs fem pl
+:no:*)anariak hs_ou masc stem_acc
 
 :le:*)anda/nios
 :no:*)andani os_ou masc
@@ -2559,7 +2682,7 @@ stemacc:*)anqa/na
 :no:*)anqhdoni os_ou masc
 
 :le:*)anqhdoni/ths
-:no:*)anqhdonit hs_ou masc
+:no:*)anqhdonit hs_ou masc stem_acc
 
 :le:*)anqullai=os
 :no:*)anqullai_ os_ou masc stem_acc
@@ -2571,8 +2694,8 @@ stemacc:*)anqa/na
 :no:*)ansin os_ou neut
 #just a guess
 
-:le:*)anstakhni/s
-:no:*)anstakhn is_idos fem suff_acc suff_acc
+:le:*)astakhno/s
+:no:*)astakhn os_h_on suff_acc suff_acc
 #not found
 
 :le:*)anta/rados
@@ -2596,8 +2719,12 @@ stemacc:*)anqa/na
 :no:*)antani os_ou neut pl
 #ah well, blocking the compound vbs
 
-:le:*)ante/mnai
-:no:*)antemn h_hs fem pl
+:le:*)/antemna
+:no:*)antemn a_hs fem
+:no:*)antemn a_hs fem stem_acc
+
+:le:*)antemna/ths
+:no:*)antemna_t hs_ou masc stem_acc
 
 :le:*)anti/fellos
 :no:*)antifell os_ou masc
@@ -2618,9 +2745,6 @@ stemacc:*)anqa/na
 
 :le:*)anti/polis
 :no:*)antipol is_ews fem geog_name
-
-#:le:*)antifellei/ths
-#:no:*)antifelleit hs_ou masc
 
 :le:*)antifelli/ths
 :no:*)antifelli_t hs_ou masc stem_acc
@@ -2651,7 +2775,7 @@ stemacc:*)anqa/na
 :no:*)antipatr is_idos fem  suff_acc
 
 :le:*)antipatri/ths
-:no:*)antipatrit hs_ou masc
+:no:*)antipatri_t hs_ou masc stem_acc
 
 :le:*)antissai=os
 :no:*)antissai_ os_ou masc stem_acc
@@ -2663,7 +2787,7 @@ stemacc:*)anqa/na
 :no:*)anqull a_hs fem
 :no:*)anqull a_hs fem stem_acc
 :no:*)antull a_hs fem
-:no:*)antul a_hs fem stem_acc
+:no:*)antul a_hs fem stem_acc sg
 
 :le:*)aoui+/a
 :no:*)aoui+ a_hs fem
@@ -2701,7 +2825,7 @@ stemacc:*)anqa/na
 :no:*)aperant os_ou masc suff_acc suff_acc
 
 :le:*)aperlei/ths
-:no:*)aperleit hs_ou masc
+:no:*)aperleit hs_ou masc stem_acc
 
 :le:*)api/olai
 :no:*)apiol h_hs fem pl
@@ -2713,13 +2837,7 @@ stemacc:*)anqa/na
 :no:*)apobaqm os_ou masc pl
 
 :le:*)apo/kopa
-:no:*)apokop a_hs fem
-
-:le:*)apoauo/osota
-:no:*)apoauoosot a_hs fem
-
-:le:*)apoba/tana
-:no:*)apobatan a_hs fem
+:no:*)apokop os_ou neut pl
 
 :le:*)apollwni/s
 :no:*)apollwn is_idos fem suff_acc suff_acc
@@ -2769,18 +2887,18 @@ stemacc:*)anqa/na
 :no:*)aqhnaiw n_nos masc stem_acc pl
 
 :le:*)aqlibi/ths
-:no:*)aqlibit hs_ou masc
+:no:*)aqlibit hs_ou masc stem_acc
 
 :le:*)aqwi/ths
-:no:*)aqwit hs_ou masc
+:no:*)aqwit hs_ou masc stem_acc
 
 #noanalysis:*)ara/d
 
 :le:*)ara/ggas
-:no:*)aragg hs_ou masc doric aeolic
+:no:*)aragg hs_ou masc doric aeolic stem_acc
 
 :le:*)ara/gkas
-:no:*)aragk hs_ou masc doric aeolic
+:no:*)aragk hs_ou masc doric aeolic stem_acc
 
 :le:*)ara/i+nos
 :no:*)arai+n os_ou masc
@@ -2829,16 +2947,12 @@ stemacc:*)arabri/ga
 :le:*)araxw/toi
 :no:*)araxwt os_ou masc pl
 
-:le:*)araxw=tai
-:no:*)araxw_t h_hs fem pl
+:le:*)araxwto/s
+:no:*)araxwt  hs_ou masc stem_acc
+:no:*)araxwt os_ou masc suff_acc
 
 :le:*)araxwsi/a
 :no:*)araxwsi a_hs stem_acc fem
-
-#noanalysis:*)araxwsi/a;
-
-:le:*)araxwto/s
-:no:*)araxwt os_ou masc suff_acc
 
 :le:*)arbakai=os
 :no:*)arbakai_ os_ou masc stem_acc
@@ -2906,11 +3020,13 @@ stemacc:*)ardau/da
 :le:*)/argion
 :no:*)argi os_ou neut
 
-:le:*)argi/ta
-:no:*)argit a_hs fem stem_acc
+:le:*)argi/tas
+:no:*)argit hs_ou masc stem_acc
 
 :le:*)arginou=sai
-:no:*)arginou_s h_hs fem pl
+:no:*)arginous a_hs fem stem_acc
+:no:*)arginouss a_hs fem stem_acc
+:no:*)arginous a_hs fem late
 
 :le:*)argippai=oi
 :no:*)argippai_ os_ou masc pl
@@ -2945,11 +3061,12 @@ stemacc:*)ardau/da
 :no:*)ariti os_ou neut
 
 :le:*)aria/kai
-:no:*)ariak h_hs fem pl
+:no:*)ariak hs_ou masc stem_acc pl
+
+:le:*)ariakh/
+:no:*)ariak h_hs suff_acc fem
 
 #noanalysis:*)aria/spi
-
-#noanalysis:*)ariakh\
 
 :le:*)ariasso/s
 :no:*)ariass os_ou masc suff_acc suff_acc
@@ -3008,18 +3125,18 @@ stemacc:*)ardau/da
 #noanalysis:*)arnw)n
 
 :le:*)arotre/bai
-:no:*)arotreb h_hs fem pl
+:no:*)arotreb hs_ou masc stem_acc
 
-#noanalysis:*)arou)ki
+#noanalysis:*)aroukki/
 
-:le:*)arou)nda
-:no:*)arou)nd a_hs fem
+:le:*)arou=nda
+:no:*)around a_hs fem stem_acc
 
 :le:*)arou/arnoi
 :no:*)arouarn os_ou masc pl
 
 :le:*)aroua/lths
-:no:*)aroualt hs_ou masc
+:no:*)aroualt hs_ou masc stem_acc
 
 :le:*)arouakoi/
 :no:*)arouak os_ou masc suff_acc pl suff_acc
@@ -3085,14 +3202,7 @@ stemacc:*)ardau/da
 :no:*)artacathn os_ou masc suff_acc suff_acc
 
 :le:*)artacia/sata
-:no:*)artaciasat a_hs fem
-
-:le:*)artaciasw/ta
-:no:*)artaciaswt a_hs fem stem_acc
-stemacc:*)artaciasw/ta
-
-:le:*)artagh)rai
-:no:*)artagh)r h_hs fem pl
+:no:*)artaciasat os_ou neut pl
 
 :le:*)artai=a
 :no:*)artai_ a_hs fem
@@ -3141,8 +3251,9 @@ stemacc:*)asa/ma
 
 #noanalysis:*)asai=i
 
-:le:*)asbu=tai
-:no:*)asbu_t h_hs fem pl
+:le:*)asbu/sths
+:no:*)asbu_t hs_ou masc stem_acc
+#following DGE
 
 :le:*)asi/sion
 :no:*)asisi os_ou neut
@@ -3163,10 +3274,11 @@ stemacc:*)asa/ma
 :no:*)askalwn is_idos fem suff_acc suff_acc
 
 :le:*)askalwni/ths
-:no:*)askalwnit hs_ou masc
+:no:*)askalwni_t hs_ou masc stem_acc
+:no:*)askalwni_t is_idos stem_acc fem
 
 :le:*)askata/gkas
-:no:*)askatagk hs_ou masc doric aeolic
+:no:*)askatagk hs_ou masc doric aeolic stem_acc
 
 :le:*)askibou/rgion
 :no:*)askibourgi os_ou neut
@@ -3262,10 +3374,10 @@ stemacc:*)astakh/nos
 #noanalysis:*)asteria/
 
 :le:*)asteriw/ths
-:no:*)asteriwt hs_ou masc
+:no:*)asteriwt hs_ou masc stem_acc
 
 :le:*)asth/nas
-:no:*)asthn hs_ou masc doric aeolic
+:no:*)asthn hs_ou masc doric aeolic stem_acc
 
 :le:*)astou/rioi
 :no:*)astouri os_ou masc pl
@@ -3391,16 +3503,19 @@ stemacc:*)astuuri/ka
 :no:*)axarak a_hs fem
 
 :le:*)axa/ths
-:no:*)axat hs_ou masc
+:no:*)axat hs_ou masc stem_acc
 
 :le:*)axe/rrai
-:no:*)axerr h_hs fem pl
+:no:*)axerr h_hs fem pl stem_acc
+
+:le:*)axerrai=os
+:no:*)axerrai os_ou stem_acc masc
 
 :le:*)axerdou/sios
 :no:*)axerdousi os_ou masc
 
 :le:*)axerdou=s
-:no:*)axerd oos_oou masc suff_acc suff_acc
+:no:*)axerd oeis_oentos masc suff_acc
 
 :le:*)axeronti/s
 :no:*)axeront is_idos fem suff_acc suff_acc
@@ -3431,7 +3546,8 @@ stemacc:*)astuuri/ka
 :no:*)azwti os_ou masc
 
 :le:*)azwri/ths
-:no:*)azwrit hs_ou masc
+:no:*)azwrit hs_ou masc stem_acc
+:no:*)azwreat hs_ou masc stem_acc 
 
 :le:*)eba/ghna
 :no:*)ebaghn a_hs fem
@@ -3522,7 +3638,7 @@ stemacc:*)ela/na
 :no:*)elafonhs os_ou masc
 
 :le:*)elai+/ths
-:no:*)elai+t hs_ou masc
+:no:*)elai_+t hs_ou masc stem_acc
 
 :le:*)elami=tai
 :no:*)elami_t hs_ou masc stem_acc
@@ -3555,13 +3671,17 @@ stemacc:*)ela/na
 :le:*)elaiou=s
 :no:*)elai oeis_oentos masc suff_acc
 :no:*)ele oeis_oentos masc suff_acc
+:wd:*)elaiounto/qen adverb
+:wd:*)elaiou=nta/de adverb
+:wd:*)elaiounta/de adverb
+:wd:*)elaiou=si adverb
 
 :le:*)eleuqero/polis
 :no:*)eleuqeropol is_ews fem
 :no:*)eleuqeroupol is_ews fem
 
 :le:*)eleuqeropoli/ths
-:no:*)eleuqeropoli_t hs_ou masc
+:no:*)eleuqeropoli_t hs_ou masc stem_acc
 
 :le:*)eleu/qeros
 :no:*)eleuqer os_ou masc
@@ -3607,7 +3727,8 @@ stemacc:*)ela/na
 :le:*)emmaou=s
 :no:*)emma w_oos fem suff_acc
 :no:*)emma oeis_oentos fem suff_acc
-:wd:*)emmaou/s w_oos fem nom sg
+:wd:*)emmaou/s indecl_noun fem sg
+:wd:*)emmaou= oeis_oentos fem gen sg late
 
 :le:*)empere/sion
 :no:*)emperesi os_ou neut
@@ -3691,14 +3812,14 @@ stemacc:*)ela/na
 :no:*)eporedi a_hs stem_acc fem
 
 :le:*)eptakomh=tai
-:no:*)eptakomh_t h_hs fem pl
+:no:*)eptakomht hs_ou masc stem_acc pl
 
 :le:*)erai/
 :no:*)er h_hs fem pl suff_acc
 :no:*ai(r h_hs fem  pl suff_acc
 
 :le:*)erannabo/as
-:no:*)erannabo hs_ou masc doric aeolic
+:no:*)erannabo hs_ou masc doric aeolic stem_acc
 
 :le:*)erasi=nos
 :no:*)erasi_n os_ou masc stem_acc
@@ -3802,7 +3923,7 @@ stemacc:*)ela/na
 :no:*)exeidwr os_ou masc
 
 :le:*)exetla/ths
-:no:*)exetlat hs_ou masc
+:no:*)exetlat hs_ou masc stem_acc
 
 :le:*)exetrano/s
 :no:*)exetran os_ou masc suff_acc suff_acc
@@ -3828,7 +3949,7 @@ stemacc:*)ela/na
 :no:*)hligg a_hs fem
 
 :le:*)hlia/dhs
-:no:*)hliad hs_ou masc
+:no:*)hliad hs_ou masc stem_acc
 
 :le:*)hmeri/ta
 :no:*)hmerit a_hs fem stem_acc
@@ -3897,7 +4018,7 @@ stemacc:*)hmeri/ta
 :no:*)iati os_ou masc pl
 
 :le:*)ia=stai
-:no:*)ia_st h_hs fem pl
+:no:*)ia_st hs_ou masc stem_acc pl
 
 #noanalysis:*)iabadi/ou
 
@@ -3912,19 +4033,16 @@ stemacc:*)hmeri/ta
 #noanalysis:*)iabw/x
 
 :le:*)iaca/rths
-:no:*)iacart hs_ou masc
+:no:*)iacart hs_ou masc stem_acc
 
 :le:*)iacama/tai
-:no:*)iacamat h_hs fem pl
+:no:*)iacamat hs_ou masc stem_acc
 
-:le:*)iacama=tai
-:no:*)iacama_t h_hs fem pl
+:le:*)iaiti/a
+:no:*)iaiti h_hs fem stem_acc
 
 :le:*)iaiti=nos
 :no:*)iaiti_n os_ou masc stem_acc
-
-:le:*)iaitinwn
-:no:*)iaitin wn_onos masc
 
 :le:*)iakketanoi/
 :no:*)iakketan os_ou masc suff_acc pl suff_acc
@@ -3963,8 +4081,8 @@ stemacc:*)hmeri/ta
 
 #noanalysis:*)iazuges
 
-:le:*)iberi/ggai
-:no:*)iberigg h_hs fem pl
+:le:*)ibhri/ggai
+:no:*)ibhrigg hs_ou stem_acc masc pl
 
 #noanalysis:*)ibi/wnes
 
@@ -3974,7 +4092,7 @@ stemacc:*)hmeri/ta
 :no:*)ibwni os_ou neut
 
 :le:*)icoma/tai
-:no:*)icomat h_hs fem pl
+:no:*)icomat hs_ou stem_acc masc pl
 
 :le:*)ida/lion
 :no:*)idali os_ou neut
@@ -3992,23 +4110,29 @@ stemacc:*)hmeri/ta
 :no:*)idoumai_ a_hs fem
 
 :le:*)idria/s
-:no:*)idri hs_ou masc suff_acc suff_acc
+:no:*)idria s_dos stem_acc fem
 
 :le:*)ie/ths
-:no:*)iet hs_ou masc
+:no:*)iet hs_ou masc stem_acc
 
 #noanalysis:*)iemnaa/
 
-:le:*)ierixou=s
-:no:*)ierix oos_oou masc suff_acc suff_acc
+:le:*(ierixw/
+:no:*(ierix w_oos suff_acc fem
+:no:*)ierix w_oos suff_acc fem
+:no:*(ierix oeis_oentos suff_acc fem
+:no:*)ierix oeis_oentos suff_acc fem
+:wd:*)ierixw/ indecl_noun fem
+:wd:*(ierixw/ indecl_noun fem
+:wd:*)ierixw/ indecl_noun fem
+:wd:*(ierixw= indecl_noun fem
+:wd:*(ierixw=| indecl_noun fem dat sg 
+:wd:*)ierixw=| indecl_noun fem dat sg
+:wd:*)iereixw/ indecl_noun fem
 
-:le:*)ierixw/
-:no:*)ierix ws_wos fem suff_acc suff_acc
-
-#noanalysis:*)ietai/
-
-:le:*)ietai/
-:no:*)iet h_hs suff_acc fem pl
+:le:*)ie/tai
+:no:*)iet h_hs stem_acc fem pl late
+:no:*)iet h_hs suff_acc fem pl late
 
 :le:*)ietai=os
 :no:*)ietai_ os_h_on stem_acc
@@ -4030,7 +4154,7 @@ stemacc:*)hmeri/ta
 :no:*)ihluss os_ou masc
 
 :le:*)ih/ths
-:no:*)iht hs_ou masc
+:no:*)iht hs_ou masc stem_acc
 
 :le:*)iko/nioi
 :no:*)ikoni os_ou masc pl
@@ -4095,10 +4219,10 @@ stemacc:*)hmeri/ta
 :no:*)inaxwri os_ou neut
 
 :le:*)indapra=qai
-:no:*)indapra_q h_hs fem pl
+:no:*)indapra_q  hs_ou masc stem_acc
 
 :le:*)indosku/qhs
-:no:*)indoskuq hs_ou masc
+:no:*)indoskuq hs_ou masc stem_acc
 
 :le:*)indou/balda
 :no:*)indoubald a_hs fem
@@ -4144,7 +4268,7 @@ stemacc:*)hmeri/ta
 #noanalysis:*)iolaei=s
 
 :le:*)iopei/ths
-:no:*)iopeit hs_ou masc
+:no:*)iopeit hs_ou masc stem_acc
 
 :le:*)iopeu/s
 :no:*)iop eus_ews masc suff_acc suff_acc
@@ -4153,7 +4277,7 @@ stemacc:*)hmeri/ta
 :no:*)iop is_idos fem suff_acc suff_acc
 
 :le:*)iopi/ths
-:no:*)iopit hs_ou masc
+:no:*)iopit hs_ou masc stem_acc
 
 :le:*)ioppi/a
 :no:*)ioppi a_hs stem_acc fem
@@ -4205,7 +4329,7 @@ stemacc:*)hmeri/ta
 :no:*)iond os_ou neut pl
 
 :le:*)iso/ndai
-:no:*)isond h_hs fem pl stem_acc
+:no:*)isond  hs_ou masc stem_acc
 
 :le:*)isshdo/nes
 :no:*)isshd wn_onos masc pl suff_acc
@@ -4235,13 +4359,14 @@ stemacc:*)hmeri/ta
 :no:*)itwn h_hs fem
 
 :le:*)iw/lkios
-:no:*)iwlki os_ou masc
+:no:*)iwlki os_h_on
 
-:le:*)iwlki/as
-:no:*)iwlki hs_ou masc
+:le:*)iwlki/a
+:no:*)iwlki h_hs fem stem_acc
 
 :le:*)iwlki/s
 :no:*)iwlk is_idos fem suff_acc suff_acc
+:no:*)iwlkia s_dos fem stem_acc
 
 :le:*)iwta/bh
 :no:*)iwtab h_hs fem
@@ -4287,13 +4412,13 @@ stemacc:*)obo/ka
 :no:*)oboulk wn_onos masc
 
 :le:*)obri/gkas
-:no:*)obrigk hs_ou masc doric aeolic
+:no:*)obrigk hs_ou masc stem_acc doric aeolic
 
 :le:*)oci/nhs
-:no:*)ocin hs_ou masc
+:no:*)ocin hs_ou masc stem_acc
 
 :le:*)ocqra/kai
-:no:*)ocqrak h_hs fem pl
+:no:*)ocqrak h_hs fem pl stem_acc
 
 :le:*)ocu/bioi
 :no:*)ocubi os_ou masc pl
@@ -4308,13 +4433,12 @@ stemacc:*)obo/ka
 :no:*)ocurugx os_ou masc
 
 :le:*)ocudra/kai
-:no:*)ocudrak h_hs fem pl
-
-:le:*)ocudra=gkai
-:no:*)ocudra_gk h_hs fem pl
+:no:*)ocudrak hs_ou masc  stem_acc
+:no:*)ocudra_gk hs_ou masc stem_acc
+:no:*)ocudra c_kos masc pl late
 
 :le:*)ocurugxi/ths
-:no:*)ocurugxit hs_ou masc
+:no:*)ocurugxit hs_ou masc stem_acc
 
 :le:*)oda/da
 :no:*)odad a_hs fem stem_acc
@@ -4343,7 +4467,7 @@ stemacc:*)oda/da
 :no:*)ofitei h_hs stem_acc fem
 
 :le:*)ofiw/dhs
-:no:*)ofiwd hs_ou masc
+:no:*)ofiwd hs_eos fem
 
 :le:*)ofru/neion
 :no:*)ofrunei os_ou neut
@@ -4409,17 +4533,14 @@ stemacc:*)oli/na
 
 #noanalysis:*)olou/ti
 
-:le:*)olou/tioi
-:no:*)olouti os_ou masc pl
+:le:*)olou/ntioi
+:no:*)olounti os_ou masc pl
 
 :le:*)olu/nta
-:no:*)olunt a_hs fem
+:no:*)olunt a_hs fem stem_acc
 
 :le:*)olumphnh/
 :no:*)olumphn h_hs fem suff_acc suff_acc
-
-:le:*)omannoi/
-:no:*)omann os_ou masc suff_acc pl suff_acc
 
 :le:*)omanoi/
 :no:*)oman os_ou masc suff_acc pl suff_acc
@@ -4446,13 +4567,14 @@ stemacc:*)oli/na
 :le:*)ono/gurtos
 :no:*)onogurt os_ou masc
 
-:le:*)onwria/s
-:no:*)onwri hs_ou masc suff_acc suff_acc
+:le:*(onwria/s
+:no:*)onwria s_dos fem stem_acc
+:no:*(onwria s_dos fem stem_acc
 
 #noanalysis:*)opfei/r;
 
 :le:*)opiou=s
-:no:*)opi oos_oou masc suff_acc suff_acc
+:no:*)opi oeis_oentos suff_acc fem
 
 :le:*)opite/rgion
 :no:*)opitergi os_ou neut
@@ -4485,7 +4607,7 @@ stemacc:*)oli/na
 :no:*)orka s_dos fem stem_acc pl
 
 :le:*)orka/s
-:no:*)ork hs_ou masc suff_acc suff_acc
+:no:*)orka s_dos fem stem_acc
 
 :le:*)orkeli/s
 :no:*)orkel is_idos fem suff_acc suff_acc
@@ -4533,8 +4655,8 @@ stemacc:*)oli/na
 :no:*)osmid a_hs fem stem_acc
 stemacc:*)osmi/da
 
-:le:*)ossa/diai
-:no:*)ossadi h_hs fem pl
+:le:*)ossa/dioi
+:no:*)ossadi  os_ou masc
 
 :le:*)ossarhnh/
 :no:*)ossarhn h_hs fem suff_acc suff_acc
@@ -4543,27 +4665,28 @@ stemacc:*)osmi/da
 :no:*)ossonob a_hs fem
 
 :le:*)ostew/dhs
-:no:*)ostewd hs_ou masc
+:no:*)ostewd hs_eos fem
 
 :le:*)ottoroko/rras
 :no:*)ottorokorr hs_ou masc
-
+#every gender under the sun
+#
 :le:*)oxosba/nhs
-:no:*)oxosban hs_ou masc
+:no:*)oxosban hs_ou masc stem_acc
 
 :le:*)ozh/nh
 :no:*)ozhn h_hs fem
 
 #noanalysis:*)ozi/b
 
-:le:*)pa/bdion
-:no:*)pabdi os_ou neut
+:le:*(ra/bdios
+:wd:*(ra/bdios indecl_noun neut sg
 
 :le:*)pinokourai=ros
 :no:*)pinokourai_r os_ou masc stem_acc
 
 :le:*)udraw/ths
-:no:*)udrawt hs_ou masc
+:no:*)udrawt hs_ou masc stem_acc
 
 #noanalysis:*)wfei/r
 
@@ -4634,13 +4757,6 @@ stemacc:*)osmi/da
 :le:*/ermoundou/roi
 :no:*ermoundour os_ou masc pl
 
-#:le:*)=alis
-#merged with below
-
-:le:*=)hlis
-:no:*)_hl is_idos fem geog_name
-:no:*)a_l is_idos fem doric geog_name
-
 #noanalysis:*=)htls
 
 :le:*a)/geion
@@ -4680,8 +4796,18 @@ stemacc:*)osmi/da
 :le:*ai)/dhyos
 :no:*ai)dhy os_ou masc
 
-:le:*ai)/gcai
-:no:*ai)gc h_hs fem pl
+:le:*ai)ga/ra
+:no:*ai)gar a_hs fem stem_acc sg
+
+:le:*ai)gea/ths
+:no:*ai)gea_t hs_ou masc stem_acc
+
+:le:*ai)geatiko/s
+:no:*ai)geatik os_h_on suff_acc
+
+:le:*ai)gh/
+:no:*ai)g h_hs fem suff_acc sg
+#Hdt.
 
 :le:*ai)gia/lh
 :no:*ai)gial h_hs stem_acc fem
@@ -4726,11 +4852,8 @@ stemacc:*)osmi/da
 :le:*ai)dh/yios
 :no:*ai)dhyi os_ou masc
 
-:le:*ai)di/+ai
-:no:*ai)di+ h_hs fem pl
-
-:le:*ai)di=nos
-:no:*ai)di_n os_ou masc stem_acc
+:le:*)ai+di/nhs
+:no:*)ai+din hs_ou masc stem_acc
 
 :le:*ai)geira=tis
 :no:*ai)geira_t is_idos fem stem_acc
@@ -4739,7 +4862,7 @@ stemacc:*)osmi/da
 :no:*ai)geira_t hs_ou masc stem_acc
 
 :le:*ai)gi/ai
-:no:*ai)gi h_hs fem pl
+:no:*ai)gi h_hs fem pl stem_acc
 
 :le:*ai)gi/fallos
 :no:*ai)gifall os_ou masc
@@ -4770,18 +4893,18 @@ stemacc:*)osmi/da
 :no:*ai)gini eus_ews masc suff_acc suff_acc
 
 :le:*ai)gna/ths
-:no:*ai)gnat hs_ou masc
+:no:*ai)gnat hs_ou masc stem_acc
 
 :le:*ai)gneu/s
 :no:*ai)gn eus_ews masc suff_acc suff_acc
 
 #noanalysis:*ai)go\s
 
-:le:*ai)godqeni/ths
-:no:*ai)godqenit hs_ou masc
+:le:*ai)gosqeni/ths
+:no:*ai)gosqenit hs_ou masc stem_acc
 
-:le:*ai)gospotami/ths
-:no:*ai)gospotamit hs_ou masc
+:le:*ai)gopotami/ths
+:no:*ai)gopotamit hs_ou masc stem_acc
 
 :le:*ai)kou/lanon
 :no:*ai)koulan os_ou neut
@@ -4795,7 +4918,7 @@ stemacc:*)osmi/da
 :no:*ai)lan h_hs fem suff_acc suff_acc
 
 :le:*ai)lani/ths
-:no:*ai)lanit hs_ou masc
+:no:*ai)lanit hs_ou masc stem_acc
 
 #noanalysis:*ai)lei/m
 
@@ -4819,10 +4942,10 @@ stemacc:*)osmi/da
 :no:*ai)neiat hs_ou masc stem_acc
 
 :le:*ai)pea/ths
-:no:*ai)peat hs_ou masc
+:no:*ai)peat hs_ou masc stem_acc
 
 :le:*ai)pu/ths
-:no:*ai)put hs_ou masc
+:no:*ai)put hs_ou masc stem_acc
 
 :le:*ai)qaieu/s
 :no:*ai)qai eus_ews masc suff_acc suff_acc
@@ -4835,14 +4958,11 @@ stemacc:*)osmi/da
 :le:*ai)stouari/a
 :no:*ai)stouari a_hs stem_acc fem
 
-:le:*ai=)dis
-:no:*ai_)d is_idos fem
-
 :le:*ai)=kai
-:no:*ai)_k h_hs fem pl
+:no:*ai)k h_hs fem pl stem_acc
 
 :le:*ai=)nos
-:no:*ai_)n os_ou masc
+:no:*ai)n os_ou masc
 
 #noanalysis:*ai=)pn
 
@@ -4860,7 +4980,7 @@ stemacc:*)osmi/da
 :no:*alamini os_ou masc
 
 :le:*ame/nas
-:no:*amen hs_ou masc doric aeolic
+:no:*amen hs_ou masc stem_acc doric aeolic
 
 :le:*amfigeneu/s
 :no:*amfigen eus_ews masc suff_acc suff_acc
@@ -4875,7 +4995,7 @@ stemacc:*)osmi/da
 :no:*aorulai os_ou neut
 
 :le:*apene/stai
-:no:*apenest h_hs fem pl
+:no:*apenest h_hs fem pl stem_acc
 
 :le:*assw/rion
 :no:*asswri os_ou neut
@@ -4934,7 +5054,7 @@ stemacc:*)osmi/da
 :no:*au)ali_t hs_ou masc stem_acc
 
 :le:*au)asi/ths
-:no:*au)asit hs_ou masc
+:no:*au)asi_t hs_ou masc stem_acc
 
 :le:*au)asi=tis
 :no:*au)asi_t is_idos fem stem_acc
@@ -4948,8 +5068,9 @@ stemacc:*)osmi/da
 :le:*au)cou/mh
 #consolidated
 
-:le:*au)di=tai
-:no:*au)di_t h_hs fem pl
+:le:*au)si=tai
+:no:*au)si_t hs_ou masc stem_acc
+:no:*au)si_t is_idos fem stem_acc
 
 :le:*au)=don
 :no:*au)d os_ou neut
@@ -4964,17 +5085,17 @@ stemacc:*)osmi/da
 :no:*au)eniwnhsi os_ou masc
 
 :le:*au)eniwni/ths
-:no:*au)eniwnit hs_ou masc
+:no:*au)eniwnit hs_ou masc stem_acc
 
 :le:*au)fidh/na
 :no:*au)fidhn a_hs fem stem_acc
 stemacc:*au)fidh/na
 
 :le:*au)gea/ths
-:no:*au)geat hs_ou masc
+:no:*au)geat hs_ou masc stem_acc
 
-:le:*au)gili/tai
-:no:*au)gilit h_hs fem pl
+:le:*au)gili=tai
+:no:*au)gilit  hs_ou masc stem_acc
 
 :le:*au)gousto/briga
 :no:*au)goustobrig a_hs fem
@@ -5005,48 +5126,34 @@ stemacc:*au)fidh/na
 :le:*au)rani=tis
 :no:*au)rani_t is_idos fem stem_acc
 
-:le:*au)roupi)noi
-:no:*au)roupi)n os_ou masc pl
+:le:*au)roupi=noi
+:no:*au)roupi_n os_ou masc pl
 
-:le:*au)sxi/tai
-:no:*au)sxit h_hs fem pl
+:le:*au)sxi=tai
+:no:*au)sxi_t  hs_ou masc stem_acc
 
-:le:*au)taria/tai
-:no:*au)tariat h_hs fem pl
+:le:*au)taria=tai
+:no:*au)taria_t  hs_ou masc stem_acc
 
 :le:*au)to/mala
-:no:*au)tomal a_hs fem
-
-:le:*au)tola/lai
-:no:*au)tolal h_hs fem pl
-
-:le:*au)tola/tai
-:no:*au)tolat h_hs fem pl
-
-:le:*au)toma/lac
+:no:*au)tomal os_ou neut pl
 :no:*au)tomala c_kos masc ant_acc
 
-:le:*au)toma/lai
-:no:*au)tomal h_hs fem pl
+:le:*au)tola/lai
+:no:*au)tolal h_hs fem stem_acc
 
-:le:*au)toma/laka
-:no:*au)tomalak a_hs fem
-
-#noanalysis:*au)tomalakeu/s;
+:le:*au)tola/tai
+:no:*au)tolat h_hs fem pl stem_acc
 
 :le:*au)tomalaki/ths
-:no:*au)tomalakit hs_ou masc
+:no:*au)tomalakit hs_ou masc stem_acc
+:no:*au)tomalak eus_ews masc suff_acc
 
-#noanalysis:*au)tri/gones
+:le:*au)tri/gones
+:no:*au)trig wn_onos masc
 
 :le:*au)xh=tai
-:no:*au)xh_t h_hs fem pl
-
-:le:*au)xi=sai
-:no:*au)xi_s h_hs fem pl
-
-:le:*au)xi=tai
-:no:*au)xi_t h_hs fem pl
+:no:*au)xh_t  hs_ou masc stem_acc
 
 #:le:*au)za/kia
 #:no:*au)zaki a_hs fem
@@ -5109,13 +5216,16 @@ stemacc:*au)fidh/na
 :no:*bat a_hs fem
 
 :le:*ba/tnai
-:no:*batn h_hs fem pl
+:no:*batn a_hs fem pl
 
 :le:*ba/zion
 :no:*bazi os_ou neut
 
 :le:*ba/zira
-:no:*bazir a_hs fem
+:no:*bazir os_ou neut pl
+
+:le:*bazireu/s
+:no:*bazir eus_ews masc suff_acc
 
 :le:*ba/bai
 :no:*bab h_hs fem
@@ -5246,9 +5356,13 @@ stemacc:*bada/ra
 #noanalysis:*baisi/ppw
 
 :le:*baitarri/ths
-:no:*baitarrit hs_ou masc
+:no:*baitarrit hs_ou masc stem_acc
 
-#noanalysis:*baitarrou=s;
+:le:*baitarrou=s
+:no:*baitarr oeis_oentos fem suff_acc
+
+:le:*baitarrou/sios
+:no:*baitarrousi os_h_on
 
 #noanalysis:*baitogabra/
 
@@ -5257,11 +5371,8 @@ stemacc:*bada/ra
 
 #noanalysis:*bakedmw/q
 
-:le:*bakou=atai
-:no:*bakou_at h_hs fem pl
-
 :le:*bakoua=tai
-:no:*bakoua_t h_hs fem pl
+:no:*bakoua_t  hs_ou masc stem_acc
 
 #noanalysis:*baktai+alla/
 
@@ -5274,19 +5385,11 @@ stemacc:*bada/ra
 :no:*bakx is_idos fem suff_acc suff_acc
 
 :le:*balanai/a
-:no:*balanai a_hs stem_acc fem
-
-:le:*balanai/ai
-:no:*balanai h_hs fem pl
-
-:le:*balane/a
-:no:*balane a_hs fem
-
-:le:*balane/ai
-:no:*balane h_hs fem pl
+:no:*balanai h_hs stem_acc fem
+:no:*balane a_hs fem stem_acc
 
 :le:*balanew/ths
-:no:*balanewt hs_ou masc
+:no:*balanewt hs_ou masc stem_acc
 
 :le:*balaroi/
 :no:*balar os_ou masc suff_acc pl suff_acc
@@ -5296,14 +5399,11 @@ stemacc:*bada/ra
 
 #noanalysis:*balearei=s
 
-:le:*baleari/ai
-:no:*baleari h_hs fem pl
-
 :le:*baleari/des
 :no:*balear is_idos fem suff_acc pl suff_acc
 
 :le:*baleri/ai
-:no:*baleri h_hs fem pl
+:no:*baleri h_hs fem pl stem_acc
 
 :le:*baleria/na
 :no:*balerian a_hs fem stem_acc
@@ -5353,8 +5453,8 @@ stemacc:*bali/na
 :le:*baqei=a
 :no:*baqei_ a_hs fem
 
-:le:*baqu/nias
-:no:*baquni hs_ou masc doric aeolic
+:le:*baquni/as
+:no:*baquni hs_ou stem_acc masc doric aeolic
 
 :le:*baqu/s
 :no:*baq us_uos masc suff_acc suff_acc
@@ -5362,12 +5462,14 @@ stemacc:*bali/na
 :le:*bara/th
 :no:*barat h_hs fem
 
-:le:*barbhso/la
-:no:*barbhsol a_hs fem stem_acc
-stemacc:*barbhso/la
+:le:*barbh/sola
+:no:*barbhsol os_ou neut pl
+
+:le:*barbhso/las
+:no:*barbhsol as_a masc stem_acc
 
 :le:*barduh=tai
-:no:*barduh_t h_hs fem pl
+:no:*barduh_t  hs_ou masc stem_acc
 
 :le:*ba/reia
 :no:*barei a_hs fem
@@ -5382,7 +5484,7 @@ stemacc:*barbhso/la
 :no:*barguli a_hs stem_acc fem
 
 :le:*bargulia/ths
-:no:*barguliat hs_ou masc
+:no:*barguliat hs_ou masc stem_acc
 
 :le:*bari=nos
 :no:*bari_n os_ou masc stem_acc
@@ -5393,9 +5495,6 @@ stemacc:*baria/na
 
 :le:*barkai=a
 :no:*barkai_ a_hs fem
-
-:le:*barkai=oi
-:no:*barkai_ os_ou masc pl
 
 :le:*barkai=os
 :no:*barkai_ os_ou masc stem_acc
@@ -5423,7 +5522,7 @@ stemacc:*baria/na
 :no:*basani_t is_idos fem stem_acc
 
 :le:*basili/ths
-:no:*basilit hs_ou masc
+:no:*basili_t hs_ou masc stem_acc
 
 :le:*bata/nh
 :no:*batan h_hs fem
@@ -5449,14 +5548,13 @@ stemacc:*baria/na
 :no:*batein os_ou masc suff_acc pl suff_acc
 
 :le:*bati/ai
-:no:*bati h_hs fem pl stem_acc
+:no:*bati h_hs fem stem_acc
 
 :le:*batnai=os
 :no:*batnai os_ou masc stem_acc
 
-
 :le:*bau=loi
-:no:*bau_l os_ou masc pl
+:no:*bau_l os_ou masc pl stem_acc
 
 :le:*be/lbina
 :no:*belbin a_hs fem
@@ -5517,10 +5615,10 @@ stemacc:*baria/na
 :no:*beitul os_ou masc
 
 :le:*belbinh/ths
-:no:*belbinht hs_ou masc
+:no:*belbinht hs_ou masc stem_acc
 
 :le:*belloa/koi
-:no:*belloak os_ou masc pl
+:no:*belloak os_ou masc stem_acc pl
 
 :le:*belloi/
 :no:*bell os_ou masc suff_acc pl suff_acc
@@ -5565,17 +5663,17 @@ stemacc:*baria/na
 :le:*bere/a
 :no:*bere a_hs fem
 
-:le:*bere/kuntos
-:no:*berekunt os_ou masc
+:le:*bere/kuntes
+:no:*bereku s_ntos masc
 
-:le:*bereku/ntai
-:no:*berekunt h_hs fem pl
+:le:*bereku/nths
+:no:*berekunt hs_ou masc stem_acc
 
-:le:*berh/s
-:no:*ber hs_ou masc suff_acc suff_acc
+:le:*be/rhs
+:no:*berh s_tos masc
 
 :le:*berke/llai
-:no:*berkell h_hs fem pl
+:no:*berkell h_hs fem pl stem_acc
 
 :le:*bero/eia
 :no:*beroei a_hs fem
@@ -5663,7 +5761,7 @@ stemacc:*berw/na
 :no:*bhqfag h_hs fem
 
 :le:*bhqleemi/ths
-:no:*bhqleemit hs_ou masc
+:no:*bhqleemit hs_ou masc stem_acc
 
 :le:*bhqqorw/n
 :no:*bhqqorw n_nos masc stem_acc pl
@@ -5872,7 +5970,7 @@ stemacc:*bita/ca
 :no:*boi+llan os_ou masc suff_acc suff_acc
 
 :le:*boia/ths
-:no:*boiat hs_ou masc
+:no:*boiat hs_ou masc stem_acc
 
 :le:*boibeu/s
 :no:*boib eus_ews masc suff_acc suff_acc
@@ -6104,7 +6202,7 @@ stemacc:*boumw/dos
 :no:*bow n_nos masc stem_acc
 
 :le:*bra=xmai
-:no:*bra_xm hs_ou masc pl
+:no:*bra_xm hs_ou masc pl stem_acc
 
 :le:*bragxi/dai
 :no:*bragxid hs_ou masc stem_acc pl
@@ -6186,7 +6284,7 @@ stemacc:*boumw/dos
 :no:*brikinni h_hs fem pl
 
 :le:*brioua/ths
-:no:*briouat hs_ou masc
+:no:*briouat hs_ou masc stem_acc
 
 :le:*brisoa/na
 :no:*brisoan a_hs fem stem_acc
@@ -6336,8 +6434,13 @@ stemacc:*brisoa/na
 :le:*da/gana
 :no:*dagan a_hs fem
 
-:le:*da/kos
+:le:*dakiko/s
+:no:*dakik os_h_on suff_acc
+
+:le:*dakoi/
+:no:*dak os_ou masc suff_acc
 :no:*dak os_ou masc
+:no:da_k hs_ou masc
 
 :le:*da/landa
 :no:*daland a_hs fem
@@ -6376,7 +6479,8 @@ stemacc:*brisoa/na
 :no:*dar a_hs fem
 
 :le:*da/ras
-:no:*dar hs_ou masc
+:no:*dara s_dos masc
+:wd:*da/ras indecl_noun neut
 
 #noanalysis:*da/rdanis;
 
@@ -6394,10 +6498,10 @@ stemacc:*brisoa/na
 #noanalysis:*da=|des
 
 :le:*daba/sai
-:no:*dabas h_hs fem pl
+:no:*dabas h_hs fem pl stem_acc
 
 :le:*dabana/s
-:no:*daban hs_ou masc suff_acc suff_acc
+:no:*dabana s_dos fem stem_acc
 
 #noanalysis:*dabeira/
 
@@ -6413,8 +6517,19 @@ stemacc:*brisoa/na
 :le:*dafnou/ntios
 :no:*dafnounti os_ou masc
 
+:le:*dafnousi/a
+:no:*dafnousi h_hs fem stem_acc
+
 :le:*dafnou/sios
 :no:*dafnousi os_ou masc
+:no:*dafnouti os_ou masc
+
+:le:*dafnou/sion
+:no:*dafnousi os_ou neut
+:no:*dafnouti os_ou neut
+
+:le:*dafnousi/s
+:no:*dafnous is_idos suff_acc fem
 
 :le:*dafnou=s
 :no:*dafn oeis_oentos masc suff_acc suff_acc
@@ -6438,11 +6553,11 @@ stemacc:*daida/la
 :le:*daimo/nwn
 :no:*daimon wn_onos masc
 
-:le:*daisidia=tai
-:no:*daisidia_t h_hs fem pl
+:le:*dhsidia=tai
+:no:*dhsidia_t  hs_ou masc stem_acc
 
 :le:*daiti=xai
-:no:*daiti_x h_hs fem pl
+:no:*daiti_x  hs_ou masc stem_acc
 
 :le:*daki/a
 :no:*daki a_hs stem_acc fem
@@ -6457,8 +6572,8 @@ stemacc:*daida/la
 :no:*daldian os_ou masc suff_acc suff_acc
 
 :le:*dalma/ths
-:no:*dalmat hs_ou masc
-:no:*delmat hs_ou masc
+:no:*dalmat hs_ou masc stem_acc
+:no:*delmat hs_ou masc stem_acc
 
 #noanalysis:*dalmanouqa/
 
@@ -6478,11 +6593,11 @@ stemacc:*daida/la
 :le:*damaskhno/s
 :no:*damaskhn os_ou masc suff_acc suff_acc
 
-:le:*damou=ras
-:no:*damou_r hs_ou masc
+:le:*damou/ras
+:no:*damour hs_ou masc stem_acc
 
 :le:*danda/kh
-:no:*dandak h_hs fem
+:no:*dandak h_hs fem stem_acc
 
 :le:*danou/bios
 :no:*danoubi os_ou masc
@@ -6490,15 +6605,15 @@ stemacc:*daida/la
 :no:*danoub is_ews  masc late
 
 :le:*danqalh=tai
-:no:*danqalh_t h_hs fem pl
+:no:*danqalh_t  hs_ou masc stem_acc
 
 :le:*dao/rizoi
 :no:*daoriz os_ou masc pl
 
 :le:*dara/drai
-:no:*daradr h_hs fem pl
+:no:*daradr  hs_ou masc stem_acc
 
-:le:*daradac
+:le:*dara/dac
 :no:*darada c_kos masc ant_acc
 
 :le:*dardaneu/s
@@ -6536,7 +6651,7 @@ stemacc:*daskou/ta
 :no:*daskulei_ os_ou neut
 
 :le:*daskuli/ths
-:no:*daskulit hs_ou masc
+:no:*daskuli_t hs_ou masc stem_acc
 
 :le:*dasme/nda
 :no:*dasmend a_hs fem
@@ -6545,19 +6660,20 @@ stemacc:*daskou/ta
 :no:*dassarhti os_ou masc pl
 
 :le:*dassari=tai
-:no:*dassari_t h_hs fem pl
+:no:*dassari_t hs_ou masc stem_acc
+:no:*dasari_t hs_ou masc stem_acc
 
 :le:*daxarhnoi/
 :no:*daxarhn os_ou masc suff_acc pl suff_acc
 
 :le:*daxinaba/dhs
-:no:*daxinabad hs_ou masc
+:no:*daxinabad hs_ou masc stem_acc
 
 :le:*de/bai
-:no:*deb h_hs fem pl
+:no:*deb  hs_ou masc stem_acc
 
 :le:*de/dmasa
-:no:*dedmas a_hs fem
+:no:*dedmas os_ou neut pl
 
 :le:*de/rbh
 :no:*derb h_hs fem
@@ -6592,7 +6708,7 @@ stemacc:*daskou/ta
 :no:*dekapol is_ews fem geog_name
 
 :le:*dekih=tai
-:no:*dekiht hs_ou masc pl
+:no:*dekiht  hs_ou masc stem_acc
 
 #noanalysis:*delfh/;
 
@@ -6600,26 +6716,25 @@ stemacc:*daskou/ta
 :no:*delmini os_ou neut
 
 :le:*dendrw/bosa
-:no:*dendrwbos a_hs fem
+:no:*dendrobos os_ou neut pl
 
 :le:*denqhlh=tai
-:no:*denqhlh_t h_hs fem pl
+:no:*denqhlh_t  hs_ou masc stem_acc
 
 :le:*deo/briga
 :no:*deobrig a_hs fem
 
-:le:*deobrigou/la
-:no:*deobrigoul a_hs fem stem_acc
-stemacc:*deobrigou/la
+:le:*deobri/goula
+:no:*deobrigoul a_hs fem 
 
 :le:*derbe/kioi
 :no:*derbeki os_ou masc pl
 
 :le:*derbh/ths
-:no:*derbht hs_ou masc
+:no:*derbht hs_ou masc stem_acc
 
 :le:*derbi/kkai
-:no:*derbikk h_hs fem pl
+:no:*derbikk hs_ou masc stem_acc
 
 :le:*deri/s
 :no:*der is_idos fem suff_acc suff_acc
@@ -6643,16 +6758,16 @@ stemacc:*deobrigou/la
 :no:*dhli eus_ews masc suff_acc suff_acc
 
 :le:*dhmh=tai
-:no:*dhmh_t h_hs fem pl
+:no:*dhmh_t  hs_ou masc stem_acc
 
 :le:*dhmhtrieu/s
 :no:*dhmhtri eus_ews masc suff_acc suff_acc
 
-:le:*dhmo/nnhsoi
-:no:*dhmonnhs os_ou masc pl
+:le:*dhmo/nhsos
+:no:*dhmonnhs os_ou masc fem
 
-:le:*dhmonnh/sios
-:no:*dhmonnhsi os_ou masc
+:le:*dhmonh/sios
+:no:*dhmonnhsi os_h_on
 
 :le:*dhou/a
 :no:*dhou a_hs fem
@@ -6727,10 +6842,11 @@ stemacc:*deobrigou/la
 :no:*diakophn h_hs fem suff_acc suff_acc
 
 :le:*didumo/teixos
-:no:*didumoteix os_ou masc
+:no:*didumoteix os_ou masc late
+#didumon tei=xos
 
 :le:*didumoteixi=tai
-:no:*didumoteixi_t h_hs fem pl
+:no:*didumoteixi_t hs_ou masc stem_acc
 
 :le:*dieu/s
 :no:*di eus_ews masc suff_acc suff_acc
@@ -6760,22 +6876,20 @@ stemacc:*deobrigou/la
 :no:*dioklhtianoupol is_ews fem geog_name
 
 :le:*dionusopolei/ths
-:no:*dionusopoleit hs_ou masc
+:no:*dionusopoleit hs_ou masc stem_acc
 
 :le:*diosieri/ths
-:no:*diosierit hs_ou masc
+:no:*diosierit hs_ou masc stem_acc
 
 :le:*dioskori/dhs
-:no:*dioskorid hs_ou masc
+:no:*dioskorid hs_ou masc stem_acc
 
 :le:*dioskouri/s
 :no:*dioskour is_idos fem suff_acc suff_acc
 
 :le:*dioskouria/s
-:no:*dioskouri hs_ou masc suff_acc suff_acc
-
-:le:*dioskwri/as
-:no:*dioskwri hs_ou masc
+:no:*dioskouria s_dos fem stem_acc
+:no:*dioskwria s_dos fem stem_acc
 
 #noanalysis:*diou/r
 
@@ -6806,13 +6920,13 @@ stemacc:*deobrigou/la
 :no:*doul wn_onos masc
 
 :le:*doa/nas
-:no:*doan hs_ou masc doric aeolic
+:no:*doa_n hs_ou stem_acc masc doric aeolic
 
 :le:*dobounoi/
 :no:*doboun os_ou masc suff_acc pl suff_acc
 
-:le:*doki/dana
-:no:*dokidan a_hs fem
+:le:*doki/daua
+:no:*dokidau a_hs fem
 
 :le:*doki/meion
 :no:*dokimei os_ou neut
@@ -6839,7 +6953,7 @@ stemacc:*deobrigou/la
 :no:*dolixist h_hs fem
 
 :le:*dolixi/sths
-:no:*dolixist hs_ou masc
+:no:*dolixist hs_ou masc stem_acc
 
 :le:*dolomhnh/
 :no:*dolomhn h_hs fem suff_acc suff_acc
@@ -6874,7 +6988,7 @@ stemacc:*deobrigou/la
 :no:*dou_b is_idos fem
 
 :le:*dou=kai
-:no:*dou_k h_hs fem pl
+:no:*dou_k  hs_ou masc stem_acc
 
 :le:*dou=ra
 :no:*dou_r a_hs fem
@@ -6918,6 +7032,10 @@ stemacc:*deobrigou/la
 :le:*draggianh/
 :no:*draggian h_hs fem suff_acc suff_acc
 
+:le:*dra/kanon
+:no:*drakan os_ou neut
+:no:*drakan os_ou fem rare
+
 :le:*drei=nos
 :no:*drei_n os_ou masc
 
@@ -6927,22 +7045,22 @@ stemacc:*deobrigou/la
 :le:*dresieu/s
 :no:*dresi eus_ews masc suff_acc suff_acc
 
+:le:*drh/kwn
+:no:*drhkw n_nos masc
+
 :le:*dri/lwn
 :no:*dril wn_onos masc
 
 :le:*dri=lai
-:no:*dri_l h_hs fem pl
+:no:*dri_l  hs_ou masc stem_acc
 
 :le:*dro/mos
 :no:*drom os_ou masc
 
 #noanalysis:*drou/sou
 
-:le:*droue/ntios
-:no:*drouenti os_ou masc
-
 :le:*drouenti/as
-:no:*drouenti hs_ou masc
+:no:*drouenti hs_ou masc stem_acc
 
 :le:*droufhgi/s
 :no:*droufhg is_idos fem suff_acc suff_acc
@@ -6956,7 +7074,7 @@ stemacc:*deobrigou/la
 #noanalysis:*dru=s
 
 :le:*druaini/ths
-:no:*druainit hs_ou masc
+:no:*druainit hs_ou masc stem_acc
 
 :le:*dru/maia
 :no:*drumai a_hs fem
@@ -7063,8 +7181,8 @@ stemacc:*deobrigou/la
 
 #noanalysis:*erumnai/
 
-:le:*eu)/difas
-:no:*eu)dif hs_ou masc doric aeolic
+:le:*eu)/difos
+:no:*eu)dif os_ou masc doric aeolic
 
 :le:*eu)dociou/polis
 :no:*eu)docioupol is_ews fem
@@ -7087,13 +7205,14 @@ stemacc:*deobrigou/la
 :le:*eu)/landra
 :no:*eu)landr os_ou neut pl
 
-:le:*eu)fra/nta
-:no:*eu)frant a_hs fem
+:le:*eu)/franta
+:no:*eu)frant a_hs fem stem_acc geog_name
+
+:le:*eu)fra/nth
+:no:*eu)frant h_hs fem pers_name
 
 :le:*eu)fra/ntas
-:no:*eu)frant hs_ou masc doric aeolic
-
-#noanalysis:*eu)frantai/
+:no:*eu)frant hs_ou masc stem_acc doric aeolic
 
 :le:*eu)i/+a
 :no:*eu)i+ a_hs fem
@@ -7120,14 +7239,17 @@ stemacc:*deobrigou/la
 :le:*eu)pori/a
 :no:*eu)pori a_hs stem_acc fem
 
-:le:*eu)qhnai
-:no:*eu)qhn h_hs fem pl
+:le:*eu)qhnai/
+:no:*eu)qhn h_hs fem pl suff_acc
 
 :le:*eu)qhnai=os
 :no:*eu)qhnai_ os_ou masc stem_acc
 
 :le:*eu)qhneu/s
 :no:*eu)qhn eus_ews masc suff_acc suff_acc
+
+:le:*eu)qhni/ths
+:no:*eu)qeni_t hs_ou masc stem_acc
 
 :le:*eu)ru/ampos
 :no:*eu)ruamp os_ou masc
@@ -7146,11 +7268,14 @@ stemacc:*deobrigou/la
 :le:*eu)kratidi/a
 :no:*eu)kratidi a_hs stem_acc fem
 
-:le:*euwnumi=tai
-:no:*euwnumi_t h_hs fem pl
+:le:*eu)wnumi=tai
+:no:*eu)wnumi_t hs_ou masc stem_acc
 
-:le:*exi=nos
-:no:*exi_n os_ou masc stem_acc
+:le:*)exi=nos
+:no:*)exi_n os_ou masc stem_acc
+
+:le:*)exinou=s
+:no:*)exin oeis_oentos suff_acc masc
 
 #noanalysis:*f*a*l*e*i*w*n
 
@@ -7159,14 +7284,11 @@ stemacc:*deobrigou/la
 :le:*fa/kion
 :no:*faki os_ou neut
 
-:le:*fa/langon
-:no:*falang os_ou neut
+:le:*fa/lanqos
+:no:*falanq os_ou masc
 
 :le:*fa/lanna
 :no:*falann a_hs fem
-
-:le:*fa/latta
-:no:*falatt a_hs fem
 
 :le:*fa/lukon
 :no:*faluk os_ou neut
@@ -7197,17 +7319,23 @@ stemacc:*deobrigou/la
 :le:*faisa/na
 :no:*faisan h_hs fem doric
 
-:le:*faisou=lai
-:no:*faisou_l h_hs fem pl
+:le:*fai/soulai
+:no:*faisoul h_hs fem pl 
 
 :le:*fakieu/s
 :no:*faki eus_ews masc suff_acc suff_acc
 
 :le:*fakou=ssai
-:no:*fakou_ss h_hs fem pl
+:no:*fakouss a_hs fem stem_acc
+:no:*fakous a_hs fem pl stem_acc
+:no:*fakouss a_hs fem pl
+:no:*fakous a_hs fem
+
+:no:*fakou/sios
+:no:*fakousi os_h_on
 
 :le:*fala/kra
-:no:*falakr a_hs fem
+:no:*falakr h_hs fem stem_acc
 
 :le:*fala/ngios
 :no:*falangi os_ou masc
@@ -7216,7 +7344,7 @@ stemacc:*deobrigou/la
 :no:*falasarn a_hs fem
 
 :le:*falaisi/ai
-:no:*falaisi h_hs fem pl
+:no:*falaisi h_hs fem pl stem_acc
 
 :le:*falaisieu/s
 :no:*falaisi eus_ews masc suff_acc suff_acc
@@ -7246,7 +7374,7 @@ stemacc:*deobrigou/la
 :no:*falwr h_hs fem
 
 :le:*falwrei/ths
-:no:*falwreit hs_ou masc
+:no:*falwreit hs_ou masc stem_acc
 
 :le:*falwreu/s
 :no:*falwr eus_ews masc suff_acc suff_acc
@@ -7259,7 +7387,7 @@ stemacc:*deobrigou/la
 :no:*fanagori a_hs fem
 
 :le:*fanagorei/ths
-:no:*fanagoreit hs_ou masc
+:no:*fanagoreit hs_ou masc stem_acc
 
 :le:*fanagoreu/s
 :no:*fanagor eus_ews masc suff_acc suff_acc
@@ -7290,6 +7418,7 @@ stemacc:*deobrigou/la
 
 :le:*faraieu/s
 :no:*farai eus_ews masc suff_acc
+:no:*far eus_ews masc suff_acc
 
 :le:*faraqw/n
 :no:*faraqw n_nos masc stem_acc pl
@@ -7343,7 +7472,7 @@ stemacc:*deobrigou/la
 :no:*fashl is_idos fem suff_acc suff_acc
 
 :le:*fashli/ths
-:no:*fashlit hs_ou masc
+:no:*fashli_t hs_ou masc stem_acc
 
 :le:*faske/nion
 :no:*faskeni os_ou neut
@@ -7401,9 +7530,6 @@ stemacc:*fgauu/ion
 
 :le:*fi/ara
 :no:*fiar a_hs fem
-
-:le:*fi/kippoi
-:no:*fikipp os_ou masc pl
 
 :le:*fi/nnoi
 :no:*finn os_ou masc pl
@@ -7546,14 +7672,11 @@ stemacc:*filwte/ra
 :le:*foi/tios
 :no:*foiti os_ou masc
 
-:le:*foinikou=s
-:no:*foinik oos_oou masc suff_acc suff_acc
-
 :le:*foitei=ai
-:no:*foitei_ h_hs fem pl
+:no:*foitei h_hs fem pl stem_acc
 
 :le:*foiti/ai
-:no:*foiti h_hs fem pl
+:no:*foiti h_hs fem pl stem_acc
 
 #noanalysis:*foitia/n
 
@@ -7561,7 +7684,7 @@ stemacc:*filwte/ra
 :no:*foiti eus_ews masc suff_acc suff_acc
 
 :le:*fokou=ssai
-:no:*fokou_ss h_hs fem pl
+:no:*fokou_ss a_hs fem pl stem_acc
 
 :le:*fole/gandros
 :no:*folegandr os_ou masc
@@ -7576,13 +7699,13 @@ stemacc:*filwte/ra
 :no:*folegandri_n os_ou masc stem_acc
 
 :le:*formi/ai
-:no:*formi h_hs fem pl
+:no:*formi h_hs fem pl stem_acc
 
 :le:*fortou=nai
-:no:*fortou_n h_hs fem pl
+:no:*fortou_n h_hs fem pl stem_acc
 
-:le:*fou/ths
-:no:*fout hs_ou masc
+:le:*fou/th
+:no:*fout h_hs fem
 
 :le:*fou=ndoi
 :no:*fou_nd os_ou masc pl
@@ -7611,9 +7734,7 @@ stemacc:*fouki/na
 :no:*fqeirofag os_ou masc pl
 
 :le:*fqeno/ths
-:no:*fqenot hs_ou masc
-
-#noanalysis:*fqeno/tou
+:no:*fqenot hs_ou masc stem_acc
 
 :le:*fqi/ra
 :no:*fqir a_hs fem
@@ -7632,7 +7753,7 @@ stemacc:*fouki/na
 :no:*fregell a_hs fem
 
 :le:*frege/llai
-:no:*fregell h_hs fem pl
+:no:*fregell h_hs fem pl stem_acc
 
 :le:*fregellano/s
 :no:*fregellan os_ou masc suff_acc suff_acc
@@ -7681,10 +7802,10 @@ stemacc:*fregh/na
 :no:*fute os_ou neut
 
 :le:*fugamou/s
-:no:*fugamo eis_entos masc suff_acc
+:no:*fugam o eis_oentos masc suff_acc
 
 :le:*fukou=s
-:no:*fuk oos_oou masc suff_acc suff_acc
+:no:*fuk oeis_oentos masc suff_acc
 
 :le:*fulakei=on
 :no:*fulakei_ os_ou neut
@@ -7695,8 +7816,8 @@ stemacc:*fregh/na
 :le:*fuskeu/s
 :no:*fusk eus_ews masc suff_acc suff_acc
 
-:le:*fwkou=sai
-:no:*fwkou_s h_hs fem pl
+:le:*fwkou=ssai
+:no:*fwkouss a_hs fem pl stem_acc
 
 :le:*fwtikh/
 :no:*fwtik h_hs fem suff_acc suff_acc
@@ -7816,14 +7937,14 @@ stemacc:*fregh/na
 :le:*gabalhnh/
 :no:*gabalhn h_hs fem suff_acc suff_acc
 
-:le:*gabaqiths
-:no:*gabaqit hs_ou masc
+:le:*gabaqi/ths
+:no:*gabaqit hs_ou masc stem_acc
 
 :le:*gabaw/n
 :no:*gabaw n_nos masc stem_acc pl
 
 :le:*gabawnei/ths
-:no:*gabawneit hs_ou masc
+:no:*gabawneit hs_ou masc stem_acc
 
 :le:*gabihnh/
 :no:*gabihn h_hs fem suff_acc suff_acc
@@ -7853,10 +7974,10 @@ stemacc:*fregh/na
 :no:*gagai_ os_ou masc stem_acc
 
 :le:*gaggari=dai
-:no:*gaggari_d h_hs fem pl stem_acc
+:no:*gaggari_d  hs_ou masc stem_acc
 
 :le:*gaggi/ths
-:no:*gaggit hs_ou masc stem_acc
+:no:*gaggi_t hs_ou masc stem_acc
 
 #noanalysis:*gaiba/l
 
@@ -7887,13 +8008,13 @@ stemacc:*galari/na
 #noanalysis:*galga/n
 
 :le:*gali/ndai
-:no:*galind h_hs fem pl
+:no:*galind  hs_ou masc stem_acc
 
 :le:*gallinari/a
 :no:*gallinari a_hs stem_acc fem
 
 :le:*ganda/rai
-:no:*gandar h_hs fem pl
+:no:*gandar hs_ou masc stem_acc
 
 :le:*gano/douron
 :no:*ganodour os_ou neut
@@ -7925,23 +8046,24 @@ stemacc:*galari/na
 :le:*garsa/oura
 :no:*garsaour a_hs fem
 
-:le:*garu)nas
-:no:*garu)n hs_ou masc doric aeolic
+:le:*garou/nas
+:no:*garoun hs_ou masc doric aeolic stem_acc
+:no:*garounn hs_ou stem_acc
 
 #noanalysis:*gasandei=s
 
-:le:*gau/brhta
-:no:*gaubrht a_hs fem
+:le:*gabrh=ta
+:no:*gabrht h_hs fem stem_acc
+:no:*gabrht a_hs fem stem_acc
 
-:le:*gaugamh/la
-:no:*gaugamhl a_hs fem stem_acc
-stemacc:*gaugamh/la
+:le:*gauga/mhla
+:no:*gaugamhl os_ou neut pl
 
 :le:*gaulani=tis
 :no:*gaulani_t is_idos fem stem_acc
 
 :le:*gauli/ths
-:no:*gaulit hs_ou masc
+:no:*gauli_t hs_ou masc stem_acc
 
 :le:*gauzaka
 :no:*gauzak a_hs fem
@@ -8024,22 +8146,20 @@ stemacc:*gaugamh/la
 :no:*genau_n os_ou masc pl
 
 :le:*genh/ths
-:no:*genht hs_ou masc
+:no:*genht hs_ou masc stem_acc
+:no:*genh s_tos masc
 
 :le:*geqai=os
 :no:*geqai_ os_ou masc stem_acc
 
-:le:*gera/nqrai
-:no:*geranqr h_hs fem pl
-
+:le:*gero/nqrai
+:no:*geranqr h_hs fem pl stem_acc
+:no:*geronqr h_hs fem pl stem_acc
 :le:*gerai/stios
 :no:*geraisti os_ou masc
 
 :le:*gerashno/s
 :no:*gerashn os_ou masc suff_acc suff_acc
-
-:le:*gere/nqrai
-:no:*gerenqr h_hs fem pl
 
 :le:*gergesai=oi
 :no:*gergesai_ os_ou masc pl
@@ -8070,17 +8190,14 @@ stemacc:*gaugamh/la
 :le:*germhno/s
 :no:*germhn os_ou masc suff_acc suff_acc
 
-:le:*gero/nqrai
-:no:*geronqr h_hs fem pl
-
 :le:*geronqrh/ths
-:no:*geronqrht hs_ou masc
+:no:*geroanqra_t hs_ou masc stem_acc
 
 :le:*gerou/nion
 :no:*gerouni os_ou neut
 
 :le:*gerou=nda
-:no:*gerou_nd a_hs fem
+:no:*geround a_hs fem stem_acc
 
 #noanalysis:*gesiw\n
 
@@ -8112,11 +8229,8 @@ stemacc:*gaugamh/la
 :le:*gifai=os
 :no:*gifai_ os_ou masc
 
-:le:*giliga/mbai
-:no:*giligamb h_hs fem pl
-
-:le:*giliga/mmai
-:no:*giligamm h_hs fem pl
+:le:*giliga/mai
+:no:*giligam  hs_ou masc stem_acc
 
 #noanalysis:*ginda=nes
 
@@ -8124,10 +8238,10 @@ stemacc:*gaugamh/la
 :no:*glan os_ou neut suff_acc suff_acc
 
 :le:*glau=sai
-:no:*glau_s h_hs fem pl stem_acc
+:no:*glau_s  hs_ou masc stem_acc
 
-:le:*glaukani=tai
-:no:*glaukani_t h_hs fem pl stem_acc
+:le:*glaukani=kai
+:no:*glaukani_k hs_ou masc stem_acc
 
 :le:*glisa/ntios
 :no:*glisanti os_ou masc
@@ -8192,7 +8306,7 @@ stemacc:*gaugamh/la
 :no:*gorduhn os_ou masc suff_acc pl suff_acc
 
 :le:*gordunia/ths
-:no:*gorduniat hs_ou masc
+:no:*gorduniat hs_ou masc stem_acc
 
 #noanalysis:*gortu/n
 
@@ -8208,13 +8322,13 @@ stemacc:*gaugamh/la
 :no:*gouroul is_idos fem suff_acc suff_acc
 
 :le:*gourzoubi/tai
-:no:*gourzoubit h_hs fem pl
+:no:*gourzoubit  hs_ou masc stem_acc
 
 :le:*gra/mmion
 :no:*grammi os_ou neut
 
 :le:*gra/nis
-:no:*gran is_idos fem
+:no:*gran is_idos masc
 
 :le:*graai=oi
 :no:*graai_ os_ou masc pl
@@ -8223,10 +8337,10 @@ stemacc:*gaugamh/la
 :no:*granou a_hs fem
 
 :le:*graoui/+skai
-:no:*graoui+sk h_hs fem pl
+:no:*graoui+sk h_hs fem pl stem_acc
 
 :le:*graoui/+skoi
-:no:*graoui+sk os_ou masc pl
+:no:*graoui+sk os_ou masc pl stem_acc
 
 :le:*gratiano/s
 :no:*gratian os_ou suff_acc masc pers_name
@@ -8263,7 +8377,7 @@ stemacc:*gaugamh/la
 :no:*guar eus_ews masc suff_acc suff_acc
 
 :le:*gumni/as
-:no:*gumni hs_ou masc
+:no:*gumni hs_ou masc stem_acc
 
 :le:*gunaiko/polis
 :no:*gunaikopol is_ews fem geog_name
@@ -8373,6 +8487,7 @@ stemacc:*ifo/ros
 
 :le:*ka/llas
 :no:*kall hs_ou masc doric aeolic
+:no:*kall as_antos masc doric aeolic
 
 :le:*ka/llatis
 :no:*kallat is_idos fem
@@ -8459,10 +8574,12 @@ stemacc:*ifo/ros
 :no:*karamb is_idos fem
 
 :le:*karambu/kas
-:no:*karambuk as_a masc
-
+:no:*karambuk as_a masc stem_acc
+#river
 :le:*karambu=kai
-:no:*karabu_k hs_ou masc pl stem_acc
+:no:*karambu_k hs_ou masc pl stem_acc
+:no:*karambuk hs_ou masc pl stem_acc
+#peeps
 
 :le:*ka/rbana
 :no:*karban a_hs fem
@@ -8560,17 +8677,20 @@ stemacc:*ifo/ros
 :le:*kabasso/s
 :no:*kabass os_ou masc suff_acc suff_acc
 
+:le:*kabelliw/n
+:no:*kabelliw n_nos stem_acc fem
+
 :le:*kabelliwnh/sios
 :no:*kabelliwnhsi os_ou masc
 
 :le:*kabelliwni/ths
-:no:*kabelliwnit hs_ou masc
+:no:*kabelliwnit hs_ou masc stem_acc
 
 :le:*kabh/ssios
 :no:*kabhssi os_ou masc
 
 :le:*kabhssi/ths
-:no:*kabhssit hs_ou masc
+:no:*kabhssit hs_ou masc stem_acc
 
 :le:*kabhsso/s
 :no:*kabhss os_ou masc suff_acc suff_acc
@@ -8582,7 +8702,8 @@ stemacc:*ifo/ros
 :no:*kabul h_hs fem
 
 :le:*kadh/s
-:no:*kad hs_ou masc suff_acc suff_acc
+:wd:*kadh/s indecl_noun neut
+:no:*kad h_hs fem sg
 
 :le:*kadhno/s
 :no:*kadhn os_ou masc suff_acc suff_acc
@@ -8602,7 +8723,7 @@ stemacc:*ifo/ros
 #noanalysis:*kafarnaou/m
 
 :le:*kafua/ths
-:no:*kafuat hs_ou masc
+:no:*kafuat hs_ou masc stem_acc
 
 :le:*kai+kino/s
 :no:*kai+kin os_ou masc suff_acc suff_acc
@@ -8641,16 +8762,10 @@ stemacc:*ifo/ros
 :le:*kaini/nh
 :no:*kainin h_hs fem
 
-:le:*kaini/ths
-:no:*kainit hs_ou masc
-
 :le:*kainikh/
 :no:*kainik h_hs fem suff_acc suff_acc
 
 #noanalysis:*kaino\s
-
-:le:*kaip/.wnos
-:no:*kaip.wn os_ou masc
 
 :le:*kaire/a
 :no:*kaire a_hs fem
@@ -8697,7 +8812,7 @@ stemacc:*ifo/ros
 :no:*kalati a_hs stem_acc fem
 
 :le:*kalaurei/ths
-:no:*kalaureit hs_ou masc
+:no:*kalaureit hs_ou masc stem_acc
 
 :le:*kalau/reia
 :no:*kalaurei a_hs fem
@@ -8870,7 +8985,7 @@ stemacc:*kana/sis
 :no:*kanusi os_ou neut
 
 :le:*kanusi/ths
-:no:*kanusit hs_ou masc
+:no:*kanusit hs_ou masc stem_acc
 
 :le:*kanusi=nos
 :no:*kanusi_n os_ou masc stem_acc
@@ -8936,7 +9051,7 @@ stemacc:*kana/sis
 #noanalysis:*karakhnoi\
 
 :le:*karallew/ths
-:no:*karallewt hs_ou masc
+:no:*karallewt hs_ou masc stem_acc
 
 :le:*karani=tis
 :no:*karani_t is_idos fem stem_acc
@@ -8949,10 +9064,10 @@ stemacc:*kana/sis
 #noanalysis:*karbi\s
 
 :le:*kardamuli/ths
-:no:*kardamulit hs_ou masc
+:no:*kardamulit hs_ou masc stem_acc
 
 :le:*kardou=xoi
-:no:*kardou_x os_ou masc pl
+:no:*kardou_x os_ou masc pl stem_acc
 
 :le:*karhnai=os
 :no:*karhnai_ os_ou masc stem_acc
@@ -8961,7 +9076,7 @@ stemacc:*kana/sis
 :no:*karhni_t is_idos fem stem_acc
 
 :le:*kari/atai
-:no:*kariat h_hs fem pl
+:no:*kariat  hs_ou masc stem_acc
 
 #noanalysis:*kariw/q
 
@@ -8969,10 +9084,13 @@ stemacc:*kana/sis
 :no:*karkaqiokert a_hs fem
 
 :le:*karko/ras
-:no:*karkor hs_ou masc
+:no:*karkor hs_ou masc stem_acc
+
+:le:*ka/rmala
+:no:*karmal os_ou neut pl
 
 :le:*karma/las
-:no:*karmal hs_ou masc doric aeolic
+:no:*karmal hs_ou masc stem_acc doric aeolic
 
 :le:*karmani/a
 :no:*karmani a_hs stem_acc fem
@@ -8981,13 +9099,11 @@ stemacc:*kana/sis
 :no:*karmulhss os_ou masc suff_acc suff_acc
 
 :le:*karnou=s
-:no:*karn oos_oou masc suff_acc suff_acc
+:no:*karn oeis_oentos suff_acc masc
+:no:*karnount os_ou stem_acc neut
 
 :le:*karnou=toi
 :no:*karnou_t os_ou masc pl
-
-:le:*karnsh/nh
-:no:*karnshn h_hs fem
 
 :le:*karo/polis
 :no:*karopol is_ews fem geog_name
@@ -9002,7 +9118,7 @@ stemacc:*kana/sis
 :no:*karou_s a_hs fem stem_acc
 
 :le:*karoua/gkas
-:no:*karouagk hs_ou masc doric aeolic
+:no:*karouagk hs_ou stem_acc masc doric aeolic
 
 #noanalysis:*karoura/
 
@@ -9010,7 +9126,7 @@ stemacc:*kana/sis
 :no:*karpaqi os_ou masc
 
 :le:*karpa/ths
-:no:*karpat hs_ou masc
+:no:*karpat hs_ou masc stem_acc
 
 :le:*karpasei/a
 :no:*karpasei a_hs stem_acc fem
@@ -9019,7 +9135,7 @@ stemacc:*kana/sis
 :no:*karpas eus_ews masc suff_acc suff_acc
 
 :le:*karpasew=ths
-:no:*karpasewt hs_ou masc
+:no:*karpasewt hs_ou masc stem_acc
 
 :le:*karpasi/a
 :no:*karpasi a_hs stem_acc fem
@@ -9043,13 +9159,13 @@ stemacc:*kana/sis
 :no:*karsiol os_ou masc pl
 
 :le:*karte/nnai
-:no:*kartenn h_hs fem pl
+:no:*kartenn h_hs fem pl stem_acc
 
 :le:*karu/anda
 :no:*karuand a_hs fem
 
 :le:*karua/ths
-:no:*karuat hs_ou masc
+:no:*karuat hs_ou masc stem_acc
 
 :le:*karuandeu/s
 :no:*karuand eus_ews masc suff_acc suff_acc
@@ -9062,9 +9178,6 @@ stemacc:*kana/sis
 
 :le:*kasa/ph
 :no:*kasap h_hs fem stem_acc
-
-:le:*kaseirw=tai
-:no:*kaseirw_t h_hs fem pl
 
 :le:*kasi/a
 :no:*kasi a_hs stem_acc fem
@@ -9139,7 +9252,7 @@ stemacc:*kana/sis
 #no evidence for f gender, cf Herodian
 
 :le:*kasu/sths
-:no:*kasust hs_ou masc
+:no:*kasust hs_ou masc stem_acc
 
 :le:*kata/baqmos
 :no:*katabaqm os_ou masc
@@ -9164,7 +9277,7 @@ stemacc:*kana/sis
 :no:*kataoni a_hs stem_acc fem
 
 :le:*katarra/kths
-:no:*katarrakt hs_ou masc
+:no:*katarrakt hs_ou masc stem_acc
 
 :le:*katarzhnh/
 :no:*katarzhn h_hs fem suff_acc suff_acc
@@ -9202,7 +9315,7 @@ stemacc:*kauka/sis
 :no:*kaukai_ os_ou masc pl
 
 :le:*kaukasi/ths
-:no:*kaukasit hs_ou masc
+:no:*kaukasit hs_ou masc stem_acc
 
 :le:*kaukasiano/s
 :no:*kaukasian os_ou masc suff_acc suff_acc
@@ -9210,7 +9323,7 @@ stemacc:*kauka/sis
 #noanalysis:*kaulw\n
 
 :le:*kaulwnia/ths
-:no:*kaulwniat hs_ou masc
+:no:*kaulwniat hs_ou masc stem_acc
 
 :le:*kaunai=os
 :no:*kaunai_ os_ou masc stem_acc
@@ -9241,9 +9354,6 @@ stemacc:*kauka/sis
 
 #noanalysis:*ke/ntrwnes
 
-:le:*ke/rassai
-:no:*kerass h_hs fem pl
-
 :le:*ke/rgh
 :no:*kerg h_hs fem
 
@@ -9252,11 +9362,6 @@ stemacc:*kauka/sis
 
 :le:*ke/rkinna
 :no:*kerkinn a_hs fem
-
-:le:*ke/rknra
-:no:*kerknr a_hs fem
-
-#noanalysis:*ke/rkur
 
 :le:*ke/rnh
 :no:*kern h_hs fem
@@ -9304,7 +9409,7 @@ stemacc:*kauka/sis
 #noanalysis:*kefaloidi\s
 
 :le:*kegxrea/ths
-:no:*kegxreat hs_ou masc
+:no:*kegxreat hs_ou masc stem_acc
 
 #noanalysis:*kegxreai/
 
@@ -9321,7 +9426,7 @@ stemacc:*kauka/sis
 :no:*kelender is_idos fem suff_acc suff_acc
 
 :le:*kelenderi/ths
-:no:*kelenderit hs_ou masc
+:no:*kelenderit hs_ou masc stem_acc
 
 :le:*keltibhri/a
 :no:*keltibhri a_hs stem_acc fem
@@ -9349,20 +9454,23 @@ stemacc:*kauka/sis
 :le:*kentou/ripai
 :no:*kentourip h_hs fem pl
 
-:le:*kentoumke/llai
-:no:*kentoumkell h_hs fem pl
+:le:*kentouke/llai
+:no:*kentoukell h_hs fem pl stem_acc
 
 :le:*kentri/ths
-:no:*kentrit hs_ou masc
+:no:*kentri_t hs_ou masc stem_acc
 
 :le:*keramw=n
 :no:*keram wCn_wCntos masc suff_acc suff_acc
+
+:le:*ke/rassai
+:no:*kerass a_hs fem pl
 
 :le:*kerasou/ntios
 :no:*kerasounti os_ou masc
 
 :le:*kerasou=s
-:no:*keras oos_oou masc suff_acc suff_acc
+:no:*keras oeis_oentos fem suff_acc
 
 :le:*kerau/neia
 :no:*keraunei a_hs fem
@@ -9393,8 +9501,8 @@ stemacc:*kauka/sis
 :le:*kerke/tioi
 :no:*kerketi os_ou masc pl
 
-:le:*kerketai
-:no:*kerket h_hs fem pl
+:le:*kerke/tai
+:no:*kerket  hs_ou masc stem_acc
 
 :le:*kerketai=oi
 :no:*kerketai_ os_ou masc pl
@@ -9415,7 +9523,7 @@ stemacc:*kauka/sis
 :no:*kermi a_hs stem_acc fem
 
 :le:*keroni/ths
-:no:*keronit hs_ou masc
+:no:*keronit hs_ou masc stem_acc
 
 :le:*kerrhtanoi/
 :no:*kerrhtan os_ou masc suff_acc pl suff_acc
@@ -9517,14 +9625,17 @@ stemacc:*kauka/sis
 :le:*kiano/s
 :no:*kian os_ou masc suff_acc suff_acc
 
-:le:*kiba/lai
-:no:*kibal h_hs fem pl
+:le:*kibalis
+:no:*kibal is_ews fem
+:no:*kibal h_hs fem
 
 :le:*kibu/ra
 :no:*kibur a_hs fem stem_acc
-stemacc:*kibu/ra
+:no:*kibur a_hs fem
 
-#noanalysis:*kibura/ths;
+:le:*kibura/ths
+:no:*kiburat  hs_ou masc stem_acc
+:no:*kibura_t  hs_ou masc stem_acc
 
 :le:*kiburatiko/s
 :no:*kiburatik os_ou masc suff_acc suff_acc
@@ -9578,7 +9689,7 @@ stemacc:*kibu/ra
 :no:*kirboi_ a_hs fem
 
 :le:*kirkai/+tai
-:no:*kirkai+t hs_ou masc pl
+:no:*kirkai+t hs_ou masc pl stem_acc
 
 :le:*kirkai=oi
 :no:*kirkai_ os_ou stem_acc masc pl
@@ -9587,10 +9698,10 @@ stemacc:*kibu/ra
 :no:*kirkhsi os_ou neut
 
 :le:*kirra=dai
-:no:*kirra_d h_hs fem pl
+:no:*kirra_d  hs_ou masc stem_acc
 
 :le:*kirraia=tai
-:no:*kirraia_t h_hs fem pl
+:no:*kirraia_t hs_ou masc stem_acc
 
 :le:*kirth/sioi
 :no:*kirthsi os_ou masc pl
@@ -9740,17 +9851,17 @@ stemacc:*kibu/ra
 :le:*kogkordi/a
 :no:*kogkordi a_hs stem_acc fem
 
-:le:*koi=tai
-:no:*koi_t h_hs fem pl
+:le:*koi=toi
+:no:*koi_t os_ou masc stem_acc
 
 :le:*koistobw=koi
-:no:*koistobw_k os_ou masc pl
+:no:*koistobw_k os_ou masc pl stem_acc
 
 :le:*koku/lion
 :no:*kokuli os_ou neut
 
 :le:*kokuli/ths
-:no:*kokulit hs_ou masc
+:no:*kokulit hs_ou masc stem_acc
 
 :le:*kolakei/a
 :no:*kolakei a_hs stem_acc fem
@@ -9804,16 +9915,18 @@ stemacc:*kibu/ra
 
 :le:*komple/ga
 :no:*kompleg a_hs fem stem_acc
-stemacc:*komple/ga
+
+:le:*ko/mplouton
+:no:*komplout os_ou neut
 
 :le:*komplou/tika
 :no:*komploutik a_hs fem
 
-:le:*kondoxa/rhs
-:no:*kondoxar hs_ou masc
+:le:*kondoxa/ths
+:no:*kondoxat hs_ou masc
 
 :le:*konoue/nai
-:no:*konouen h_hs fem pl
+:no:*konouen h_hs fem pl stem_acc
 
 :le:*konouki/s
 :no:*konouk is_idos fem suff_acc suff_acc
@@ -9822,7 +9935,7 @@ stemacc:*komple/ga
 :no:*konqul h_hs fem
 
 :le:*konsenti/a
-:no:*konsenti a_hs stem_acc fem
+:no:*konsenti h_hs stem_acc fem
 
 :le:*konsouantai
 :no:*konsouant h_hs fem pl
@@ -9840,7 +9953,7 @@ stemacc:*komple/ga
 :no:*konwpei_ os_ou neut
 
 :le:*kopra/ths
-:no:*koprat hs_ou masc
+:no:*koprat hs_ou masc stem_acc
 
 :le:*kopti/s
 :no:*kopt is_idos fem suff_acc suff_acc
@@ -9864,13 +9977,14 @@ stemacc:*komple/ga
 :no:*koran os_ou masc suff_acc suff_acc
 
 :le:*korassi/ai
-:no:*korassi h_hs fem pl
+:no:*korassi h_hs fem pl stem_acc
 
-:le:*korbeou=s
-:no:*korbe oos_oou masc suff_acc suff_acc
+:le:*gorbeou=s
+:no:*gorbe oeis_oentos masc suff_acc
+:no:*korbe oeis_oentos masc suff_acc
 
-:le:*korbi/lwn
-:no:*korbil wn_onos masc
+:le:*korbilw/n
+:no:*korbilw n_nos masc stem_acc
 
 :le:*korbianh/
 :no:*korbian h_hs fem suff_acc suff_acc
@@ -9878,9 +9992,8 @@ stemacc:*komple/ga
 :le:*korbiw/n
 :no:*korbiw n_nos masc stem_acc pl
 
-:le:*kordou/ba
-:no:*kordoub a_hs fem stem_acc
-stemacc:*kordou/ba
+:le:*ko/rdouba
+:no:*kordoub a_hs fem
 
 :le:*kordu/bh
 :no:*kordub h_hs fem
@@ -9987,13 +10100,13 @@ stemacc:*koriola/nos
 :no:*kossai_ os_ou masc pl
 
 :le:*kossini/ths
-:no:*kossinit hs_ou masc
+:no:*kossinit hs_ou masc stem_acc
 
 :le:*kosso/anos
 :no:*kossoan os_ou masc
 
 :le:*kostoubw=koi
-:no:*kostoubw_k os_ou masc pl
+:no:*kostoubw_k os_ou masc pl stem_acc
 
 :le:*kotia/eion
 :no:*kotiaei os_ou neut
@@ -10018,7 +10131,7 @@ stemacc:*kottia/ra
 :no:*koturtai_ os_ou masc
 
 :le:*kotuwri/ths
-:no:*kotuwrit hs_ou masc
+:no:*kotuwri_t hs_ou masc stem_acc
 
 :le:*kou/i+za
 :no:*koui+z a_hs fem
@@ -10067,11 +10180,11 @@ stemacc:*kottia/ra
 :le:*kourabi/s
 :no:*kourab is_idos fem suff_acc suff_acc
 
-:le:*kouri/as
-:no:*kouri hs_ou masc
+:le:*kouria/s
+:no:*kouria s_dos fem stem_acc
 
 :le:*kouri/kta
-:no:*kourikt a_hs fem
+:no:*kourikt a_hs fem stem_acc
 
 #noanalysis:*kouriano\n
 
@@ -10099,7 +10212,9 @@ stemacc:*kottia/ra
 :no:*krambous a_hs fem
 
 :le:*kra=qis
-:no:*kra_q is_idos fem
+:no:*kra_q is_idos fem masc geog_name
+:no:*kra_q is_ews fem masc gen sg geog_name
+:no:*kraq is_ews masc nom sg late
 
 :le:*krambou/sios
 :no:*krambousi os_ou masc
@@ -10181,7 +10296,7 @@ stemacc:*kottia/ra
 :no:*krhstwnai_ os_ou masc
 
 :le:*krhstwnih/ths
-:no:*krhstwniht hs_ou masc
+:no:*krhstwniht hs_ou masc stem_acc
 
 :le:*krhtaieu/s
 :no:*krhtai eus_ews masc suff_acc suff_acc
@@ -10226,7 +10341,8 @@ stemacc:*kottia/ra
 :no:*kross a_hs fem
 
 :le:*kroke/ai
-:no:*kroke h_hs fem pl
+:no:*kroke h_hs fem pl stem_acc
+:no:*kroke h_hs fem pl suff_acc
 
 :le:*krokia/tonon
 :no:*krokiaton os_ou neut
@@ -10274,9 +10390,6 @@ stemacc:*kottia/ra
 
 #noanalysis:*krupto\s
 
-:le:*kruso/keras
-:no:*krusoker hs_ou masc
-
 :le:*krw=mnos
 :no:*krwmn os_ou masc fem
 
@@ -10293,7 +10406,7 @@ stemacc:*kottia/ra
 :no:*krwmnai eus_ews masc suff_acc suff_acc
 
 :le:*krwmni/ths
-:no:*krwmnit hs_ou masc
+:no:*krwmnit hs_ou masc stem_acc
 
 :le:*krwpia/
 :no:*krwpi h_hs suff_acc
@@ -10302,25 +10415,22 @@ stemacc:*kottia/ra
 :wd;*krwpia=si adverb
 
 :le:*krwpi/dhs
-:no:*krwpid hs_ou masc
+:no:*krwpid hs_ou masc stem_acc
 
 :le:*ktenou=s
-:no:*kten oos_oou masc suff_acc suff_acc
-
-:le:*kthsifw/n
-:no:*kthsifw n_nos masc stem_acc pl
+:no:*kten oeis_oentos masc suff_acc
 
 :le:*kthsifw/ntios
 :no:*kthsifwnti os_ou masc
 
-:le:*ku+/iza
-:no:*ku+iz a_hs fem
+:le:*ku/iza
+:no:*kui+z os_ou neut pl
 
 :le:*ku/bistra
 :no:*kubistr a_hs fem
 
 :le:*ku/fanta
-:no:*kufant a_hs fem
+:no:*kufa s_ntos neut
 
 :le:*ku/llandos
 :no:*kulland os_ou masc
@@ -10387,14 +10497,14 @@ stemacc:*kottia/ra
 :le:*kudwni/s
 :no:*kudwn is_idos fem suff_acc suff_acc
 
-:le:*kudwniako/s
-:no:*kudwniak os_ou masc suff_acc suff_acc
+:le:*kudwniko/s
+:no:*kudwnik os_h_on suff_acc
 
 :le:*kufai=os
 :no:*kufai_ os_ou masc
 
 :le:*kui+/ths
-:no:*kui+t hs_ou masc
+:no:*kui+t hs_ou masc stem_acc
 
 :le:*kullandeu/s
 :no:*kulland eus_ews masc suff_acc suff_acc
@@ -10439,7 +10549,7 @@ stemacc:*kottia/ra
 :no:*kuparissi a_hs stem_acc fem
 
 :le:*kupri/ths
-:no:*kuprit hs_ou masc
+:no:*kuprit hs_ou masc stem_acc
 
 :le:*kuprieu/s
 :no:*kupri eus_ews masc suff_acc suff_acc
@@ -10466,7 +10576,13 @@ stemacc:*kottia/ra
 :no:*kurhni a_hs stem_acc fem
 
 :le:*kuri/ths
-:no:*kurit hs_ou masc
+:no:*kuri_t hs_ou masc stem_acc
+
+:le:*kuri=tis
+:no:*kuri_t is_idos fem stem_acc
+
+:le:*kuri/ta
+:no:*kuri_t h_hs fem
 
 :le:*kuriako/n
 :no:*kuriak os_ou neut suff_acc suff_acc
@@ -10523,23 +10639,19 @@ stemacc:*kottia/ra
 :le:*kwfa/nta
 :no:*kwfant a_hs fem
 
-:le:*kwfa/s
-:no:*kwf hs_ou masc suff_acc suff_acc
-
+:le:*kw/fas
+:no:*kwf as_antos masc
+:wd:*kwfa/nta fem nom sg
 #noanalysis:*kwfh/n
 
 :le:*kwfo/s
 :no:*kwf os_ou masc suff_acc suff_acc
 
-:le:*kwgaiw/non
-:no:*kwgaiwn os_ou neut stem_acc
-stemacc:*kwgaiw/non
+:le:*kwgai/onon
+:no:*kwgaion os_ou neut stem_acc
 
 :le:*kwli/s
 :no:*kwl is_idos fem suff_acc suff_acc
-
-:le:*kwmi/ths
-:no:*kwmit hs_ou masc
 
 :le:*kwnsenti/a
 :no:*kwnsenti a_hs stem_acc fem
@@ -10564,7 +10676,7 @@ stemacc:*kwgaiw/non
 :no:*kwnstanti os_ou masc
 
 :le:*kwpai/+ths
-:no:*kwpai_+t hs_ou masc
+:no:*kwpai_+t hs_ou masc stem_acc
 
 :le:*kwpaieu/s
 :no:*kwpai eus_ews masc suff_acc suff_acc
@@ -10573,7 +10685,7 @@ stemacc:*kwgaiw/non
 :no:*kwsenti a_hs stem_acc fem
 
 :le:*kwti/nai
-:no:*kwtin h_hs fem pl
+:no:*kwtin h_hs fem pl stem_acc
 
 :le:*kwxh/
 :no:*kwx h_hs fem suff_acc suff_acc
@@ -10693,7 +10805,7 @@ stemacc:*kwgaiw/non
 :no:*labik os_ou masc pl suff_acc
 
 :le:*labou/tas
-:no:*labout hs_ou masc doric aeolic
+:no:*labout hs_ou masc stem_acc doric aeolic
 
 :le:*lado/keia
 :no:*ladokei a_hs fem
@@ -10714,18 +10826,14 @@ stemacc:*kwgaiw/non
 :no:*lagaritan os_ou masc suff_acc suff_acc
 
 :le:*laggoba/rdai
-:no:*laggobard h_hs fem pl
-
-:le:*laggoba/rdoi
+:no:*laggobard  hs_ou masc stem_acc
 :no:*laggobard os_ou masc pl
 
-#noanalysis:*lagni/
-
 :le:*lagou=ssa
-:no:*lagou_ss a_hs fem
+:no:*lagouss a_hs fem stem_acc
 
 :le:*laiai=oi
-:no:*laiai_ os_ou masc pl
+:no:*laiai os_ou masc pl stem_acc
 
 :le:*laili/a
 :no:*laili a_hs stem_acc fem
@@ -10761,15 +10869,6 @@ stemacc:*kwgaiw/non
 :le:*lamieu/s
 :no:*lami eus_ews masc suff_acc suff_acc
 
-:le:*lampa/s
-:no:*lamp hs_ou masc suff_acc suff_acc
-
-:le:*lampa/tai
-:no:*lampat h_hs fem pl
-
-:le:*lampa=gai
-:no:*lampa_g h_hs fem pl
-
 :le:*lampai=os
 :no:*lampai_ os_ou masc
 
@@ -10800,7 +10899,7 @@ stemacc:*kwgaiw/non
 :le:*laodama/nteia
 :no:*laodamantei a_hs fem
 
-:le:*laodamnti/ths
+:le:*laodamanti/ths
 :no:*laodamantit hs_ou masc stem_acc
 
 :le:*laodama/nteion
@@ -10887,14 +10986,11 @@ stemacc:*kwgaiw/non
 :le:*lau/tolai
 :no:*lautol h_hs fem pl
 
-:le:*laxei/sa
-:no:*laxeis a_hs fem stem_acc
-stemacc:*laxei/sa
-
-:le:*laxi/s
-:no:*lax is_idos fem suff_acc suff_acc
-
-#noanalysis:*le/bhn
+:le:*la/xisa
+:no:*laxis a_hs fem
+:wd:*laxei/s indecl_noun
+:wd:*la/xis indecl_noun
+:wd:*laxi/s indecl_noun
 
 :le:*le/binqos
 :no:*lebinq os_ou masc
@@ -10927,7 +11023,7 @@ stemacc:*laxei/sa
 :no:*leand is_idos fem suff_acc suff_acc
 
 :le:*leani/ths
-:no:*leanit hs_ou masc
+:no:*leanit hs_ou masc stem_acc
 
 :le:*lebadeu/s
 :no:*lebad eus_ews masc suff_acc suff_acc
@@ -11003,7 +11099,7 @@ stemacc:*lema/nos
 :no:*lepidi os_ou neut
 
 :le:*leprea/ths
-:no:*lepreat hs_ou masc
+:no:*lepreat hs_ou masc stem_acc
 
 #noanalysis:*leptikh\
 
@@ -11072,7 +11168,7 @@ stemacc:*leufa/na
 :no:*lht h_hs fem
 
 :le:*lh=gai
-:no:*lh_g h_hs fem pl
+:no:*lh_g  hs_ou masc stem_acc
 
 #noanalysis:*lh=ges
 
@@ -11188,7 +11284,7 @@ stemacc:*leufa/na
 
 #noanalysis:*ligusti=not
 
-:le:*ligustlkh/
+:le:*ligustikh/
 :no:*ligustlk h_hs fem suff_acc suff_acc
 
 :le:*lika/tioi
@@ -11198,7 +11294,7 @@ stemacc:*leufa/na
 :no:*likatti os_ou masc pl
 
 :le:*liki/as
-:no:*liki hs_ou masc
+:no:*liki hs_ou masc stem_acc
 
 :le:*lilaia
 :no:*lilai a_hs stem_acc fem
@@ -11208,21 +11304,26 @@ stemacc:*leufa/na
 
 #noanalysis:*lillin
 
-:le:*lilubai/ths
-:no:*lilubait hs_ou masc
+:le:*lilubai/+ths
+:no:*lilubai+t hs_ou masc stem_acc
+:no:*lilubaii_t hs_ou masc stem_acc
+
+:le:*lilubaii=tis
+:no:*lilubaii_t is_idos fem stem_acc
 
 :le:*lilubai=on
 :no:*lilubai_ os_ou neut
 
-:le:*lime/nai
-:no:*limen h_hs fem pl
-
 :le:*limeni/a
 :no:*limeni a_hs stem_acc fem
 
-:le:*limu/ra
+:le:*li/mura
+:no:*limur a_hs fem
 :no:*limur a_hs fem stem_acc
-stemacc:*limu/ra
+:no:*limur os_ou neut pl
+
+:le:*limureu/s
+:no:*limur eus_ews masc suff_acc
 
 :le:*lindo/nion
 :no:*lindoni os_ou neut
@@ -11261,17 +11362,14 @@ stemacc:*limu/ra
 :no:*loggan os_ou masc suff_acc suff_acc
 
 :le:*loggoba/rdai
-:no:*loggobard h_hs fem pl
-
-:le:*loggoba/rdoi
+:no:*loggobard  hs_ou masc stem_acc
 :no:*loggobard os_ou masc pl
 
 :le:*loko/riton
 :no:*lokorit os_ou neut
 
-:le:*lokri/nos
-:no:*lokrin os_ou masc stem_acc
-stemacc:*lokri/nos
+:le:*lokri=nos
+:no:*lokri_n os_ou masc stem_acc
 
 :le:*londi/nion
 :no:*londini os_ou neut
@@ -11279,11 +11377,12 @@ stemacc:*lokri/nos
 :le:*londobri/s
 :no:*londobr is_idos fem suff_acc suff_acc
 
-:le:*lopadou=sa
-:no:*lopadou_s a_hs fem stem_acc
+:le:*lopadou=ssa
+:no:*lopadouss a_hs fem stem_acc
+:no:*lopadous a_hs fem stem_acc
 
-:le:*lopaduu=ssa
-:no:*lopaduu_ss a_hs fem
+:le:*lopadoussai=os
+:no:*lopadoussai os_ou masc stem_acc
 
 :le:*loso/rion
 :no:*losori os_ou neut
@@ -11437,10 +11536,11 @@ stemacc:*lokri/nos
 :no:*lukaoni os_ou masc
 
 :le:*lukoa/ths
-:no:*lukoat hs_ou masc
+:no:*lukoat hs_ou masc stem_acc
 
-:le:*lukopoli=ths
-:no:*lukopoli_t hs_ou masc
+
+:le:*lukopoli/ths
+:no:*lukopoli_t hs_ou masc stem_acc
 
 :le:*lukosoureu/s
 :no:*lukosour eus_ews masc suff_acc suff_acc
@@ -11449,7 +11549,7 @@ stemacc:*lokri/nos
 :no:*lukourgi os_ou neut
 
 :le:*lurbei/ths
-:no:*lurbeit hs_ou masc
+:no:*lurbeit hs_ou masc stem_acc
 
 :le:*lurenti=nos
 :no:*lurenti_n os_ou masc stem_acc
@@ -11464,7 +11564,7 @@ stemacc:*lokri/nos
 :no:*lurnhssi os_ou masc
 
 :le:*lusia/s
-:no:*lusi hs_ou masc suff_acc suff_acc
+:no:*lusia s_dos fem stem_acc
 
 :le:*lusimaxeu/s
 :no:*lusimax eus_ews masc suff_acc suff_acc
@@ -11489,7 +11589,7 @@ stemacc:*lokri/nos
 :no:*luxnidi os_ou masc
 
 :le:*luxni/ths
-:no:*luxnit hs_ou masc
+:no:*luxni_t hs_ou masc stem_acc
 
 :le:*luxni=tis
 :no:*luxni_t is_idos fem stem_acc
@@ -11660,7 +11760,7 @@ stemacc:*mach/ra
 :wd:*madia/m indecl_noun fem geog_name
 
 :le:*madiani=tai
-:no:*madiani_t h_hs fem pl
+:no:*madiani_t hs_ou masc stem_acc
 
 :le:*mado/kh
 :no:*madok h_hs fem
@@ -11675,7 +11775,7 @@ stemacc:*mach/ra
 :no:*mafari_t is_idos fem stem_acc
 
 :le:*mafori=tai
-:no:*mafori_t h_hs fem pl
+:no:*mafori_t hs_ou masc stem_acc
 
 #noanalysis:*magdala/
 
@@ -11726,7 +11826,7 @@ stemacc:*mainobw/ra
 :no:*maioni a_hs stem_acc fem
 
 :le:*maisani/ths
-:no:*maisanit hs_ou masc
+:no:*maisanit hs_ou masc stem_acc
 
 :le:*maisw/los
 :no:*maiswl os_ou masc stem_acc
@@ -11736,13 +11836,16 @@ stemacc:*maisw/los
 :no:*maiswli a_hs stem_acc fem
 
 :le:*makare/ai
-:no:*makare h_hs fem pl
+:no:*makare h_hs fem pl stem_acc
+
+:le:*makarea/ths
+:no:*makarea_t hs_ou masc stem_acc
 
 :le:*makarieu/s
 :no:*makari eus_ews masc suff_acc suff_acc
 
 :le:*makatou=tai
-:no:*makatou_t h_hs fem pl
+:no:*makatou_t hs_ou masc stem_acc
 
 #noanalysis:*makhda/
 
@@ -11813,7 +11916,7 @@ stemacc:*maku/na
 #noanalysis:*maliako\s
 
 :le:*mallw/ths
-:no:*mallwt hs_ou masc
+:no:*mallwt hs_ou masc stem_acc
 
 :le:*mame/rtion
 :no:*mamerti os_ou neut
@@ -11829,20 +11932,13 @@ stemacc:*maku/na
 #noanalysis:*manarmani\s
 
 :le:*manda/lai
-:no:*mandal h_hs fem pl
+:no:*mandal  hs_ou masc stem_acc
 
-:le:*mandaga/ra
-:no:*mandagar a_hs fem stem_acc
-stemacc:*mandaga/ra
+:le:*manda/gara
+:no:*mandagar a_hs fem 
 
 :le:*mandagarsi/s
 :no:*mandagars is_idos fem suff_acc suff_acc
-
-:le:*mandaka/da
-:no:*mandakad a_hs fem stem_acc
-stemacc:*mandaka/da
-
-#noanalysis:*mandarai/
 
 :le:*mandou/bioi
 :no:*mandoubi os_ou masc pl
@@ -11858,7 +11954,7 @@ stemacc:*mandaka/da
 :no:*manduri_n os_ou masc stem_acc
 
 :le:*mani=tai
-:no:*mani_t hs_ou masc pl
+:no:*mani_t hs_ou masc pl stem_acc
 
 :le:*mantziki/ert
 :no:*mantzi/kert os_ou neut sg geog_name
@@ -11884,16 +11980,16 @@ stemacc:*mandaka/da
 #noanalysis:*maranei=s
 
 :le:*marani=tai
-:no:*marani_t h_hs fem pl
+:no:*marani_t hs_ou masc stem_acc
 
 :le:*maraqh/sios
 :no:*maraqhsi os_ou masc
 
-:le:*maraqh=nos
-:no:*maraqhn os_ou masc stem_acc
+:le:*maraqhno/s
+:no:*maraqhn os_ou masc suff_acc
 
 :le:*maraqhnai=os
-:no:*maraqhnai_ os_ou masc
+:no:*maraqhnai_ os_ou masc stem_acc
 
 :le:*mardoi/
 :no:*mard os_ou masc suff_acc pl suff_acc
@@ -11908,9 +12004,10 @@ stemacc:*mandaka/da
 :no:*mareour a_hs fem
 
 :le:*marga/lai
-:no:*margal h_hs fem pl
+:no:*margal h_hs fem stem_acc
 
-#noanalysis:*marganei=s
+:le:*marganeu/s
+:no:*margan eus_ews masc suff_acc
 
 :le:*margianh/
 :no:*margian h_hs fem suff_acc suff_acc
@@ -11977,10 +12074,10 @@ stemacc:*maria/ma
 :no:*maroui+ os_ou neut
 
 :le:*marou=ndai
-:no:*marou_nd h_hs fem pl
+:no:*marou_nd  hs_ou masc stem_acc
 
 :le:*maroui/ggoi
-:no:*marouigg os_ou masc pl
+:no:*marouing os_ou masc pl stem_acc
 
 :le:*marpthnoi/
 :no:*marpthn os_ou masc suff_acc pl suff_acc
@@ -12020,7 +12117,7 @@ stemacc:*maria/ma
 :no:*marwnei a_hs fem
 
 :le:*marwnei/ths
-:no:*marwneit hs_ou masc
+:no:*marwneit hs_ou masc stem_acc
 
 :le:*masa/da
 :no:*masad a_hs fem stem_acc
@@ -12053,10 +12150,10 @@ stemacc:*masa/da
 :no:*massali eus_ews masc suff_acc suff_acc
 
 :le:*massalih/ths
-:no:*massaliht hs_ou masc
+:no:*massaliht hs_ou masc stem_acc
 
 :le:*massaliw/ths
-:no:*massaliwt hs_ou masc
+:no:*massaliwt hs_ou masc stem_acc
 
 :le:*massaliw=tis
 :no:*massaliwt is_idos fem stem_acc
@@ -12109,24 +12206,15 @@ stemacc:*masa/da
 :no:*maxagen os_ou masc suff_acc pl suff_acc
 
 :le:*maxairi/ths
-:no:*maxairit hs_ou masc
-
-:le:*maxairou/s
-:no:*maxair oeis_oentos fem suff_acc suff_acc
-
-#noanalysis:*maxaithgoi/;
-
-#noanalysis:*maxari/m
-
-#noanalysis:*maxelw=nes
-
-#noanalysis:*maxma/
+:no:*maxairi_t hs_ou masc stem_acc
 
 :le:*maxma/s
-:no:*maxm hs_ou masc suff_acc suff_acc
+:wd:*maxma/s indecl_noun
+:wd:*maxma/ indecl_noun
+:wd:*maxma= indecl_noun
 
 :le:*mazai=oi
-:no:*mazai_ os_ou masc pl
+:no:*mazai_ os_ou masc pl stem_acc
 
 :le:*mazwranoi/
 :no:*mazwran os_ou masc suff_acc pl suff_acc
@@ -12150,10 +12238,11 @@ stemacc:*masa/da
 :no:*mekest os_ou masc
 
 :le:*me/ldai
-:no:*meld h_hs fem pl
+:no:*meld  hs_ou masc stem_acc
+:no:*meld os_ou masc 
 
 :le:*me/leta
-:no:*melet a_hs fem
+:no:*melet os_ou neut pl
 
 :le:*me/lpeia
 :no:*melpei a_hs fem
@@ -12168,9 +12257,6 @@ stemacc:*masa/da
 :no:*membrhs a_hs fem
 
 #noanalysis:*me/nainos;
-
-:le:*me/nodhs
-:no:*menod hs_ou masc
 
 :le:*me/qora
 :no:*meqor a_hs fem
@@ -12274,7 +12360,7 @@ stemacc:*masa/da
 #noanalysis:*melaineai/
 
 :le:*melandi=tai
-:no:*melandi_t h_hs fem pl
+:no:*melandi_t hs_ou masc stem_acc
 
 :le:*melani/a
 :no:*melani a_hs stem_acc fem
@@ -12320,7 +12406,7 @@ stemacc:*melizeiga/ra
 :no:*mellari a_hs stem_acc fem
 
 :le:*memfi/ths
-:no:*memfit hs_ou masc
+:no:*memfi_t hs_ou masc stem_acc
 
 #noanalysis:*memnonei=s
 
@@ -12339,7 +12425,7 @@ stemacc:*melizeiga/ra
 :no:*menelai+ os_ou masc
 
 :le:*menouqia/s
-:no:*menouqi hs_ou masc suff_acc suff_acc
+:no:*menouqia s_dos fem stem_acc
 
 :le:*meqouria/des
 :no:*meqouria s_dos fem stem_acc pl
@@ -12359,7 +12445,7 @@ stemacc:*melizeiga/ra
 #noanalysis:*merw/z
 
 :le:*mesani/ths
-:no:*mesanit hs_ou masc
+:no:*mesanit hs_ou masc stem_acc
 
 :le:*meshmbri/a
 :no:*meshmbri a_hs stem_acc fem
@@ -12384,7 +12470,7 @@ stemacc:*messa/na
 :no:*messani os_ou masc
 
 :le:*messaba/tai
-:no:*messabat h_hs fem pl
+:no:*messabat  hs_ou masc stem_acc
 
 :le:*messabatikh/
 :no:*messabatik h_hs fem suff_acc suff_acc
@@ -12407,11 +12493,9 @@ stemacc:*mesxe/la
 :le:*metagw/nion
 :no:*metagwni os_ou neut
 
-:le:*metagwni/ths
-:no:*metagwnit hs_ou masc
-
 :le:*metagwni=tai
-:no:*metagwni_t h_hs fem pl
+:no:*metagwni_t hs_ou masc stem_acc
+:no:*metagwni_t is_idos fem stem_acc
 
 :le:*metapai=os
 :no:*metapai_ os_ou masc
@@ -12514,21 +12598,12 @@ stemacc:*mhnosga/da
 :le:*milhtoupoli=tis
 :no:*milhtoupoli_t is_idos fem stem_acc
 
-:le:*milua/s
-:no:*milu hs_ou masc suff_acc suff_acc
-
-:le:*minaga/ra
-:no:*minagar a_hs fem stem_acc
-stemacc:*minaga/ra
-
-:le:*minna/gara
+:le:*mina/gara
+:no:*minagar a_hs fem
 :no:*minnagar a_hs fem
 
-:le:*mintou/rnh
-:no:*mintourn h_hs fem
-
 :le:*mintou=rnai
-:no:*mintou_rn h_hs fem pl
+:no:*mintou_rn h_hs fem stem_acc
 
 :le:*mintournh/sios
 :no:*mintournhsi os_ou masc
@@ -12674,7 +12749,7 @@ stemacc:*minaga/ra
 :no:*mouzir is_idos fem suff_acc suff_acc
 
 :le:*moyea/ths
-:no:*moyeat hs_ou masc
+:no:*moyea_t hs_ou masc stem_acc
 
 :le:*moyeieu/s
 :no:*moyei eus_ews masc suff_acc suff_acc
@@ -12685,11 +12760,9 @@ stemacc:*minaga/ra
 :le:*moyouesti/a
 :no:*moyouesti a_hs stem_acc fem
 
-:le:*mtali/a
-:no:*mtali a_hs fem
+:le:*matali/a
+:no:*matali h_hs fem stem_acc
 #what?
-:le:*mtianh/
-:no:*mtian h_hs fem suff_acc suff_acc
 
 :le:*mu/las
 :no:*mul hs_ou masc doric aeolic
@@ -12720,7 +12793,8 @@ stemacc:*minaga/ra
 :no:*mukalhssi os_ou masc
 
 :le:*mulai/+ths
-:no:*mulai+t hs_ou masc
+:no:*mulai_+t hs_ou masc stem_acc
+:no:*mulai_+t is_idos fem stem_acc
 
 :le:*mulai=os
 :no:*mulai_ os_ou masc
@@ -12770,10 +12844,11 @@ stemacc:*minaga/ra
 :le:*musari/s
 :no:*musar is_idos fem suff_acc suff_acc
 
-:le:*musoko/ras
-:no:*musokor hs_ou masc
+:le:*musoka/ras
+:no:*musokar hs_ou masc
 
-#noanalysis:*musomake/dones
+:le:*musomake/dones
+:no:*musomaked wn_onos masc
 
 :le:*musti/a
 :no:*musti a_hs stem_acc fem
@@ -12874,21 +12949,21 @@ stemacc:*minaga/ra
 :no:*naard a_hs fem
 
 :le:*naba/qrai
-:no:*nabaqr h_hs fem pl
+:no:*nabaqr  hs_ou masc stem_acc
 
 :le:*naba/tai
-:no:*nabat h_hs fem pl
+:no:*nabat  hs_ou masc stem_acc
 
 #noanalysis:*nabaa/l
 
 :le:*nabai=os
-:no:*nabai_ os_ou masc
+:no:*nabai os_ou masc stem_acc
 
 :le:*nabatai/a
-:no:*nabatai a_hs stem_acc fem
+:no:*nabatai h_hs stem_acc fem
 
 :le:*nabatai=oi
-:no:*nabatai_ os_ou masc pl
+:no:*nabatai os_ou masc pl stem_acc
 
 :le:*nabathnh/
 :no:*nabathn h_hs fem suff_acc suff_acc
@@ -12929,10 +13004,10 @@ stemacc:*minaga/ra
 :no:*nakwnai_ os_ou masc
 
 :le:*nama/dhs
-:no:*namad hs_ou masc
+:no:*namad hs_ou masc stem_acc
 
 :le:*namnh=tai
-:no:*namnh_t h_hs fem pl
+:no:*namnh_t  hs_ou masc stem_acc
 
 :le:*nanagou/nas
 :no:*nanagoun hs_ou masc doric aeolic
@@ -12961,7 +13036,7 @@ stemacc:*minaga/ra
 :no:*narbwnhsi os_ou masc
 
 :le:*narbwni/ths
-:no:*narbwnit hs_ou masc
+:no:*narbwni_t hs_ou masc stem_acc
 
 :le:*nardi/nion
 :no:*nardini os_ou neut
@@ -13016,7 +13091,7 @@ stemacc:*minaga/ra
 :no:*nauatai_ os_ou masc pl
 
 :le:*naukratiw/ths
-:no:*naukratiwt hs_ou masc
+:no:*naukratiwt hs_ou masc stem_acc
 
 :le:*naxoua/na
 :no:*naxouan a_hs fem stem_acc
@@ -13062,8 +13137,8 @@ stemacc:*naxoua/na
 :le:*nefeli/s
 :no:*nefel is_idos fem suff_acc suff_acc
 
-:le:*neilopoli/rhs
-:no:*neilopolir hs_ou masc
+:le:*neilopoli/ths
+:no:*neilopoli_t hs_ou masc stem_acc
 
 :le:*neilou/polis
 :no:*neiloupol is_ews fem geog_name
@@ -13077,8 +13152,8 @@ stemacc:*naxoua/na
 :le:*nemeto/briga
 :no:*nemetobrig a_hs fem
 
-:le:*nemh=tai
-:no:*nemh_t h_hs fem pl
+:le:*ne/mhtes
+:no:*nemh s_tos masc
 
 :le:*neokaisa/reia
 :no:*neokaisarei a_hs fem
@@ -13107,13 +13182,13 @@ stemacc:*nepi/ta
 :le:*nerto/briga
 :no:*nertobrig a_hs fem
 
-:le:*nesa/kton
+:le:*ne/sakton
 :no:*nesakt os_ou neut
 
 #noanalysis:*nesswni\s
 
 :le:*nestai=oi
-:no:*nestai_ os_ou masc pl
+:no:*nestai_ os_ou masc pl stem_acc
 
 #noanalysis:*netwfa/
 
@@ -13169,7 +13244,8 @@ stemacc:*nepi/ta
 :no:*nini os_ou masc
 
 :le:*nigri=tai
-:no:*nigri_t h_hs fem pl
+:no:*nigri_t hs_ou masc stem_acc
+:no:*nigri_t is_idos fem stem_acc
 
 :le:*nih/
 :no:*ni h_hs fem suff_acc suff_acc
@@ -13252,18 +13328,10 @@ stemacc:*nepi/ta
 #noanalysis:*noou=a;
 
 :le:*nooua/ntai
-:no:*noouant h_hs fem pl
-
-:le:*noouantw=n
-:no:*noouant wCn_wCntos masc suff_acc suff_acc
-
-:le:*nooudaugou/sta
-:no:*nooudaugoust a_hs fem
+:no:*noouant  hs_ou masc stem_acc
 
 :le:*nooui+/odounon
 :no:*nooui+odoun os_ou neut
-
-:le:*nooui+odouno/n
 :no:*nooui+odoun os_ou neut suff_acc suff_acc
 
 :le:*nosalh/nh
@@ -13273,7 +13341,7 @@ stemacc:*nepi/ta
 :no:*nouman a_hs fem
 
 :le:*nou=bai
-:no:*nou_b h_hs fem pl
+:no:*nou_b  hs_ou masc stem_acc
 
 :le:*nouai/sion
 :no:*nouaisi os_ou neut
@@ -13329,9 +13397,6 @@ stemacc:*nepi/ta
 :le:*nwmento/s
 :no:*nwment os_ou fem suff_acc
 
-:le:*ogxhsto/s
-:no:*ogxhst os_ou masc suff_acc suff_acc
-
 :le:*oi)/nios
 :no:*oi)ni os_ou masc
 
@@ -13345,7 +13410,8 @@ stemacc:*nepi/ta
 :no:*oi)anq h_hs fem
 
 :le:*oi)a/ths
-:no:*oi)at hs_ou masc
+:no:*oi)a_t hs_ou masc
+:no:*oi)a_t is_idos fem stem_acc
 
 :le:*oi)anqeu/s
 :no:*oi)anq eus_ews masc suff_acc suff_acc
@@ -13360,28 +13426,37 @@ stemacc:*nepi/ta
 :no:*oi)nai_ os_ou masc
 
 :le:*oi)nia/dai
-:no:*oi)niad h_hs fem pl
+:no:*oi)niad  hs_ou masc stem_acc
 
-:le:*oi)noa/nda
-:no:*oi)noand a_hs fem
+:le:*oi)no/anda
+:no:*oi)noand os_ou neut pl
+
+:le:*oi)noandeu/s
+:no:*oi)noand eus_ews masc suff_acc
 
 :le:*oi)noai=os
-:no:*oi)noai_ os_ou masc
-
-:le:*oi)noba/ras
-:no:*oi)nobar hs_ou masc
+:no:*oi)noai os_ou masc stem_acc
 
 :le:*oi)nola/dwn
 :no:*oi)nolad wn_onos masc
 
 :le:*oi)nopa/ras
-:no:*oi)nopar hs_ou masc
+:no:*oi)nopar hs_ou masc stem_acc
 
 :le:*oi)nou/ntios
 :no:*oi)nounti os_ou masc
 
-:le:*oi)nou=sai
-:no:*oi)nou_s h_hs fem pl
+:le:*oi)nou=ssai
+:no:*oi)nouss a_hs stem_acc fem
+
+:le:*oi)noussai=os
+:no:*oi)noussai os_ou stem_acc masc
+
+:le:*oi)nou/ssios
+:no:*oi)noussi os_ou masc
+
+:le:*oi)nou=s
+:no:*oi)n oeis_oentos suff_acc masc
 
 :le:*oi)nwtri/des
 :no:*oi)nwtr is_idos fem suff_acc pl suff_acc
@@ -13399,7 +13474,7 @@ stemacc:*nepi/ta
 :no:*oi)thnsi os_ou masc pl
 
 :le:*oi)xa/rdhs
-:no:*oi)xard hs_ou masc
+:no:*oi)xard hs_ou masc stem_acc
 
 :le:*dometiopoli/ths
 :no:*dometiopoli_t hs_ou stem_acc masc
@@ -13514,8 +13589,8 @@ stemacc:*nepi/ta
 :le:*ou)/sellis
 :no:*ou)sell is_idos fem
 
-:le:*ou)/sipai
-:no:*ou)sip h_hs fem pl
+:le:*ou)si/pai
+:no:*ou)sip  hs_ou masc stem_acc
 
 :le:*ou)/skainon
 :no:*ou)skain os_ou neut
@@ -13534,10 +13609,10 @@ stemacc:*nepi/ta
 :no:*ou)zik a_hs fem
 
 :le:*ou)=dai
-:no:*ou)_d h_hs fem pl
+:no:*ou)d h_hs fem pl
 
 :le:*ou)=nnoi
-:no:*ou)_nn os_ou masc pl
+:no:*ou)nn os_ou masc pl
 
 :le:*ou)a/dmwn
 :no:*ou)adm wn_onos masc
@@ -13608,7 +13683,7 @@ stemacc:*nepi/ta
 :no:*ou)anni a_hs stem_acc fem
 
 :le:*ou)arda/nhs
-:no:*ou)ardan hs_ou masc
+:no:*ou)ardan hs_ou masc stem_acc
 
 :le:*ou)ardai=oi
 :no:*ou)ardai_ os_ou masc pl
@@ -13661,7 +13736,7 @@ stemacc:*nepi/ta
 :no:*ou)elouk a_hs fem
 
 :le:*ou)e/ltai
-:no:*ou)elt h_hs fem pl
+:no:*ou)elt  hs_ou masc stem_acc
 
 :le:*ou)e/nafron
 :no:*ou)enafr os_ou neut
@@ -13679,9 +13754,8 @@ stemacc:*nepi/ta
 #noanalysis:*ou)e/nnones
 
 :le:*ou)e/rbikai
-:no:*ou)erbik h_hs fem pl
-
-#noanalysis:*ou)e/rbikes
+:no:*ou)erbik  hs_ou masc
+:no:*ou)erbei c_kos masc
 
 :le:*ou)e/souna
 :no:*ou)esoun a_hs fem
@@ -13750,7 +13824,7 @@ stemacc:*nepi/ta
 :no:*ou)erht os_ou neut suff_acc suff_acc
 
 :le:*ou)erke/llai
-:no:*ou)erkell h_hs fem pl
+:no:*ou)erkell h_hs fem pl stem_acc
 
 :le:*ou)erke/lloi
 :no:*ou)erkell os_ou masc pl
@@ -13763,7 +13837,7 @@ stemacc:*nepi/ta
 #noanalysis:*ou)eroubi/oum
 
 :le:*ou)erti=nai
-:no:*ou)erti_n h_hs fem pl
+:no:*ou)erti_n h_hs fem pl stem_acc
 
 :le:*ou)esa/sph
 :no:*ou)esasp h_hs fem
@@ -13912,12 +13986,8 @@ stemacc:*ou)i+e/na
 :le:*ou)issou/grios
 :no:*ou)issougri os_ou masc
 
-:le:*ou)istou)las
-:no:*ou)istou)l hs_ou masc doric aeolic
-
-:le:*ou)istou/la
-:no:*ou)istoul a_hs fem stem_acc
-stemacc:*ou)istou/la
+:le:*ou)istou/las
+:no:*ou)istoul hs_ou masc stem_acc doric aeolic
 
 :le:*ou)iti/a
 :no:*ou)iti a_hs stem_acc fem
@@ -13947,13 +14017,13 @@ stemacc:*ou)istou/la
 :no:*ou)olk os_ou masc pl
 
 :le:*ou)o/lsas
-:no:*ou)ols hs_ou masc doric aeolic
+:no:*ou)ols hs_ou masc stem_acc doric aeolic
 
 :le:*ou)o/lskoi
-:no:*ou)olsk os_ou masc pl
+:no:*ou)olsk os_ou masc pl stem_acc
 
 :le:*ou)olate/rrai
-:no:*ou)olaterr h_hs fem pl
+:no:*ou)olaterr h_hs fem pl stem_acc
 
 :le:*ou)olgesi/a
 :no:*ou)olgesi a_hs stem_acc fem
@@ -14009,7 +14079,7 @@ stemacc:*ou)istou/la
 :no:*ou)sill a_hs fem
 
 :le:*ou)si/petai
-:no:*ou)sipet h_hs fem pl
+:no:*ou)sipet  hs_ou masc stem_acc
 
 :le:*ou)ssa/dion
 :no:*ou)ssadi os_ou neut
@@ -14019,6 +14089,7 @@ stemacc:*ou)istou/la
 
 :le:*ou)ti/kh
 :no:*ou)tik h_hs fem
+:no:*ou)tik h_hs fem suff_acc
 
 :le:*ou)xeime/rion
 :no:*ou)xeimeri os_ou neut
@@ -14034,8 +14105,13 @@ stemacc:*ou)istou/la
 :le:*pa/ggaios
 :no:*paggai os_ou masc
 
-:le:*pa/gpai
-:no:*pagp h_hs fem pl
+:le:*pa/grai
+:no:*pagr h_hs fem pl
+
+:le:*paiani/a
+:no:*paiani h_hs fem stem_acc
+:wd:*paianioi= adverb
+:wd:*paiani/aze adverb
 
 :le:*pa/lamnos
 :no:*palamn os_ou masc
@@ -14074,8 +14150,8 @@ stemacc:*ou)istou/la
 :le:*pa/rma
 :no:*parm a_hs fem
 
-:le:*pa/rqon
-:no:*parq os_ou neut
+:le:*pa/rqios
+:no:*parqi os_h_on
 
 :le:*pa/rqos
 :no:*parq os_ou masc is_ethnic
@@ -14110,18 +14186,14 @@ stemacc:*ou)istou/la
 :le:*paflagoni/a
 :no:*paflagoni a_hs stem_acc fem
 
-:le:*paga/la
-:no:*pagal a_hs fem stem_acc
-stemacc:*paga/la
+:le:*pa/gala
+:no:*pagal os_ou neut pl
 
-:le:*pagai=os
-:no:*pagai_ os_ou masc
-
-:le:*pagupi=tai
-:no:*pagupi_t h_hs fem pl
+:le:*paguri=tai
+:no:*paguri_t hs_ou masc stem_acc
 
 :le:*pai/qana
-:no:*paiqan a_hs fem
+:no:*paiqan os_ou neut pl
 
 :le:*pai=ston
 :no:*pai_st os_ou neut
@@ -14149,9 +14221,6 @@ stemacc:*paga/la
 
 :le:*pala/ntion
 :no:*palanti os_ou neut
-
-:le:*palai
-:no:*pal h_hs fem pl
 
 :le:*palai/a
 :no:*palai a_hs stem_acc fem
@@ -14195,7 +14264,7 @@ stemacc:*paga/la
 :no:*pallanti a_hs stem_acc fem
 
 :le:*pallanti/as
-:no:*pallanti hs_ou masc
+:no:*pallanti hs_ou masc stem_acc
 
 :le:*pallantieu/s
 :no:*pallanti eus_ews masc suff_acc suff_acc
@@ -14246,23 +14315,21 @@ stemacc:*palmu/ra
 :le:*pannoni/a
 :no:*pannoni a_hs stem_acc fem
 
-:le:*panope/ai
-:no:*panope h_hs fem pl
+:le:*panopeu/s
+:no:*panop eus_ews masc suff_acc
 
 :le:*panopoli/ths
 :no:*panopoli_t hs_ou stem_acc masc
 
-:le:*panormi/ths
-:no:*panormit hs_ou masc
-
-:le:*panos(s)o/s
-:no:*panos(s) os_ou masc suff_acc suff_acc
+:le:*panoso/s
+:no:*panos os_ou fem suff_acc
 
 :le:*panqialai=oi
 :no:*panqialai_ os_ou masc pl
 
-:le:*pantaki/as
-:no:*pantaki hs_ou masc
+:le:*pantaku/as
+:no:*pantaki hs_ou masc stem_acc
+#variant
 
 :le:*pantali/a
 :no:*pantali a_hs stem_acc fem
@@ -14275,17 +14342,14 @@ stemacc:*palmu/ra
 :le:*pantika/paion
 :no:*pantikapai os_ou neut
 
-:le:*pantika/ph
-:no:*pantikap h_hs fem
+:le:*pantika/phs
+:no:*pantikap hs_ou masc stem_acc
 
-:le:*pantikapai+/tai
-:no:*pantikapai+t h_hs fem pl
-
-:le:*pantikapai+/ths
-:no:*pantikapai+t hs_ou masc
+:le:*pantikapaia/ths
+:no:*pantikapaia_t hs_ou masc stem_acc
 
 :le:*pantikapai/a
-:no:*pantikapai a_hs stem_acc fem
+:no:*pantikapai h_hs stem_acc fem
 
 :le:*pantikapai=on
 :no:*pantikapai_ os_ou neut
@@ -14297,15 +14361,15 @@ stemacc:*palmu/ra
 :no:*pantikap eus_ews masc suff_acc suff_acc
 
 :le:*pantikapia/ths
-:no:*pantikapiat hs_ou masc
+:no:*pantikapiat hs_ou masc stem_acc
 
 :le:*pantoma/trion
 :no:*pantomatri os_ou neut
 
 #noanalysis:*pantoma/trios;
 
-:le:*pantuka/phs
-:no:*pantukap hs_ou masc
+:le:*pantika/phs
+:no:*pantikap hs_ou masc stem_acc
 
 :le:*pano/polis
 :no:*panopol is_ews fem geog_name
@@ -14324,9 +14388,9 @@ stemacc:*palmu/ra
 
 :le:*parai/taka
 :no:*paraitak os_ou neut pl
-:no:*paraitak h_hs fem stem_acc
+:no:*paraitak h_hs fem stem_acc sg
 
-:le:*paraita/kas
+:le:*paraita/kai
 :no:*paraitak hs_ou stem_acc masc
 
 :le:*paraitakhnh/
@@ -14342,17 +14406,19 @@ stemacc:*palmu/ra
 :le:*parapa/misos
 :no:*parapamis os_ou masc
 
-:le:*parapiw=tai
-:no:*parapiw_t h_hs fem pl
-
-:le:*paraswpi/as
-:no:*paraswpi hs_ou masc
+:le:*prapiw=tai
+:no:*prapiw_t  hs_ou masc stem_acc
+#smith parapiwt
+#
+:le:*parasw/pios
+:no:*paraswpi os_h_on
+:no:*paraswpia s_dos fem stem_acc
 
 :le:*parauktikhnh/
 :no:*parauktikhn h_hs fem suff_acc suff_acc
 
 :le:*paraxoa/qras
-:no:*paraxoaqr hs_ou masc
+:no:*paraxoaqr hs_ou masc stem_acc
 
 :le:*pare/ntion
 :no:*parenti os_ou neut
@@ -14360,8 +14426,8 @@ stemacc:*palmu/ra
 :le:*parembo/lh
 :no:*parembol h_hs fem
 
-:le:*parguh=tai
-:no:*parguh_t h_hs fem pl
+:le:*parsuh=tai
+:no:*parsuh_t hs_ou masc stem_acc
 
 :le:*pari/enna
 :no:*parienn a_hs fem
@@ -14404,18 +14470,17 @@ stemacc:*palmu/ra
 :no:*paropanis os_ou masc
 
 :le:*paropamisa/dai
-:no:*paropamisad hs_ou masc pl
-
-:le:*paropanisa/dai
-:no:*paropanisad hs_ou masc pl
+:no:*paropamisad hs_ou stem_acc masc pl
+:no:*paropanisad hs_ou stem_acc masc pl
+:no:*paropamissad hs_ou stem_acc masc pl
 
 :le:*parou=tai
-:no:*parout hs_ou masc pl
+:no:*parout hs_ou masc pl stem_acc
+#not found
 
-:le:*parqau/nisa
-:no:*parqaunis a_hs fem
-
-#noanalysis:*parqeniko\n
+:le:*parqama/siris
+:no:*parqamasir is_idos masc
+:no:*parqamasir hs_ou stem_acc masc
 
 :le:*parqhnoi/
 :no:*parqhn os_ou masc suff_acc pl suff_acc
@@ -14429,73 +14494,78 @@ stemacc:*palmu/ra
 :le:*parqinoi/
 :no:*parqin os_ou masc suff_acc pl suff_acc
 
-#noanalysis:*parquhnh\
+:le:*parquhnh/
+:no:*parquhn h_hs fem suff_acc
 
 :le:*parua/drhs
-:no:*paruadr hs_ou masc
-
-:le:*parua/qris
-:no:*paruaqr is_idos fem
+:no:*paruadr hs_ou masc stem_acc
 
 :le:*parua/rdhs
-:no:*paruard hs_ou masc
+:no:*paruard hs_ou masc stem_acc
 
 #noanalysis:*pasira/
 
 :le:*passa/lai
-:no:*passal h_hs fem pl
+:no:*passal hs_ou masc stem_acc
 
-:le:*passaown
-:no:*passao wn_onos masc
+:le:*passarw/n
+:no:*passarw n_nos stem_acc fem
 
 :le:*patalhnh/
 :no:*patalhn h_hs fem suff_acc suff_acc
 
-:le:*pataou/i+on
+:le:*pata/oui+on
 :no:*pataoui+ os_ou neut
-
-:le:*patau/i+on
 :no:*pataui+ os_ou neut
+:wd:*pata/ouion os_ou neut nom acc sg
+
+:le:*pataoui=noi
+:no:*pataoui_n os_ou masc stem_acc
 
 :le:*patraeu/s
 :no:*patra eus_ews masc suff_acc suff_acc
 
-:le:*patraieu/s
-:no:*patrai eus_ews masc suff_acc suff_acc
-
-:le:*patro/klon
-:no:*patrokl os_ou neut
-
-:le:*patroui/ssa
+:le:*patrou/issa
 :no:*patrouiss a_hs fem
 
-:le:*patta/la
-:no:*pattal a_hs fem stem_acc
-stemacc:*patta/la
+:le:*pa/tala
+:no:*patal os_ou neut pl
+
+:le:*pataleu/s
+:no:*patal eus_ews suff_acc masc
 
 :le:*pattalhnh/
 :no:*pattalhn h_hs fem suff_acc suff_acc
 
 :le:*pautali/a
-:no:*pautali a_hs stem_acc fem
+:no:*pautali h_hs stem_acc fem
+
+:le:*pautaliw/ths
+:no:*pautaliwt hs_ou masc stem_acc
 
 :le:*paxnamouni/s
 :no:*paxnamoun is_idos fem suff_acc suff_acc
 
 :le:*paxnemo/hs
-:no:*paxnemo hs_ou masc
-
+:no:*paxnemo hs_ou masc stem_acc
+#not found 
 :le:*paxneumouni/s
 :no:*paxneumoun is_idos fem suff_acc suff_acc
 
-:le:*pazoi/
-:no:*paz os_ou masc suff_acc pl suff_acc
+:le:*pacoi/
+:no:*pac os_ou masc suff_acc
+:no:*pac os_ou masc
+#accent varies
+
+:le:*pa/zon
+:no:*paz os_ou neut
+#just a guess
 
 :le:*pe/da
-:no:*ped a_hs fem
+:no:*ped a_hs fem sg
 
 :le:*pe/llana
-:no:*pellan a_hs fem
+:no:*pellan os_ou neut pl
 
 :le:*pe/llh
 :no:*pell h_hs fem
@@ -14550,7 +14620,7 @@ stemacc:*patta/la
 :no:*pefn os_ou neut suff_acc suff_acc
 
 :le:*peirou=stai
-:no:*peirou_st h_hs fem pl
+:no:*peiroust hs_ou masc stem_acc
 
 :le:*pelagoni/a
 :no:*pelagoni a_hs stem_acc fem
@@ -14564,10 +14634,10 @@ stemacc:*patta/la
 :no:*peleqroni os_ou neut
 
 :le:*peli/gnoi
-:no:*pelign os_ou masc pl
+:no:*pelign os_ou masc pl stem_acc
 
 :le:*pellai=os
-:no:*pellai_ os_ou masc
+:no:*pellai_ os_ou masc stem_acc
 
 :le:*pelthnoi/
 :no:*pelthn os_ou masc suff_acc pl suff_acc
@@ -14576,7 +14646,7 @@ stemacc:*patta/la
 :no:*pentadaktul os_ou neut
 
 :le:*pentadhmi=tai
-:no:*pentadhmi_t h_hs fem pl
+:no:*pentadhmi_t hs_ou masc stem_acc
 
 :le:*pentapoli/ths
 :no:*pentapoli_t hs_ou masc stem_acc
@@ -14646,6 +14716,9 @@ stemacc:*patta/la
 :no:*pessinounti os_h_on
 
 :le:*pessinou=s
+:no:*pessin oeis_oentos fem stem_acc
+
+:le:*pessinou=s2
 :no:*pessin oeis_oentos masc stem_acc
 
 :le:*petauo/nion
@@ -14669,9 +14742,12 @@ stemacc:*patta/la
 :le:*peu/kh
 :no:*peuk h_hs fem
 
-#noanalysis:*peukalei=s
+:le:*peukalei=s
+:no:*peukal eus_ews suff_acc masc
 
-:le:*peukelaw=tis
+:le:*peukelaih=tis
+:no:*peukelaiht is_idos fem stem_acc
+:no:*peukelai_+t is_idos fem stem_acc
 :no:*peukelawt is_idos fem stem_acc
 
 :le:*peuki=noi
@@ -14680,15 +14756,14 @@ stemacc:*patta/la
 :le:*peukola+i=tis
 :no:*peukola+i_t is_idos fem stem_acc
 
-:le:*ph/bas
-:no:*phb hs_ou masc doric aeolic
+:le:*(rh/bas
+:no:*(rhb hs_ou masc doric aeolic
 
 :le:*ph/dasa
-:no:*phdas a_hs fem
+:no:*phdas os_ou neut pl
 
 :le:*(rh/gion
 :no:*(rhgi os_ou neut
-:no:*(rhgi_n os_h_on stem_acc
 
 :le:*ph/ion
 :no:*phi os_ou neut
@@ -14764,11 +14839,11 @@ stemacc:*patta/la
 :le:*piarh/nsioi
 :no:*piarhnsi os_ou masc pl
 
-:le:*pieggi=tai
-:no:*pieggi_t h_hs fem pl
+:le:*piengi=tai
+:no:*piengi_t hs_ou masc stem_acc
 
 :le:*pikenti/nh
-:no:*pikentin h_hs fem
+:no:*pikentin h_hs fem stem_acc
 
 :le:*pikenti=noi
 :no:*pikenti_n os_ou masc pl
@@ -14796,7 +14871,7 @@ stemacc:*pinsiga/ra
 :no:*pioni a_hs stem_acc fem
 
 :le:*pirou=stai
-:no:*pirou_st h_hs fem pl
+:no:*piroust hs_ou masc stem_acc
 
 :le:*pisaieu/s
 :no:*pisai eus_ews masc suff_acc suff_acc
@@ -14819,50 +14894,52 @@ stemacc:*pisigga/ra
 
 :le:*pisu/h
 :no:*pisu h_hs fem
+:no:*pitu h_hs fem
 
 :le:*pisuh/ths
-:no:*pisuht hs_ou masc
+:no:*pisuht hs_ou masc stem_acc
+:no:*pituht hs_ou masc stem_acc
 
-#noanalysis:*pita/ou
+:le:*pi/tnissa
+:no:*pitniss a_hs fem
+
+:le:*pi/taos
+:no:*pita os_ou masc
 
 :le:*pitaeu/s
 :no:*pita eus_ews masc suff_acc suff_acc
 
 :le:*pitanai=os
-:no:*pitanai_ os_ou masc
+:no:*pitanai_ os_ou masc stem_acc
 
 :le:*pitueu/s
 :no:*pitu eus_ews masc suff_acc suff_acc
-
-:le:*pituh/ths
-:no:*pituht hs_ou masc
 
 :le:*pituo/essa
 :no:*pituoess a_hs fem
 
 :le:*pituou=s
-:no:*pitu oos_oou masc suff_acc suff_acc
+:no:*pitu oeis_oentos masc suff_acc suff_acc
 
 :le:*pituou=sa
-:no:*pituou_s a_hs fem stem_acc
-
-:le:*pituou=sai
-:no:*pituou_s h_hs fem pl
+:no:*pituous a_hs fem stem_acc
+:no:*pituouss a_hs fem stem_acc
 
 :le:*pituw/dhs
-:no:*pituwd hs_ou masc
+:no:*pituwd hs_es fem stem_acc
 
-:le:*pizou/ntios
-:no:*pizounti os_ou masc
+:le:*(rizou/ntios
+:no:*(rizounti os_ou masc
 
-:le:*pizou=s
-:no:*piz oos_oou masc suff_acc suff_acc
+:le:*(rizou=s
+:no:*(riz oeis_oentos masc suff_acc
 
 :le:*pla/tanos
 :no:*platan os_ou masc
 
-:le:*pla/tea
-:no:*plate a_hs fem
+:le:*plate/a
+:no:*plate a_hs fem stem_acc
+:no:*plate h_hs fem stem_acc ionic
 
 :le:*plakenti/a
 :no:*plakenti a_hs stem_acc fem
@@ -14883,13 +14960,10 @@ stemacc:*pisigga/ra
 :no:*platan eus_ews masc suff_acc suff_acc
 
 :le:*platanou=s
-:no:*platan oos_oou masc suff_acc suff_acc
+:no:*platan oeis_oentos masc suff_acc
 
-:le:*platei=a
-:no:*platei_ a_hs fem
-
-:le:*platunistou=s
-:no:*platunist oos_oou masc suff_acc suff_acc
+:le:*platanistou=s
+:no:*platanist oeis_oentos masc suff_acc
 
 :le:*ple/gra
 :no:*plegr a_hs fem
@@ -14917,7 +14991,7 @@ stemacc:*pisigga/ra
 :no:*plinqin h_hs fem
 
 :le:*plinqinh/ths
-:no:*plinqinht hs_ou masc
+:no:*plinqinht hs_ou masc stem_acc
 
 :le:*ploumbari/a
 :no:*ploumbari a_hs stem_acc fem
@@ -14925,17 +14999,11 @@ stemacc:*pisigga/ra
 :le:*plwtino/polis
 :no:*plwtinopol is_ews fem geog_name
 
-:le:*pn/lai
-:no:*pnl h_hs fem pl
-
 :le:*po/la
 :no:*pol a_hs fem
 
 :le:*po/lisma
-:no:*polism a_hs fem
-
-:le:*po/ntiai
-:no:*ponti h_hs fem pl
+:no:*polis ma_matos neut
 
 :le:*po/rqmos
 :no:*porqm os_ou masc
@@ -14953,7 +15021,7 @@ stemacc:*pisigga/ra
 :no:*potan a_hs fem
 
 :le:*po/tniai
-:no:*potni h_hs fem pl
+:no:*potni a_hs fem pl
 
 :le:*poda/leia
 :no:*podalei a_hs fem
@@ -14962,7 +15030,7 @@ stemacc:*pisigga/ra
 :no:*podalai a_hs stem_acc fem
 
 :le:*podalew/ths
-:no:*podalewt hs_ou masc
+:no:*podalewt hs_ou masc stem_acc
 
 :le:*podali/a
 :no:*podali a_hs stem_acc fem
@@ -14998,7 +15066,11 @@ stemacc:*pisigga/ra
 :no:*poimanhn os_ou masc suff_acc suff_acc
 
 :le:*pola/ths
-:no:*polat hs_ou masc
+:no:*polat hs_ou masc stem_acc
+
+:le:*polatiko/n
+:no:*polatik os_h_on suff_acc
+:no:*poleatik os_h_on suff_acc
 
 :le:*polemw/nion
 :no:*polemwni os_ou neut
@@ -15077,7 +15149,7 @@ stemacc:*pisigga/ra
 :no:*pordoselhn h_hs fem
 
 :le:*pordoselhni/ths
-:no:*pordoselhnit hs_ou masc
+:no:*pordoselhnit hs_ou masc stem_acc
 
 :le:*porfure/wn
 :no:*porfure wn_onos masc
@@ -15086,10 +15158,10 @@ stemacc:*pisigga/ra
 :no:*porfurewni os_ou masc
 
 :le:*porfurewni/ths
-:no:*porfurewnit hs_ou masc
+:no:*porfurewnit hs_ou masc stem_acc
 
 :le:*porfuri/ths
-:no:*porfurit hs_ou masc
+:no:*porfurit hs_ou masc stem_acc
 
 :le:*poro/lisson
 :no:*poroliss os_ou neut
@@ -15111,7 +15183,7 @@ stemacc:*pisigga/ra
 :no:*potiolhsi os_ou masc
 
 :le:*potidania/ths
-:no:*potidaniat hs_ou masc
+:no:*potidaniat hs_ou masc stem_acc
 
 :le:*poto/bion
 :no:*potobi os_ou neut
@@ -15186,7 +15258,7 @@ stemacc:*pisigga/ra
 :no:*prasi eus_ews masc suff_acc suff_acc
 
 :le:*prasw/dhs
-:no:*praswd hs_ou masc
+:no:*praswd hs_es
 
 :le:*prepe/sinqos
 :no:*prepesinq os_ou masc
@@ -15196,8 +15268,9 @@ stemacc:*pisigga/ra
 :le:*pri/wn
 :no:*pri wn_onos masc
 
-:le:*pria/tidus
-:no:*priatid us_uos masc
+:le:*pria/pidos
+:no:*priapid os_on
+#dubious
 
 :le:*priamou/polis
 :no:*priamoupol is_ews fem geog_name
@@ -15301,7 +15374,7 @@ stemacc:*pisigga/ra
 :no:*putn a_hs fem
 
 :le:*puci/ths
-:no:*pucit hs_ou masc
+:no:*puci_t hs_ou masc stem_acc
 
 :le:*pugeleu/s
 :no:*pugel eus_ews masc suff_acc suff_acc
@@ -15328,31 +15401,23 @@ stemacc:*pisigga/ra
 :no:*purhnai_ a_hs fem
 
 :le:*purou=stai
-:no:*purou_st h_hs fem pl
+:no:*puroust  hs_ou masc stem_acc
 
 :le:*purrai=os
 :no:*purrai_ os_ou masc
 
 :le:*pwmenti=nos
-:no:*pwmenti_n os_ou masc stem_acc
-
-:le:*pwmentia/nh
-:no:*pwmentian h_hs fem
+:no:*pwmenti_n os_h_on stem_acc
+:no:*pwmentian h_hs fem suff_acc
 
 :le:*qa/gouron
 :no:*qagour os_ou neut
-
-:le:*qa/mhs
-:no:*qam hs_ou masc
 
 :le:*qa/mmhs
 :no:*qamm hs_ou masc
 
 :le:*qa/mna
 :no:*qamn a_hs fem
-
-:le:*qa/mqhs
-:no:*qamq hs_ou masc
 
 :le:*qa/na
 :no:*qan a_hs fem
@@ -15383,7 +15448,10 @@ stemacc:*pisigga/ra
 :no:*qamar ws_wos fem suff_acc suff_acc
 
 :le:*qamni/ths
-:no:*qamnit hs_ou masc
+:no:*qamni_t hs_ou masc stem_acc
+
+:le:*qamnitiko/s
+:no:*qamnitik os_h_on suff_acc
 
 :le:*qamoudhnoi/
 :no:*qamoudhn os_ou masc suff_acc pl suff_acc
@@ -15414,7 +15482,7 @@ stemacc:*pisigga/ra
 :no:*qeaggel eus_ews masc suff_acc suff_acc
 
 :le:*qeisoa/ths
-:no:*qeisoat hs_ou masc
+:no:*qeisoat hs_ou masc stem_acc
 
 #noanalysis:*qekoue/
 
@@ -15427,7 +15495,7 @@ stemacc:*pisigga/ra
 :no:*qelpousi os_ou masc
 
 :le:*qemew=tai
-:no:*qemew_t h_hs fem pl
+:no:*qemew_t  hs_ou masc stem_acc
 
 :le:*qemisw/nios
 :no:*qemiswni os_ou masc
@@ -15448,7 +15516,8 @@ stemacc:*pisigga/ra
 :le:*qeoue/sth
 :no:*qeouest h_hs fem
 
-#noanalysis:*qera/mbws
+:le:*qera/mbws
+:no:*qeramb ws_w fem
 
 :le:*qerapnai=os
 :no:*qerapnai_ os_ou masc
@@ -15484,14 +15553,11 @@ stemacc:*pisigga/ra
 :le:*qh/xhs
 :no:*qhx hs_ou masc
 
-:le:*qh=qai
-:no:*qh_q h_hs fem pl
-
 :le:*qhrai=os
 :no:*qhrai_ os_ou masc
 
 :le:*qhriw/dhs
-:no:*qhriwd hs_ou masc
+:no:*qhriwd hs_es masc
 
 :le:*qi/ba
 :no:*qib a_hs fem
@@ -15564,21 +15630,23 @@ stemacc:*qouma/ta
 :no:*qron os_ou masc pl
 
 :le:*qroni/ths
-:no:*qronit hs_ou masc
+:no:*qroni_t hs_ou masc stem_acc
+:no:*qroni_t is_idos fem  stem_acc
 
 :le:*qronieu/s
 :no:*qroni eus_ews masc suff_acc suff_acc
 
-:le:*qssali/s
-:no:*qssal is_idos fem suff_acc suff_acc
+:le:*ou)eroubi/oum
+:wd:*ou)eroubi/oum indecl_noun neut nom sg
 
-#noanalysis:*qu)erouei=s
+:le:*ou)erouei=s
+:no:*ou)erou eus_ews masc
 
-:le:*qu)h/rwn
-:no:*qu)hr wn_onos masc
+:le:*ou)h/rwn
+:no:*ou)hrw n_nos fem
 
 :le:*qu/mbrara
-:no:*qumbrar a_hs fem
+:no:*qumbrar os_ou neut pl
 
 :le:*qu/mbrion
 :no:*qumbri os_ou neut
@@ -15594,6 +15662,9 @@ stemacc:*qouma/ta
 
 :le:*qu/rreion
 :no:*qurrei os_ou neut
+
+:le:*qurreieu/s
+:no:*qurrei eus_ews suff_acc masc
 
 :le:*qu/sdros
 :no:*qusdr os_ou masc
@@ -15612,8 +15683,11 @@ stemacc:*qouma/ta
 :le:*qumiath/rion
 :no:*qumiathri os_ou neut
 
-:le:*quni/as
-:no:*quni hs_ou masc
+:le:*quni/a
+:no:*quni h_hs fem stem_acc
+
+:le:*quniako/s
+:no:*quniak os_h_on suff_acc
 
 :le:*qunoi/
 :no:*qun os_ou masc suff_acc pl suff_acc
@@ -15646,6 +15720,9 @@ stemacc:*qouma/ta
 
 :le:*sa/bai
 :no:*sab h_hs fem pl
+
+:le:*sa/bas
+:no:*sab hs_ou masc
 
 :le:*sa/bata
 :no:*sabat a_hs fem
@@ -15680,25 +15757,32 @@ stemacc:*qouma/ta
 :le:*sa/gounton
 :no:*sagount os_ou neut
 
-:le:*sa/gras
-:no:*sagr hs_ou masc
+:le:*sa/gra
+:no:*sagr h_hs fem sg
 
-:le:*sa/kalaa
-:no:*sakala a_hs fem
+:le:*sa/grai
+:no:*sagr hs_ou masc pl
+
+:le:*sa/kala
+:no:*sakala os_ou neut pl
 
 :le:*sa/kora
-:no:*sakor a_hs fem
+:no:*sakor os_ou neut pl
 
 :le:*sa/korsa
-:no:*sakors a_hs fem
+:no:*sakors os_ou neut pl
 
 :le:*sa/laqos
 :no:*salaq os_ou masc
 
-#noanalysis:*sa/lasg
+:le:*sa/las
+:no:*sal as_a masc
+
+:le:*sa/la
+:no:*sal h_hs fem
 
 :le:*sa/ldai
-:no:*sald h_hs fem pl
+:no:*sald h_hs fem
 
 :le:*sa/lernon
 :no:*salern os_ou neut
@@ -15726,15 +15810,15 @@ stemacc:*qouma/ta
 :le:*sa/minqos
 :no:*saminq os_ou masc
 
-:le:*sa/nnigai
-:no:*sannig h_hs fem pl
-
-#noanalysis:*sa/ntones
+:le:*sanni/gai
+:no:*sannig  hs_ou masc stem_acc
 
 :le:*sa/ntonoi
 :no:*santon os_ou masc pl
+:no:*sant wn_onos masc pl
 
-#noanalysis:*sa/ntwnes
+:le:*santoni/s
+:no:*santon is_idos fem suff_acc
 
 :le:*sa/os
 :no:*sa os_ou masc
@@ -15791,7 +15875,7 @@ stemacc:*qouma/ta
 :no:*sabat wn_onos masc
 
 :le:*sabadei=bai
-:no:*sabadei_b h_hs fem pl
+:no:*sabadei_b h_hs fem pl stem_acc
 
 #noanalysis:*sabai/
 
@@ -15867,7 +15951,7 @@ stemacc:*sabria/na
 :no:*saguli os_ou neut
 
 :le:*sai+/ths
-:no:*sai+t hs_ou masc
+:no:*sai_+t hs_ou masc stem_acc
 
 :le:*sai/na
 :no:*sain a_hs fem
@@ -15907,16 +15991,17 @@ stemacc:*sabria/na
 :le:*salambo/reia
 :no:*salamborei a_hs fem
 
-:le:*salami/as
-:no:*salami hs_ou masc
+:le:*salamia/s
+:no:*salamia s_dos fem stem_acc
 
 :le:*salapi/a
 :no:*salapi a_hs stem_acc fem
 
-#noanalysis:*salapi=nos;
+:le:*salapi=nos
+:no:*salopi_n os_h_on stem_acc
 
 :le:*salari/a
-:no:*salari a_hs stem_acc fem
+:no:*salari h_hs stem_acc fem
 
 :le:*salassoi/
 :no:*salass os_ou masc suff_acc pl suff_acc
@@ -15928,7 +16013,7 @@ stemacc:*sabria/na
 :no:*salgani os_ou masc
 
 :le:*sali=nai
-:no:*sali_n h_hs fem pl
+:no:*sali_n h_hs fem
 
 :le:*sali=non
 :no:*sali_n os_ou neut stem_acc
@@ -15946,7 +16031,7 @@ stemacc:*sabria/na
 :no:*salmwn h_hs fem
 
 :le:*salmwnei/ths
-:no:*salmwneit hs_ou masc
+:no:*salmwneit hs_ou masc stem_acc
 
 :le:*salmwni/a
 :no:*salmwni a_hs stem_acc fem
@@ -15958,7 +16043,8 @@ stemacc:*sabria/na
 :no:*saloui+ a_hs fem
 
 :le:*saltih=tai
-:no:*saltih_t h_hs fem pl
+:no:*saltih_t  hs_ou masc stem_acc
+#not found
 
 :le:*salw=na
 :no:*salwn a_hs fem stem_acc
@@ -15969,13 +16055,16 @@ stemacc:*sabria/na
 :no:*salwn eus_ews masc suff_acc suff_acc
 
 :le:*salwni/ths
-:no:*salwnit hs_ou masc
+:no:*salwni_t hs_ou masc
+
+:le:*salwnitiko/s
+:no:*salwnitik os_h_on suff_acc
 
 :le:*samai+kh/
 :no:*samai+k h_hs fem suff_acc suff_acc
 
-:le:*samarei=itis
-:no:*samarei_it is_idos fem
+:le:*samareitiko/s
+:no:*samareitik os_h_on suff_acc
 
 :le:*samari/s
 :no:*samar is_idos fem suff_acc suff_acc
@@ -15989,16 +16078,16 @@ stemacc:*sabria/na
 :no:*samik eus_ews masc suff_acc suff_acc
 
 :le:*samiw/ths
-:no:*samiwt hs_ou masc
+:no:*samiwt hs_ou masc stem_acc
 
 :le:*samni=tai
-:no:*samni_t h_hs fem pl
+:no:*samni_t hs_ou masc stem_acc
 
 :le:*samo/sata
 :no:*samosat os_ou neut pl geog_name
 
 :le:*samosateu/s
-:no:*samosat eus_ews masc ethnic
+:no:*samosat eus_ews masc suff_acc
 
 :le:*samuda/kh
 :no:*samudak h_hs fem
@@ -16018,16 +16107,13 @@ stemacc:*sabria/na
 :no:*sanian a_hs fem
 
 :le:*sani/gai
-:no:*sanig h_hs fem pl
+:no:*sanig  hs_ou masc stem_acc
 
 :le:*sani/tion
 :no:*saniti os_ou neut
 
-:le:*santo/nwn
-:no:*santon wn_onos masc
-
-:le:*sao/koras
-:no:*saokor hs_ou masc
+:le:*saoko/ras
+:no:*saokor hs_ou masc stem_acc
 
 :le:*saouari/a
 :no:*saouari a_hs stem_acc fem
@@ -16036,7 +16122,7 @@ stemacc:*sabria/na
 :no:*saoui a_hs stem_acc fem
 
 :le:*sapai=oi
-:no:*sapai_ os_ou masc pl
+:no:*sapai_ os_ou masc pl stem_acc
 
 :le:*sapfa/ra
 :no:*sapfar a_hs fem stem_acc
@@ -16050,17 +16136,23 @@ stemacc:*sapfa/ra
 :le:*sappeirh/nh
 :no:*sappeirhn h_hs fem
 
+:le:*sa/ragga
+:no:*saragg os_ou neut nom acc pl
+
 :le:*sara/gghs
-:no:*saragg hs_ou masc
+:no:*saragg hs_ou masc sg stem_acc
 
 :le:*sarakhnoi/
 :aj:*sarakhn os_h_on suff_acc
 
-:le:*saramh/nh
-:no:*saramhn h_hs fem
+:le:*saramhnh/
+:no:*saramhn h_hs fem suff_acc
+
+:le:*sara/mhs
+:no:*saram hs_ou masc
 
 :le:*sarapa/rai
-:no:*sarapar h_hs fem pl
+:no:*sarapar hs_ou masc stem_acc
 
 #noanalysis:*sarapana/
 
@@ -16116,7 +16208,7 @@ stemacc:*sapfa/ra
 :no:*sarw n_nos masc stem_acc pl
 
 :le:*sarwni/ths
-:no:*sarwnit hs_ou masc
+:no:*sarwni_t hs_ou masc
 
 :le:*sasfw/n
 :no:*sasfw n_nos masc stem_acc pl
@@ -16137,7 +16229,7 @@ stemacc:*sapfa/ra
 :no:*sataxq a_hs fem
 
 :le:*sata/xqai
-:no:*sataxq h_hs fem pl
+:no:*sataxq h_hs fem stem_acc
 
 :le:*sati/kola
 :no:*satikol a_hs fem
@@ -16173,7 +16265,8 @@ stemacc:*sapfa/ra
 :no:*saunari a_hs stem_acc fem
 
 :le:*saxali=tai
-:no:*saxali_t h_hs fem pl
+:no:*saxali_t hs_ou masc stem_acc
+:no:*saxali_t is_idos fem stem_acc
 
 :le:*se/fforis
 :no:*seffor is_idos fem
@@ -16206,10 +16299,10 @@ stemacc:*sapfa/ra
 :no:*sen os_ou masc
 
 :le:*se/ntides
-:no:*sent is_idos fem pl
+:no:*sent is_idos masc pl
 
-:le:*se/rbhtos
-:no:*serbht os_ou masc
+:le:*se/rbhs
+:no:*serbh s_tos masc
 
 :le:*serbi/a
 :no:*serbi a_hs fem stem_acc
@@ -16339,7 +16432,7 @@ stemacc:*segesa/ma
 :no:*selg eus_ews masc suff_acc suff_acc
 
 :le:*selgoou=ai
-:no:*selgoou_ hs_ou masc pl
+:no:*selgoou_ hs_ou masc pl stem_acc
 
 :le:*selhnousi/ai
 :no:*selhnousi h_hs fem pl
@@ -16355,11 +16448,7 @@ stemacc:*segesa/ma
 #noanalysis:*selxa/
 
 :le:*sembri=tai
-:no:*sembri_t h_hs fem pl
-
-:le:*semeirami/dos
-:no:*semeiramid os_ou masc stem_acc
-stemacc:*semeirami/dos
+:no:*sembri_t hs_ou masc stem_acc
 
 :le:*semexwni=tis
 :no:*semexwni_t is_idos fem stem_acc
@@ -16373,20 +16462,13 @@ stemacc:*semeirami/dos
 :le:*sentikh/
 :no:*sentik h_hs fem suff_acc suff_acc
 
-:le:*sentinath/s
-:no:*sentinat hs_ou masc suff_acc suff_acc
+:le:*sentina/ths
+:no:*sentinat hs_ou masc stem_acc
 
 #noanalysis:*seou/akes
 
 :le:*seourroi/
 :no:*seourr os_ou masc suff_acc pl suff_acc
-
-:le:*sepfw/ris
-:no:*sepfwr is_idos fem stem_acc
-stemacc:*sepfw/ris
-
-:le:*sepfwri/ths
-:no:*sepfwrit hs_ou masc
 
 :le:*seponti/a
 :no:*seponti a_hs stem_acc fem
@@ -16460,14 +16542,10 @@ stemacc:*sera/ka
 
 :le:*shkoa/nas
 :no:*shkoan hs_ou masc doric aeolic
+:no:*shkouan hs_ou masc doric aeolic
 
 :le:*shkoano/s
 :no:*shkoan os_ou masc suff_acc suff_acc
-
-:le:*shkoua/nas
-:no:*shkouan hs_ou masc doric aeolic
-
-:le:*shkouanoi/
 :no:*shkouan os_ou masc suff_acc pl suff_acc
 
 #noanalysis:*shkw\r
@@ -16482,7 +16560,8 @@ stemacc:*sera/ka
 :no:*shlubri h_hs fem
 
 :le:*shlwni/ths
-:no:*shlwnit hs_ou masc
+:no:*shlwnit hs_ou masc stem_acc
+
 
 #noanalysis:*shmana\
 
@@ -16494,7 +16573,7 @@ stemacc:*sera/ka
 :no:*shmanqin os_ou masc suff_acc pl suff_acc
 
 :le:*shra/ggai
-:no:*shragg h_hs fem pl
+:no:*shragg h_hs fem pl stem_acc
 
 :le:*shrikh/
 :no:*shrik h_hs fem suff_acc suff_acc
@@ -16502,8 +16581,8 @@ stemacc:*sera/ka
 :le:*shsamo/s
 :no:*shsam os_ou masc suff_acc suff_acc
 
-:le:*shsekri/enai
-:no:*shsekrien h_hs fem pl
+:le:*shsekrei/enai
+:no:*shsekreien h_hs fem pl
 
 :le:*shstiari/a
 :no:*shstiari a_hs stem_acc fem
@@ -16515,10 +16594,16 @@ stemacc:*sera/ka
 :no:*shti os_ou neut
 
 :le:*si/bai
-:no:*sib h_hs fem pl
+:no:*sib  hs_ou masc stem_acc
+
+:le:*siberi/nh
+:no:*siberin h_hs stem_acc fem
+
+:le:*siberi=nos
+:no:*siberi_n os_ou masc stem_acc
 
 :le:*si/beris
-:no:*siber is_idos fem
+:no:*siber is_idos masc
 
 :le:*si/doussa
 :no:*sidouss a_hs fem
@@ -16605,6 +16690,10 @@ stemacc:*sera/ka
 
 :le:*si=fai
 :no:*si_f h_hs fem pl
+:no:*sif h_hs fem pl late
+
+:le:*sifaieu/s
+:no:*sifai eus_ews suff_acc masc
 
 :le:*si=nai
 :no:*si_n hs_ou masc pl
@@ -16624,22 +16713,20 @@ stemacc:*sera/ka
 :no:*sidhn h_hs fem
 
 :le:*sidh/ths
-:no:*sidht hs_ou masc
+:no:*sidht hs_ou masc stem_acc
 
 :le:*sidhnoi/
 :no:*sidhn os_ou masc suff_acc pl suff_acc
 
 :le:*sidiki=noi
-:no:*sidiki_n os_ou masc pl
+:no:*sidiki_n os_ou masc pl stem_acc
 
 :le:*sidou=s
-:no:*sid oeis_oentos masc geog_name
+:no:*sid oeis_oentos suff_acc fem geog_name
 
 :le:*sidou/ntios
 :aj:*sidounti os_h_on
 :no:*sidountia s_dos fem stem_acc
-
-#noanalysis:*sidountia\s
 
 :le:*sidumeu/s
 :no:*sidum eus_ews masc suff_acc suff_acc
@@ -16650,10 +16737,10 @@ stemacc:*sera/ka
 #noanalysis:*sigeia\s
 
 :le:*sigga/mhs
-:no:*siggam hs_ou masc
+:no:*siggam hs_ou masc stem_acc
 
 :le:*siggai=oi
-:no:*siggai_ os_ou masc pl
+:no:*siggai_ os_ou masc pl stem_acc
 
 #noanalysis:*siggi/
 
@@ -16679,7 +16766,7 @@ stemacc:*sera/ka
 :no:*sikim os_ou neut pl geog_name
 
 :le:*sikini/ths
-:no:*sikinit hs_ou masc
+:no:*sikini_t hs_ou masc stem_acc
 
 #noanalysis:*siko/r
 
@@ -16688,11 +16775,12 @@ stemacc:*sera/ka
 :le:*silari/s
 :no:*silar is_idos fem suff_acc suff_acc
 
-:le:*silh/s
-:no:*sil hs_ou masc suff_acc suff_acc
+:le:*si/las
+:no:*sil hs_ou masc  stem_acc
+:no:*sil aCs_a masc suff_acc
 
 :le:*sili/ggai
-:no:*siligg h_hs fem pl
+:no:*siligg  hs_ou masc stem_acc
 
 :le:*sili/ndion
 :no:*silindi os_ou neut
@@ -16760,31 +16848,33 @@ stemacc:*simu/ra
 :no:*siqruti os_ou masc
 
 :le:*sira/ggai
-:no:*siragg h_hs fem pl
+:no:*siragg h_hs fem pl stem_acc
 
-:le:*sirago/na
-:no:*siragon a_hs fem stem_acc
-stemacc:*sirago/na
+:le:*stra/gona
+:no:*stragon a_hs fem
 
 :le:*sirakhnoi/
 :no:*sirakhn os_ou masc suff_acc pl suff_acc
 
-:le:*sirbwni/dos
-:no:*sirbwnid os_ou masc stem_acc
-stemacc:*sirbwni/dos
-
 :le:*sirbwni/s
 :no:*sirbwn is_idos fem suff_acc suff_acc
 
-:le:*siri/ths
-:no:*siri_t hs_ou masc
+:le:*sirbwni=tis
+:no:*sirbwni_t is_idos fem stem_acc
 
-#noanalysis:*siri=nos;
+:le:*siri/ths
+:no:*siri_t hs_ou masc stem_acc
+
+:le:*siri=tis
+:no:*siri_t is_idos fem stem_acc
+
+:le:*siri=nos
+:no:*siri_n os_ou masc stem_acc
 
 #noanalysis:*sirw/k
 
 :le:*sisa/raka
-:no:*sisarak a_hs fem
+:no:*sisarak os_ou neut pl
 
 :le:*sisapw/n
 :no:*sisapw n_nos masc stem_acc pl
@@ -16853,7 +16943,7 @@ stemacc:*sirbwni/dos
 #noanalysis:*skhnai/
 
 :le:*skhni=tai
-:no:*skhni_t h_hs fem pl
+:no:*skhni_t hs_ou masc stem_acc
 
 :le:*ski/a
 :no:*ski a_hs stem_acc fem
@@ -16869,9 +16959,6 @@ stemacc:*sirbwni/dos
 
 :le:*skillou/ntios
 :no:*skillounti os_ou masc
-
-:le:*skillou=s
-:no:*skill oos_oou masc suff_acc suff_acc
 
 :le:*skiwneu/s
 :no:*skiwn eus_ews masc suff_acc suff_acc
@@ -16929,7 +17016,7 @@ stemacc:*sirbwni/dos
 :no:*skullai os_ou neut
 
 :le:*skudi/shs
-:no:*skudis hs_ou masc
+:no:*skudis hs_ou masc stem_acc
 
 :le:*skudrai=os
 :no:*skudrai_ os_ou masc
@@ -16976,7 +17063,7 @@ stemacc:*sirbwni/dos
 :no:*sodom os_ou neut pl
 
 :le:*so/drai
-:no:*sodr h_hs fem pl
+:no:*sodr  hs_ou masc stem_acc
 
 :le:*so/gdoi
 :no:*sogd os_ou masc pl
@@ -16997,16 +17084,17 @@ stemacc:*sirbwni/dos
 :no:*sorn os_ou neut
 
 :le:*soa/nas
-:no:*soan hs_ou masc doric aeolic
+:no:*soan hs_ou stem_acc masc doric aeolic
+
+:le:*so/anoi
+:no:*soan os_ou masc pl
+:no:*soa n_nos masc pl
 
 :le:*sobou/ras
-:no:*sobour hs_ou masc
+:no:*sobour hs_ou stem_acc masc
 
 :le:*sogdianh/
 :no:*sogdian h_hs fem suff_acc suff_acc
-
-:le:*soh=boi
-:no:*soh_b os_ou masc pl
 
 #noanalysis:*sokxwqa/
 
@@ -17041,8 +17129,11 @@ stemacc:*sirbwni/dos
 :le:*sou/dhta
 :no:*soudht a_hs fem
 
-:le:*sou/hbos
+:le:*souh=boi
+:no:*souhb os_ou masc stem_acc
 :no:*souhb os_ou masc
+:no:*sohb os_ou masc
+#accent varies
 
 :le:*sou/krwn
 :no:*soukr wn_onos masc
@@ -17088,6 +17179,11 @@ stemacc:*sirbwni/dos
 
 :le:*soudhnoi/
 :no:*soudhn os_ou masc suff_acc pl suff_acc
+
+:le:*sou/essa
+:no:*souess a_hs fem
+:no:*souess a_hs stem_acc fem
+#accent varies; following BM and Pleiades
 
 :le:*soue/ssoula
 :no:*souessoul a_hs fem
@@ -17136,14 +17232,17 @@ stemacc:*soulh/na
 :le:*soumhti/a
 :no:*soumhti a_hs stem_acc fem
 
-:le:*sourash/nai
-:no:*sourashn h_hs fem pl
+:le:*sourash=nai
+:no:*sourashn  hs_ou masc stem_acc
 
 :le:*sourhno/s
 :no:*sourhn os_ou masc suff_acc suff_acc
 
+:le:*sousi/a
+:no:*sousi h_hs stem_acc fem
+
 :le:*sousia/s
-:no:*sousi hs_ou masc suff_acc suff_acc
+:no:*sousia s_dos fem stem_acc
 
 :le:*sousianh/
 :no:*sousian h_hs fem suff_acc suff_acc
@@ -17153,7 +17252,7 @@ stemacc:*soulh/na
 stemacc:*sousouda/ta
 
 :le:*souzai=oi
-:no:*souzai_ os_ou masc pl
+:no:*souzai_ os_ou masc pl stem_acc
 
 :le:*spa/laqron
 :no:*spalaqr os_ou neut
@@ -17179,10 +17278,10 @@ stemacc:*sousouda/ta
 :no:*spi_n a_hs fem
 
 :le:*spina/ths
-:no:*spinat hs_ou masc
+:no:*spinat hs_ou masc stem_acc
 
 :le:*spini/ths
-:no:*spinit hs_ou masc
+:no:*spinit hs_ou masc stem_acc
 
 :le:*spora/des
 :no:*spora s_dos fem stem_acc pl
@@ -17195,6 +17294,8 @@ stemacc:*sousouda/ta
 
 :le:*sta/geira
 :no:*stageir a_hs fem
+:no:*stageir os_ou neut pl
+:no:*stageir os_ou fem sg
 
 :le:*sta/nteira
 :no:*stanteir a_hs fem
@@ -17237,13 +17338,17 @@ stemacc:*sousouda/ta
 :no:*sth_l h_hs fem pl
 
 :le:*sti=ris
-:no:*sti_r is_idos fem
+:no:*sti_r is_ews fem
+
+:le:*stireu/s
+:no:*stir eus_ews suff_acc masc
+:no:*stiri eus_ews suff_acc masc
 
 :le:*stifa/nh
 :no:*stifan h_hs fem
 
 :le:*stiri/ths
-:no:*stirit hs_ou masc
+:no:*stirit hs_ou masc stem_acc
 
 #noanalysis:*stlou=pi
 
@@ -17361,7 +17466,7 @@ stemacc:*sousouda/ta
 #not found?
 
 :le:*sui+a/ths
-:no:*sui+at hs_ou masc
+:no:*sui+at hs_ou masc stem_acc
 
 :le:*sui+eu/s
 :no:*sui eus_ews suff_acc masc
@@ -17390,10 +17495,10 @@ stemacc:*sousouda/ta
 :no:*sunodi os_ou neut
 
 :le:*suqari/ths
-:no:*suqarit hs_ou masc
+:no:*suqarit hs_ou masc stem_acc
 
 :le:*suria/s
-:no:*suri hs_ou masc suff_acc suff_acc
+:no:*suria s_dos fem stem_acc
 
 :le:*su/rrenton
 :no:*surrent os_ou neut suff_acc
@@ -17457,6 +17562,7 @@ stemacc:*sousouda/ta
 :le:*swmani=tis
 :no:*swmani_t is_idos fem stem_acc
 :no:*swnami_t is_idos fem stem_acc
+:no:*swmanit is_idos fem stem_acc late
 
 :le:*swmanith/s
 :no:*swmanit hs_ou masc suff_acc suff_acc
@@ -17464,7 +17570,14 @@ stemacc:*sousouda/ta
 :le:*swxw/
 :no:*swx ws_wos fem suff_acc suff_acc
 
-#noanalysis:*swzo/polis)
+:le:*swzo/polis
+:no:*swzopol is_ews fem
+
+:le:*swzopoli/ths
+:no:*swzopoli_t hs_ou masc
+
+:le:*swzo/petra
+:no:*swzopetr a_hs fem
 
 :le:*sxedi/a
 :no:*sxedi a_hs stem_acc fem
@@ -17485,7 +17598,10 @@ stemacc:*sousouda/ta
 :no:*tabass os_ou masc pl
 
 :le:*ta/fnas
-:no:*tafn hs_ou masc doric aeolic
+:wd:*tafna/s indecl_noun
+:wd:*ta/fnas indecl_noun
+:wd:*tafna=s indecl_noun
+:wd:*ta/fnais h_hs dat pl
 
 :le:*ta/frai
 :no:*tafr h_hs fem pl
@@ -17575,7 +17691,7 @@ stemacc:*sousouda/ta
 :no:*tarsi os_ou neut
 
 :le:*ta/rsios
-:no:*tarsi os_ou masc
+:no:*tarsi os_h_on
 
 :le:*ta/tta
 :no:*tatt a_hs fem
@@ -17600,19 +17716,14 @@ stemacc:*sousouda/ta
 :le:*tacianeu/s
 :no:*tacian eus_ews masc suff_acc
 
-:le:*tafo/siris
-:no:*tafosir is_idos fem
-
 #noanalysis:*tagai/
 
 :le:*tagw/nios
 :no:*tagwni os_ou masc
 
-:le:*tagxare/ai
-:no:*tagxare h_hs fem pl
-
-:le:*tagxre/ai
-:no:*tagxre h_hs fem pl
+:le:*tagxareu/s
+:no:*tagxar eus_ews masc suff_acc
+:no:*tagxr eus_ews masc suff_acc
 
 :le:*tai/zaloi
 :no:*taizal os_ou masc pl
@@ -17622,7 +17733,7 @@ stemacc:*sousouda/ta
 :no:*takap h_hs fem
 
 :le:*takarai=oi
-:no:*takarai_ os_ou masc pl
+:no:*takarai os_ou masc pl stem_acc
 
 :le:*takoubi/s
 :no:*takoub is_idos fem suff_acc suff_acc
@@ -17662,12 +17773,11 @@ stemacc:*tama/sos
 :le:*tamni/ths
 :no:*tamnit hs_ou masc
 
-:le:*tamu/na
-:no:*tamun a_hs fem stem_acc
-stemacc:*tamu/na
-
-:le:*tamu/nai
-:no:*tamun h_hs fem pl
+:le:*ta/munai
+:no:*tamun a_hs fem pl
+@ sg rare
+:no:*tamun a_hs fem pl stem_acc
+#accent varies
 
 :le:*tamu/ras
 :no:*tamur hs_ou masc
@@ -17684,9 +17794,6 @@ stemacc:*tamu/na
 :le:*tanagrai/a
 :no:*tanagrai a_hs stem_acc fem
 
-:le:*tanai=tai
-:no:*tanai_t h_hs fem pl
-
 :le:*tao/kh
 :no:*taok h_hs fem
 
@@ -17697,13 +17804,19 @@ stemacc:*tamu/na
 :no:*taoui os_ou neut
 
 :le:*tapani=tai
-:no:*tapani_t h_hs fem pl
+:no:*tapani_t hs_ou masc pl
 
 :le:*tapo/seiris
-:no:*taposeir is_idos fem
+:no:*taposeir is_ews fem
+:no:*taposir is_ews fem
+:no:*tafosir is_ews fem
+:no:*tafosir is_idos fem
 
-:le:*tapo/siris
-:no:*taposir is_idos fem
+:le:*tafosiriako/s
+:no:*tafosiriak os_h_on suff_acc
+
+:le:*taposeiri/ths
+:no:*taposeirit hs_ou masc stem_acc
 
 :le:*tapou/reoi
 :no:*tapoure os_ou masc pl
@@ -17735,28 +17848,29 @@ stemacc:*tamu/na
 :no:*tarfai_ os_ou masc
 
 :le:*tarixai=ai
-:no:*tarixai_ h_hs fem pl
-
-:le:*tarixe/a
-:no:*tarixe a_hs fem
+:no:*tarixai h_hs fem pl stem_acc
 
 :le:*tarixe/ai
-:no:*tarixe h_hs fem pl
+:no:*tarixe h_hs fem
 
 :le:*tarixea/ths
-:no:*tarixeat hs_ou masc
+:no:*tarixea_t hs_ou masc stem_acc
 
 :le:*tarkoui/nai
-:no:*tarkouin h_hs fem pl
+:no:*tarkouin h_hs fem pl stem_acc
 
 :le:*tarkuni/a
-:no:*tarkuni a_hs stem_acc fem
+:no:*tarkuni h_hs stem_acc fem
+
+:le:*tarkuni/ths
+:no:*tarkuni_t hs_ou masc  stem_acc
+:no:*tarkuniht hs_ou masc  stem_acc
 
 :le:*taro/dounon
 :no:*tarodoun os_ou neut
 
 :le:*tarou/altai
-:no:*taroualt h_hs fem pl
+:no:*taroualt  hs_ou masc stem_acc
 
 :le:*tarou/anna
 :no:*tarouann a_hs fem
@@ -17776,8 +17890,8 @@ stemacc:*tamu/na
 :le:*tarrakwnhsi/a
 :no:*tarrakwnhsi a_hs stem_acc fem
 
-:le:*tarrrakini/ths
-:no:*tarrrakinit hs_ou masc
+:le:*tarrakini/ths
+:no:*tarrakini_t hs_ou masc
 
 :le:*tarsa/tika
 :no:*tarsatik a_hs fem
@@ -17788,17 +17902,24 @@ stemacc:*tamu/na
 :le:*tarshno/s
 :no:*tarshn os_ou masc suff_acc suff_acc
 
-:le:*tarsi/h
-:no:*tarsi h_hs fem
+:le:*tarsi/ths
+:no:*tarsi_ths hs_ou stem_acc masc
 
 :le:*tarsou/ras
 :no:*tarsour hs_ou masc
 
-:le:*tarteso/s
-:no:*tartes os_ou masc suff_acc suff_acc
+:le:*siga/mhs
+:no:*sigam hs_ou masc stem_acc
+
+:le:*xw=bos
+:no:*xwb os_ou masc
 
 :le:*tarw=na
 :no:*tarwn a_hs fem stem_acc
+
+:le:*tarwni/ths
+:no:*tarwni_t hs_ou masc stem_acc
+:no:*tarwneit hs_ou masc stem_acc
 
 :le:*tau/ion
 :no:*taui os_ou neut
@@ -17831,11 +17952,18 @@ stemacc:*tauro/eis
 :le:*tauroe/ntios
 :no:*tauroenti os_ou masc
 
+:le:*taurome/nios
+:no:*tauromeni os_ou masc
+
 :le:*tauromeni/ths
-:no:*tauromenit hs_ou masc
+:no:*tauromeni_t hs_ou masc stem_acc
+:no:*tauromeneit hs_ou masc stem_acc
+
+:le:*tauromeni=tis
+:no:*tauromeni_t is_idos fem stem_acc
 
 :le:*taurosku/qai
-:no:*tauroskuq h_hs fem pl
+:no:*tauroskuq hs_ou masc stem_acc
 
 :le:*tazo/s
 :no:*taz os_ou masc suff_acc suff_acc
@@ -17921,7 +18049,7 @@ stemacc:*tauro/eis
 #noanalysis:*tellh/nh;
 
 :le:*tellh=nai
-:no:*tellh_n h_hs fem pl
+:no:*tellh_n h_hs fem pl stem_acc
 
 :le:*tellhneu/s
 :no:*tellhn eus_ews masc suff_acc suff_acc
@@ -17953,26 +18081,21 @@ stemacc:*tauro/eis
 :le:*temisdi/a
 :no:*temisdi a_hs stem_acc fem
 
-:le:*tene/qriona)/kron
-:no:*teneqriona)kr os_ou neut
-
 :le:*tenea/ths
-:no:*teneat hs_ou masc
+:no:*teneat hs_ou masc stem_acc
 
 :le:*tenedeu/s
 :no:*tened eus_ews masc suff_acc suff_acc
 
 :le:*tenturi/ths
-:no:*tenturit hs_ou masc
+:no:*tenturi_t hs_ou masc stem_acc
 
 :le:*teourni/a
 :no:*teourni a_hs stem_acc fem
 
-:le:*terakatri/ai
-:no:*terakatri h_hs fem pl
-
 :le:*terenou=qis
-:no:*terenou_q is_idos fem stem_acc
+:no:*terenouq is_idos fem suff_acc
+:no:*terenouq is_ews fem stem_acc
 
 :le:*terinai=os
 :no:*terinai_ os_ou masc
@@ -18003,7 +18126,7 @@ stemacc:*tauro/eis
 :no:*termhss os_ou masc suff_acc suff_acc
 
 :le:*termi/lai
-:no:*termil h_hs fem pl
+:no:*termil  hs_ou masc stem_acc
 
 :le:*termisso/s
 :no:*termiss os_ou masc suff_acc suff_acc
@@ -18029,13 +18152,13 @@ stemacc:*tauro/eis
 :no:*teumhss os_ou masc suff_acc suff_acc
 
 :le:*teuqi/dhs
-:no:*teuqid hs_ou masc
+:no:*teuqid hs_ou masc stem_acc
 
 :le:*teuri/skoi
 :no:*teurisk os_ou masc pl
 
 :le:*teurioxai=mai
-:no:*teurioxai_m h_hs fem pl
+:no:*teurioxaim  hs_ou masc stem_acc
 
 :le:*teutono/aroi
 :no:*teutonoar os_ou masc pl
@@ -18063,30 +18186,25 @@ stemacc:*thma/la
 :no:*thmenoqur eus_ews masc suff_acc suff_acc
 
 :le:*thmni/ths
-:no:*thmnit hs_ou masc
+:no:*thmni_t hs_ou masc stem_acc
 
 :le:*thnesi/s
 :no:*thnes is_idos fem suff_acc suff_acc
 
 :le:*thri/as
-:no:*thri hs_ou masc
+:no:*thri hs_ou masc stem_acc sg
 
 #noanalysis:*thsa/
 
 :le:*ti/ason
 :no:*tias os_ou neut
-
-:le:*ti/asson
 :no:*tiass os_ou neut
 
-:le:*ti/beris
-:no:*tiber is_idos fem
+:le:*tibi/ska
+:no:*tibisk h_hs fem
 
-:le:*ti/biskon
-:no:*tibisk os_ou neut
-
-:le:*ti/biskos
-:no:*tibisk os_ou masc
+:le:*tibi/skos
+:no:*tibisk os_ou masc stem_acc
 
 :le:*ti/fernon
 :no:*tifern os_ou neut
@@ -18147,17 +18265,16 @@ stemacc:*thma/la
 :le:*tiboula
 :no:*tiboul a_hs fem
 
-:le:*tiboura
-:no:*tibour a_hs fem
+:le:*ti/boura
+:no:*tibour os_ou neut pl
+:no:*tibur is_ews fem
+:no:*tibur os_ou neut pl
+:no:*tibou r_ros neut sg stem_acc
+:no:*tibour is_ews fem
 
-:le:*tibourh/nwn
-:no:*tibourhn wn_onos masc
-
-:le:*tibouri/nwn
-:no:*tibourin wn_onos masc
-
-:le:*tiburis
-:no:*tibur is_idos fem
+:le:*tibouri=nos
+:no:*tibouri_n os_ou masc stem_acc
+:no:*tibourhn os_ou masc stem_acc
 
 :le:*tifaieu/s
 :no:*tifai eus_ews masc suff_acc suff_acc
@@ -18168,22 +18285,18 @@ stemacc:*thma/la
 :no:*tigau_ a_hs fem
 
 :le:*tigrano/kerta
-:no:*tigranokert a_hs fem
+:no:*tigranokert os_ou neut pl
+:no:*tigranokert a_hs fem stem_acc sg
 
-:le:*tigranoke/rta
-:no:*tigranokert a_hs fem
+:le:*tigranoke/rtai
+:no:*tigranokert hs_ou masc stem_acc pl
 
 :le:*tila/dai
-:no:*tilad h_hs fem pl
+:no:*tilad  hs_ou masc stem_acc
 
 :le:*tilaou/emptos
 :no:*tilaouempt os_ou masc
-
-:le:*tileri/as
-:no:*tileri hs_ou masc
-
-:le:*tileri/wn
-:no:*tileri wn_onos masc
+:no:*tilaouent os_ou masc
 
 :le:*tiberia/s
 :no:*tiberia s_dos fem stem_acc geog_name
@@ -18191,8 +18304,13 @@ stemacc:*thma/la
 :le:*tiberiou/polis
 :no:*tiberioupol is_ews fem geog_name
 
-:le:*timolai=on
-:no:*timolai_ os_ou neut
+:le:*tiguri=noi
+:no:*tiguri_n os_ou masc
+:no:*tigurhn os_ou masc suff_acc
+:no:*tiguri os_ou masc
+
+:le:*timola/i+on
+:no:*timolai+ os_ou neut
 
 :le:*timwni=tis
 :no:*timwni_t is_idos fem stem_acc
@@ -18205,16 +18323,16 @@ stemacc:*thma/la
 
 #noanalysis:*tiristh/;
 
-:le:*tisai=on
-:no:*tisai_ os_ou neut
+:le:*ti/saion
+:no:*tisai os_ou neut
 
 #noanalysis:*tishbarikh\
 
 :le:*tisia/ths
-:no:*tisiat hs_ou masc
+:no:*tisiat hs_ou masc stem_acc
 
 :le:*tissai=os
-:no:*tissai_ os_ou masc
+:no:*tissai os_ou masc stem_acc
 
 #noanalysis:*tlw/s
 
@@ -18225,6 +18343,7 @@ stemacc:*thma/la
 
 :le:*to/losa
 :no:*tolos a_hs fem
+:no:*toloss a_hs fem
 
 :le:*to/mai
 :no:*tom h_hs fem pl
@@ -18235,8 +18354,14 @@ stemacc:*thma/la
 :le:*to/mis
 :no:*tom is_idos fem
 
+:le:*tomi/ths
+:no:*tomi_t  hs_ou masc stem_acc
+
+:le:*tomi=tis
+:no:*tomi_t is_idos fem stem_acc
+
 :le:*to/misa
-:no:*tomis a_hs fem
+:no:*tomis os_ou neut pl
 
 :le:*to/nsos
 :no:*tons os_ou masc
@@ -18246,10 +18371,9 @@ stemacc:*thma/la
 
 #noanalysis:*to\
 
-:le:*todou/kai
-:no:*todouk h_hs fem pl
-
-#noanalysis:*todou/kwnes
+:le:*toudou=kai
+:no:*toudouk  hs_ou masc stem_acc
+:no:*todoukw n_nos masc
 
 :le:*tremiqopoli/ths
 :no:*tremiqopoli_t hs_ou stem_acc masc
@@ -18479,11 +18603,24 @@ stemacc:*tolio/pis
 #:le:*trallo/s
 #:no:*trall os_ou masc suff_acc suff_acc
 
-:le:*tramari/skas
-:no:*tramarisk hs_ou masc doric aeolic
+:le:*tramari/ska
+:no:*tramarisk os_ou neut stem_acc pl
+
+:le:*trampu/a
+:no:*trampu h_hs fem stem_acc
+:no:*trampui a_hs fem
+
+:le:*trampueu/s
+:no:*trampu eus_ews masc suff_acc
+:no:*trampuat hs_ou masc stem_acc
+
+:le:*trani/yai
+:no:*traniy hs_ou masc stem_acc
+:no:*traniy os_ou masc suff_acc
 
 :le:*transdou=kta
-:no:*transdou_kt a_hs fem
+:no:*transdoukt h_hs fem
+:no:*transdoukt os_ou neut pl
 
 :le:*transmontanoi/
 :no:*transmontan os_ou masc suff_acc pl suff_acc
@@ -18492,8 +18629,8 @@ stemacc:*tolio/pis
 :no:*trapezopol is_ews fem geog_name
 :no:*trapezoupol is_ews fem geog_name
 
-:le:*trasma/rika
-:no:*trasmarik a_hs fem
+:le:*trasmari/ska
+:no:*trasmarisk a_hs fem stem_acc sg
 
 :le:*trau=os
 :no:*trau_ os_ou masc
@@ -18502,35 +18639,36 @@ stemacc:*tolio/pis
 :no:*traus os_ou masc suff_acc pl suff_acc
 
 :le:*trebi/as
-:no:*trebi hs_ou masc
+:no:*trebi hs_ou masc sg stem_acc
 
 :le:*tremiqou=s
 :no:*tremhq oeis_oentos masc suff_acc suff_acc
 :no:*tremiq oeis_oentos masc suff_acc suff_acc
 
-:le:*treuiqou/ntwn
-:no:*treuiqount wn_onos masc
-
 :le:*trh/ba
-:no:*trhb a_hs fem
+:no:*trhb h_hs fem
 
 :le:*trh/boula
 :no:*trhboul a_hs fem
 
 :le:*trh/ta
-:no:*trht a_hs fem
+:no:*trht h_hs fem
 
-:le:*trh/ton
-:no:*trht os_ou neut
+:le:*trhto/n
+:no:*trht os_ou neut suff_acc
 
 :le:*trh=ros
 :no:*trhr os_ou masc
 
 :le:*trhou/a
-:no:*trhou a_hs fem
+:no:*trhou h_hs fem
 
-:le:*trhou/i+roi
-:no:*trhoui+r os_ou masc pl
+:le:*trh/ouiroi
+:no:*trh/ouir os_ou masc pl nom
+:no:*trh/ouhr os_ou masc pl nom
+:no:*trhouir os_ou masc pl
+:no:*trhouhr os_ou masc pl
+#trevir
 
 :le:*tri/glufon
 :no:*trigluf os_ou neut
@@ -18549,9 +18687,6 @@ stemacc:*tolio/pis
 
 :le:*tri/nassos
 :no:*trinass os_ou masc
-
-:le:*tri/podoi
-:no:*tripod os_ou masc pl
 
 :le:*tri/tion
 :no:*triti os_ou neut
@@ -18603,11 +18738,14 @@ stemacc:*tribo/la
 :le:*trimo/ntion
 :no:*trimonti os_ou neut
 
-:le:*trimou/polis
-:no:*trimoupol is_ews fem
-#not found?
-#
-#noanalysis:*trino/antes
+:le:*primou/polis
+:no:*primoupol is_ews fem
+
+:le:*primoupoli/ths
+:no:*primoupoli_t hs_ou masc stem_acc
+
+:le:*trinoou/antes
+:no:*trinooua s_ntos masc
 
 :le:*trio/kala
 :no:*triokal os_ou neut pl geog_name
@@ -18618,14 +18756,8 @@ stemacc:*tribo/la
 :le:*tripodi/skion
 :no:*tripodiski os_ou neut
 
-:le:*tripodi/skoi
-:no:*tripodisk os_ou masc pl
-
-:le:*tripodi/skois
-:no:*tripodisko is_idos fem
-
 :le:*tripodi/skos
-:no:*tripodisk os_ou masc
+:no:*tripodisk os_ou masc stem_acc
 
 :le:*tripodiskai=os
 :no:*tripodiskai_ os_ou masc
@@ -18663,9 +18795,6 @@ stemacc:*tribo/la
 :le:*troizh/nh
 :no:*troizhn h_hs fem
 
-:le:*troma/riska
-:no:*tromarisk a_hs fem
-
 #noanalysis:*troparhnh\
 
 :le:*trosmi/s
@@ -18675,15 +18804,14 @@ stemacc:*tribo/la
 :no:*trouenti_n os_ou masc stem_acc
 
 :le:*truba/ktra
-:no:*trubaktr a_hs fem
-
-:le:*trwa/s
-:no:*trw hs_ou masc suff_acc suff_acc
-
+:no:*trubaktr a_hs fem stem_acc sg
+#or neut of course
+#
 :le:*trwgi/lion
 :no:*trwgili os_ou neut
 
-#noanalysis:*trwgi=ts
+:le:*trwgi=tis
+:no:*trwgi_t is_idos fem stem_acc
 
 :le:*tu/ana
 :no:*tuan os_ou neut pl
@@ -18709,17 +18837,20 @@ stemacc:*tribo/la
 :le:*tu/rissa
 :no:*turiss a_hs fem
 
+:le:*)itou/rissa
+:no:*)itouriss a_hs fem
+
 :le:*tuaneu/s
 :no:*tuan eus_ews masc suff_acc suff_acc
 
 :le:*tuani/ths
-:no:*tuanit hs_ou masc
+:no:*tuani_t hs_ou masc stem_acc
 
 :le:*tuani=tis
-:no:*tuani_t is_idos fem
+:no:*tuani_t is_idos fem stem_acc
 
 :le:*tubia/kai
-:no:*tubiak h_hs fem pl
+:no:*tubiak hs_ou masc stem_acc
 
 :le:*tumandhno/s
 :no:*tumandhn os_ou masc suff_acc suff_acc
@@ -18731,37 +18862,40 @@ stemacc:*tribo/la
 :no:*tumpanei a_hs fem
 
 :le:*tumpane/ai
-:no:*tumpane h_hs fem pl
+:no:*tumpane h_hs fem pl stem_acc
 
 :le:*tundari/ths
-:no:*tundarit hs_ou masc
+:no:*tundari_t hs_ou masc stem_acc
 
 :le:*tupane/ai
-:no:*tupane h_hs fem pl
+:no:*tupane h_hs fem pl stem_acc
 
 :le:*tupanea/ths
-:no:*tupaneat hs_ou masc
+:no:*tupanea_t hs_ou masc  stem_acc
+
+:le:*tura/mbh
+:no:*turamb h_hs fem stem_acc sg
 
 :le:*tura/mbai
-:no:*turamb h_hs fem pl
+:no:*turamb hs_ou stem_acc masc
 
 :le:*turaggei=tai
-:no:*turaggei_t h_hs fem pl
+:no:*turaggeit hs_ou masc stem_acc
 
 :le:*turaki=nai
-:no:*turaki_n h_hs fem pl
+:no:*turaki_n h_hs fem pl stem_acc
 
 :le:*turalli/s
-:no:*turall is_idos fem suff_acc suff_acc
+:no:*turall is_idos fem suff_acc
 
 :le:*turannobo/as
 :no:*turannobo hs_ou masc doric aeolic
 
 :le:*turege/tai
-:no:*tureget h_hs fem pl
+:no:*tureget hs_ou masc stem_acc
 
 :le:*turi=tai
-:no:*turi_t h_hs fem pl
+:no:*turi_t hs_ou masc stem_acc
 
 :le:*turiai=on
 :no:*turiai_ os_ou neut
@@ -18773,7 +18907,7 @@ stemacc:*tribo/la
 :no:*twlht os_ou neut
 
 :le:*tw=kai
-:no:*tw_k h_hs fem pl
+:no:*twk h_hs fem pl stem_acc
 
 :le:*twrita/kh
 :no:*twritak h_hs fem
@@ -18783,11 +18917,12 @@ stemacc:*tribo/la
 
 :le:*twu+genoi/
 :no:*twu+gen os_ou masc suff_acc pl suff_acc
+:no:*twu+gen os_ou masc pl
+#accent varies
 
 :le:*tzouroulo/n
 :no:*tzouroul os_ou neut suff_acc suff_acc
-
-#noanalysis:*ursaki/na:
+:no:*tzouroull os_ou neut suff_acc suff_acc
 
 :le:*xa/la
 :no:*xal a_hs fem
@@ -18805,7 +18940,7 @@ stemacc:*tribo/la
 :no:*xamab os_ou masc pl
 
 :le:*xa/ttai
-:no:*xatt h_hs fem pl
+:no:*xatt  hs_ou masc
 
 :le:*xa/ttoi
 :no:*xatt os_ou masc pl
@@ -18815,7 +18950,8 @@ stemacc:*tribo/la
 stemacc:*xaba/la
 
 :le:*xabw/ras
-:no:*xabwr hs_ou masc
+:no:*xabwr hs_ou masc stem_acc sg
+:no:*xabwr h_hs fem stem_acc sg
 
 :le:*xadi/sios
 :no:*xadisi os_ou masc
@@ -18833,13 +18969,13 @@ stemacc:*xaba/la
 :no:*xairwnik os_ou masc suff_acc suff_acc
 
 :le:*xala/stra
-:no:*xalastr a_hs fem
-
-:le:*xalai/stra
-:no:*xalaistr a_hs fem
+:no:*xalastr h_hs fem stem_acc
+:no:*xalaistr h_hs fem stem_acc
+:no:*xalestr h_hs fem stem_acc
+:no:*xalestr os_ou neut sg late
 
 :le:*xalai=os
-:no:*xalai_ os_ou masc
+:no:*xalai os_ou masc stem_acc
 
 #noanalysis:*xalew/s
 
@@ -18849,8 +18985,9 @@ stemacc:*xaba/la
 :le:*xalkai=os
 :no:*xalkai_ os_ou masc
 
-:le:*xalkei/a
-:no:*xalkei a_hs stem_acc fem
+:le:*xa/lkeia
+:no:*xalkei a_hs fem
+:no:*xalki h_hs stem_acc fem
 
 :le:*xalkh/twr
 :no:*xalkht wr_oros masc
@@ -18866,13 +19003,12 @@ stemacc:*xaba/la
 
 :le:*xalkhdw/n
 :no:*xalkhdw n_nos fem stem_acc
-:ws:*xalkhdone/wn fem gen pl geog_name
 
-:le:*xalki/a
-:no:*xalki a_hs stem_acc fem
+:le:*xalkhdoneu/s
+:no:*xalkhdon eus_ews masc suff_acc
 
 :le:*xalki/ths
-:no:*xalkit hs_ou masc
+:no:*xalki_t hs_ou masc stem_acc
 
 :le:*xalki=tis
 :no:*xalki_t is_idos fem stem_acc
@@ -18889,28 +19025,28 @@ stemacc:*xaba/la
 :no:*xaradrai_ os_ou masc
 
 :le:*xaradri/ai
-:no:*xaradri h_hs fem pl
+:no:*xaradri h_hs fem pl stem_acc
 
 :le:*xarakhno/s
 :no:*xarakhn os_ou masc suff_acc suff_acc
 
-:le:*xarakmw=ba
-:no:*xarakmwb a_hs fem stem_acc
+:le:*xara/kmwba
+:no:*xarakmwb os_ou neut pl
 
-:le:*xari/pwn
-:no:*xarip wn_onos masc
+:le:*xarakmwbhno/s
+:no:*xarakmwbhn os_ou suff_acc masc
 
-:le:*xariei/s
-:no:*xarie is_idos fem suff_acc suff_acc
+:le:*xari/eis
+:no:*xari eis_entos masc
 
-:le:*xarindas
-:no:*xarind hs_ou masc doric aeolic
+:le:*xari/ndas
+:no:*xarind hs_ou stem_acc masc doric aeolic
 
 :le:*xariou/polis
 :no:*xarioupol is_ews fem
 
 :le:*xarma/ndh
-:no:*xarmand h_hs fem
+:no:*xarmand h_hs fem stem_acc
 
 #noanalysis:*xarou=des
 
@@ -18947,9 +19083,11 @@ stemacc:*xaba/la
 
 :le:*xelido/niai
 :no:*xelidoni h_hs fem pl
+:no:*xelidone h_hs fem pl
+:no:*xelidone h_hs fem pl
 
 :le:*xelwna/tas
-:no:*xelwnat hs_ou masc doric aeolic
+:no:*xelwnat hs_ou  stem_acc masc doric aeolic
 
 :le:*xelwni/des
 :no:*xelwn is_idos fem suff_acc pl suff_acc
@@ -18960,35 +19098,28 @@ stemacc:*xaba/la
 :no:*xerrouri os_ou masc
 
 :le:*xettai=oi
-:no:*xettai_ os_ou masc pl
+:no:*xettai_ os_ou stem_acc masc pl
 
 #noanalysis:*xh/n
 
 :le:*xh=lai
-:no:*xh_l h_hs fem pl
+:no:*xhl h_hs fem pl
 
 :le:*xhneu/s
-:no:*xhn eus_ews masc suff_acc suff_acc
+:no:*xhn eus_ews masc suff_acc
 
 :le:*xhnieu/s
-:no:*xhni eus_ews masc suff_acc suff_acc
+:no:*xhni eus_ews masc suff_acc
 
 :le:*xhnoboski/a
-:no:*xhnoboski a_hs stem_acc fem
-
-:le:*xhnoboski/on
+:no:*xhnoboski h_hs stem_acc fem sg
 :no:*xhnoboski os_ou neut
 
 :le:*xhnoboskia/ths
-:no:*xhnoboskiat hs_ou masc
+:no:*xhnoboskiat hs_ou masc stem_acc
 
 :le:*xhrou=skoi
-:no:*xhrou_sk os_ou masc pl
-
-#noanalysis:*xi/i+os;
-
-:le:*xi/maipa
-:no:*ximaip a_hs fem
+:no:*xhrou_sk os_ou stem_acc masc pl
 
 :le:*xiako/s
 :no:*xiak os_ou masc suff_acc suff_acc
@@ -19001,7 +19132,8 @@ stemacc:*xaba/la
 #noanalysis:*xinala/f
 
 :le:*xo/ana
-:no:*xoan a_hs fem
+:no:*xoan os_ou neut pl
+#guess
 
 :le:*xo/kh
 :no:*xok h_hs fem
@@ -19015,8 +19147,14 @@ stemacc:*xaba/la
 :le:*xoarhnh/
 :no:*xoarhn h_hs fem suff_acc suff_acc
 
+:le:*xoiradeu/s
+:no:*xoirad eus_ews suff_acc masc
+
 :le:*xoire/ai
-:no:*xoire h_hs fem pl
+:no:*xoire h_hs fem pl stem_acc
+
+:le:*xoirea/ths
+:no:*xoirea_t hs_ou masc stem_acc
 
 :le:*xoirhnoi/
 :no:*xoirhn os_ou masc pl suff_acc
@@ -19060,9 +19198,11 @@ stemacc:*xaba/la
 :no:*xrwbat os_ou masc stem_acc late
 :no:*xrobat os_ou masc stem_acc late
 
-:le:*xrroura
-:no:*xrrour a_hs fem
-#weirdness not found
+:le:*xe/rroura
+:no:*xerrour os_ou neut pl
+
+:le:*xerrou/rios
+:no:*xerrouri os_ou masc
 
 :le:*xru/sippa
 :no:*xrusipp os_ou neut pl
@@ -19086,7 +19226,7 @@ stemacc:*xaba/la
 :no:*xrusoupol is_ews fem geog_name
 
 :le:*xrusopoli/ths
-:no:*xrusopoli_t hs_ou masc
+:no:*xrusopoli_t hs_ou masc stem_acc 
 
 :le:*xu/qroi
 :no:*xuqr os_ou masc pl
@@ -19100,19 +19240,14 @@ stemacc:*xaba/la
 :le:*xu/tros
 :no:*xutr os_ou masc
 
-:le:*xuqe/reia
-:no:*xuqerei a_hs fem
-
 :le:*xureti/ai
-:no:*xureti h_hs fem pl
+:no:*xureti h_hs fem pl stem_acc
 
 :le:*xw=ma
-:no:*xwm a_hs fem
-
-#noanalysis:*xwlo\n
+:no:*xw ma_matos neut
 
 :le:*xwloteixi/ths
-:no:*xwloteixit hs_ou masc
+:no:*xwloteixi_t hs_ou masc stem_acc
 
 :le:*xwra/smioi
 :no:*xwrasmi os_ou masc pl
@@ -19136,8 +19271,8 @@ stemacc:*xaba/la
 :le:*yebw/
 :no:*yeb ws_wos fem suff_acc suff_acc
 
-:le:*yebw/a
-:no:*yebw a_hs fem
+:le:*yebw/
+:wd:*yebw/ indecl_noun fem
 
 :le:*yelki/s
 :no:*yelk is_idos fem suff_acc suff_acc
@@ -19165,6 +19300,9 @@ stemacc:*xaba/la
 :le:*yu/lleion
 :no:*yullei os_ou neut
 
+:le:*yullei=s
+:no:*yull eus_ews suff_acc
+
 :le:*yulliko/s
 :aj:*yullik os_h_on suff_acc
 
@@ -19174,8 +19312,9 @@ stemacc:*xaba/la
 :le:*yu/lloi
 :no:*yull os_ou masc pl
 
-:le:*yu/xea
-:no:*yuxe a_hs fem
+:le:*yuxeu/s
+:no:*yux eus_ews masc sg
+#Guess for periplus etc.
 
 :le:*yu/xion
 :no:*yuxi os_ou neut
@@ -19223,19 +19362,24 @@ stemacc:*xaba/la
 :no:*zalak os_ou neut
 
 :le:*za/ldapa
-:no:*zaldap a_hs fem
+:no:*zaldap os_ou neut pl
+:no:*zaldab os_ou neut pl
+:no:*zaldap os_ou neut pl suff_acc
 
 :le:*za/lhkos
 :no:*zalhk os_ou masc
 
-:le:*za/liskos
-:no:*zalisk os_ou masc
+:le:*zali/skos
+:no:*zalisk os_ou masc stem_acc
 
 :le:*za/ma
 :no:*zam a_hs fem
 
-:le:*za/mhs
+:le:*za/mhs2
 :no:*zam hs_ou masc
+
+:le:*za/mhs
+:no:*zamh s_tos masc geog_name
 
 :le:*za/ra
 :no:*zar a_hs fem
@@ -19243,7 +19387,7 @@ stemacc:*xaba/la
 #noanalysis:*zagoi/;
 
 :le:*zaka/tai
-:no:*zakat h_hs fem pl
+:no:*zakat hs_ou masc stem_acc pl
 
 :le:*zali/xhs
 :no:*zalix hs_ou masc
@@ -19251,11 +19395,8 @@ stemacc:*xaba/la
 :le:*zama/zioi
 :no:*zamazi os_ou masc pl
 
-:le:*zara/dros
+:le:*za/radros
 :no:*zaradr os_ou masc
-
-:le:*zara/tai
-:no:*zarat h_hs fem pl
 
 :le:*zargi/daua
 :no:*zargidau a_hs fem
@@ -19274,8 +19415,9 @@ stemacc:*xaba/la
 :le:*zauqza
 :no:*zauqz a_hs fem
 
-:le:*ze/lhs
-:no:*zel hs_ou masc
+:le:*noou=ai
+:no:*nob h_hs fem pl suff_acc
+:no:*noou a_hs fem pl stem_acc
 
 :le:*ze/rnhs
 :no:*zern hs_ou masc
@@ -19298,10 +19440,17 @@ stemacc:*xaba/la
 :le:*zermizegeqou/sh
 :no:*zermizegeqous h_hs fem
 
-:le:*zh/runqos
-:no:*zhrunq os_ou masc
+:le:*zh/rinqos
+:no:*zhrunq os_ou fem
+:no:*zhrinq os_ou fem
+:no:*zhrunq os_ou neut
+
+:le:*zhri/nqios
+:no:*zhrinqi os_h_on
+:no:*zhrunqi os_h_on
 
 :le:*zh=la
+:no:*zhl os_ou neut pl
 :no:*zhl a_hs fem
 
 :le:*zh=lis
@@ -19320,8 +19469,8 @@ stemacc:*xaba/la
 :le:*zi/ggis
 :no:*zigg is_idos fem
 
-:le:*zi/mara
-:no:*zimar a_hs fem
+:le:*zima/ra
+:no:*zimar a_hs fem stem_acc sg
 
 :le:*zifai=os
 :no:*zifai_ os_ou masc
@@ -19334,11 +19483,7 @@ stemacc:*xaba/la
 
 :le:*zilei/a
 :no:*zilei a_hs stem_acc fem
-
-:le:*zilei=ai
 :no:*zilei_ h_hs fem pl
-
-:le:*zili/a
 :no:*zili a_hs stem_acc fem
 
 :le:*ziri/daua
@@ -19358,10 +19503,13 @@ stemacc:*xaba/la
 :no:*zourment os_ou neut
 
 :le:*zou=moi
-:no:*zou_m os_ou masc pl
+:no:*zoum os_ou masc pl
 
 :le:*zou=xis
-:no:*zou_x is_idos fem
+:no:*zoux is_idos fem
+
+:le:*zouxi/ths
+:no:*zouxi_t hs_ou masc stem_acc
 
 :le:*zouro/bara
 :no:*zourobar a_hs fem
@@ -19380,10 +19528,11 @@ stemacc:*xaba/la
 :no:*zumhq os_ou masc
 
 :le:*zudrei=tai
-:no:*zudrei_t h_hs fem pl
+:no:*zudrei_t hs_ou masc stem_acc
 
 :le:*zudrh=tai
-:no:*zudrh_t h_hs fem pl
+:no:*zudrh_t hs_ou masc stem_acc
+#not found
 
 :le:*zuganti/s
 :no:*zugant is_idos fem suff_acc suff_acc
@@ -19445,13 +19594,12 @@ stemacc:*xaba/la
 :aj:*)iasik os_h_on suff_acc
 :aj:*(ullai+k os_h_on
 
-:le:*dafnou=s
-:no:*dafn oos_oou fem suff_acc
-:no:*dafnounti os_h_on
-:no:*dafnousi os_h_on
-
 :le:*foinikou=s
-:no:*foinik oeis_oentos fem suff_acc
+:no:*foinik oeis_oentos masc suff_acc
+
+:le:*foinikou/ntios
+:no:*foinikounti os_h_on
+:no:*foinikousi os_h_on
 
 :le:*fw/kaia
 :no:*fwkai a_hs fem
