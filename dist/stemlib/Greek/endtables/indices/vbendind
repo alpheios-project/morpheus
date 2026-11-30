@@ -254,15 +254,15 @@ asaisi ami_aor ami_pr ami_short aor1 ath_h_aor
 asaisin ami_aor ami_pr ami_short aor1 ath_h_aor
 asan ami_aor ami_pr ami_short aor1 ath_h_aor aw_fut aw_pr perf2_act
 asas ami_aor ami_pr ami_short aor1 ath_h_aor aw_fut aw_pr
-asawn ami_aor ami_pr ami_short aor1 ath_h_aor
+asawn ami_short aor1 ath_h_aor
 ases ami_aor ami_pr ami_short aor1 ath_h_aor aw_fut aw_pr
 asewn ami_aor ami_pr ami_short aor1 ath_h_aor
-ashfi ami_aor ami_pr ami_short aor1 ath_h_aor
-ashfin ami_aor ami_pr ami_short aor1 ath_h_aor
+ashfi ami_short aor1 ath_h_aor
+ashfin ami_short aor1 ath_h_aor
 ash| ami_aor ami_pr ami_short aor1 ath_h_aor
-ash|fi ami_aor ami_pr ami_short aor1 ath_h_aor
-ash|fin ami_aor ami_pr ami_short aor1 ath_h_aor
-ash|s ami_aor ami_pr ami_short aor1 ath_h_aor
+ash|fi ami_short aor1 ath_h_aor
+ash|fin ami_short aor1 ath_h_aor
+ash|s ami_short aor1 ath_h_aor
 ash|si ami_aor ami_pr ami_short aor1 ath_h_aor
 ash|sin ami_aor ami_pr ami_short aor1 ath_h_aor
 ashs ami_aor ami_pr ami_short aor1 ath_h_aor
@@ -512,12 +512,7 @@ eisas aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 eisawn aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 eises aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 eisewn aor2_pass aor_pass ath_primary emi_aor emi_pr
-eishfi aor2_pass aor_pass ath_primary emi_aor emi_pr
-eishfin aor2_pass aor_pass ath_primary emi_aor emi_pr
 eish| aor2_pass aor_pass ath_primary emi_aor emi_pr
-eish|fi aor2_pass aor_pass ath_primary emi_aor emi_pr
-eish|fin aor2_pass aor_pass ath_primary emi_aor emi_pr
-eish|s aor2_pass aor_pass ath_primary emi_aor emi_pr
 eish|si aor2_pass aor_pass ath_primary emi_aor emi_pr
 eish|sin aor2_pass aor_pass ath_primary emi_aor emi_pr
 eishs aor2_pass aor_pass ath_primary emi_aor emi_pr
@@ -1634,15 +1629,15 @@ ousaisi aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem
 ousaisin aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
 ousan aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
 ousas aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
-ousawn aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
+ousawn aor2 ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
 ouses aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
 ousewn aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
-oushfi aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
-oushfin aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
+oushfi aor2 ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
+oushfin aor2 ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
 oush| aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
-oush|fi aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
-oush|fin aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
-oush|s aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
+oush|fi aor2 ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
+oush|fin aor2 ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
+oush|s aor2 ew_fut ew_pr fut_perf omi_aor omi_pr reg_fut w_stem
 oush|si aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
 oush|sin aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
 oushs aor2 ath_w_aor ew_fut ew_pr fut_perf omi_aor omi_pr ow_pr reg_fut w_stem ww_pr
@@ -2132,15 +2127,9 @@ usaisi ath_u_aor umi_pr
 usaisin ath_u_aor umi_pr
 usan ath_u_aor umi_pr
 usas ath_u_aor umi_pr
-usawn ath_u_aor umi_pr
 uses ath_u_aor umi_pr
 usewn ath_u_aor umi_pr
-ushfi ath_u_aor umi_pr
-ushfin ath_u_aor umi_pr
 ush| ath_u_aor umi_pr
-ush|fi ath_u_aor umi_pr
-ush|fin ath_u_aor umi_pr
-ush|s ath_u_aor umi_pr
 ush|si ath_u_aor umi_pr
 ush|sin ath_u_aor umi_pr
 ushs ath_u_aor umi_pr
@@ -2590,6 +2579,7 @@ xmenous perfp_g
 xmenw perfp_g
 xmenw| perfp_g
 xmenwn perfp_g
+xmenws perfp_g
 xqai perfp_g
 xqe perfp_g
 xqhn perfp_g
