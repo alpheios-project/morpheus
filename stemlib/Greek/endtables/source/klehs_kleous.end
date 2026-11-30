@@ -14,7 +14,9 @@ kleei klehs_kleous dat sg
 kle-i_ klehs_kleous dat sg  masc fem attic
 kle-a_ klehs_kleous acc sg  masc fem attic
 kle-a klehs_kleous acc masc fem sg epic
-kle-as klehs_kleous acc masc fem pl 
+kle-as klehs_kleous acc masc fem pl needs_acc 
 klh=n klehs_kleous acc masc sg
 klh= klehs_kleous acc masc sg
-kle-es klehs_kleous nom voc pl
+kle-es klehs_kleous nom voc pl needs_acc
+kleis klehs_kleous nom voc acc pl needs_acc contr
+kleios klehs_kleous gen sg needs_acc late rare

@@ -488,6 +488,7 @@
 #:vs:a)id w_stem
 #this doesn't work for problem cases like a)/idein, lim rule
 #added rule in check crasis
+:vs:h)/isq aor_pass has_augment
 
 :le:suna/|dw
 :vb:suna/idein w_stem pres inf act
@@ -880,9 +881,13 @@
 @ 3rd sg plup ind pass
 ;va,-et 
 :vb:ai)reu/menon ew_pr pres part mid acc sg masc epic Hes.
+:vs:h)/irhk perf_act
+:vs:h)/irh perfp_vow
+#adscript woes
 
 :le:a)naire/w
 :vb:o)nne/lhn aor2 aor inf act aeolic
+:vb:o)ne/lwn aor2 aor part act masc nom voc sg aeolic
 
 :le:ai)/rw
 :de:) airw
@@ -922,6 +927,9 @@
 ;va,-ht
 :vs:ai)sqhq aor_pass
 :vs:ai)sq w_stem mp attic later
+:vs:h)/isqh perfp_vow
+#adscript troubles
+:vs:ai)sqanq aor_pass late
 
 :le:a)i/sqw
 :vs:a)i+sq w_stem
@@ -955,6 +963,7 @@
 #:de:a) ss pres
 #;pr,-tt attic
 :vs:a)tt w_stem ss attic
+:vs:h)=ic aor1 has_augment
 
 :le:a)isto/w
 :de:a)i+st ow_denom
@@ -994,6 +1003,7 @@
 ;pp
 :vb:ai)tei=sai ew_pr pres ind mp 2nd sg late
 :vs:ai)t emi_pr aeolic pres ind
+:vb:ai)th/meqa emi_pr doric 1st pl pres ind mp
 
 :le:ai)tia/zomai
 :de:ai)ti azw pass
@@ -1322,7 +1332,7 @@
 :le:a)leei/nw
 :de:a)^le einw
 ;pr
-;ao,inf,act,late
+;ao
 
 :le:a)lei/fw
 :vs:a)lhli^f perf_act attic_redupl
@@ -2263,11 +2273,16 @@
 :de:a)nnib izw
 
 :le:a)noi/gnumi
-:de:a)noig reg_conj rpb:a)na/
-;pr imperf ind act rare
+#:de:a)noig reg_conj rpb:a)na/
+#;pr imperf ind act rare
+#;ao
+#@ ionic unaugmented
+:vs:a)noig  aor2_pass late
+:de:a)noig reg_conj late
+;pr 
 ;ao
-@ ionic unaugmented
-:vs:a)noig rpb:a)na/ aor2_pass
+;ap
+;pp
 
 :le:a)nokwxeu/w
 :de:a)nokwx euw
@@ -2484,7 +2499,7 @@
 :de:a)gxon izw
 
 :le:ai)geiro/omai
-:de:ai)geir ow_denom pass
+:de:ai)geir ow_denom comp_only
 
 :le:a)kanqi/zw
 :de:a)kanq izw
@@ -3165,9 +3180,6 @@ moving to r(a/ssw
 :le:a)spalieu/w
 :de:a)spali euw
 
-:le:a)spido/omai
-:de:a)spi^d ow_denom pass
-
 :le:a)spido/w
 :de:a)spi^d ow_denom comp_only
 
@@ -3615,14 +3627,15 @@ moving to r(a/ssw
 :vs:a)^x w_stem pass
 :vs:a)kax aor2,redupl
 @ aor inf act
-@ 3rd pl aor ind mp epic unaugmented
+@  aor ind mp epic unaugmented
+:vb:a)ka/xontai w_stem pres ind mp late epic
 :de:a)kax ev_stem attic_redupl
 ;fu,-hs
 ;ao,-hs epic unaugmented
 :de:a)x numi pass
 ;pr
-:vs:a)kaxh ath_primary pass
-:vs:a)kaxh perfp_vow,pass opt
+:vs:a)kaxh perfp_vow mp
+#:vs:a)kaxh perfp_vow opt
 -@ 3rd sg perf ind
 -@ perf inf
 :vs:a)kaxe ath_primary part pass perf
@@ -3635,6 +3648,7 @@ moving to r(a/ssw
 @ end:eu 2nd sg pres imperat pass
 :vs:a)kaxei perfp_vow  end:ato  3rd pl plup ind pass epic unaugmented
 :vs:a)kaxh perfp_vow  end:ato  3rd pl plup ind pass epic unaugmented
+:vb:a)ka/xhsqai perfp_vow perf inf mp epic 
 
 :le:a)xe/w2
 :de:a)^x ew_denom pres act  poetic
@@ -4039,6 +4053,8 @@ moving to r(a/ssw
 
 :le:bde/w
 :de:bd ev_stem
+:vb:bdh=si emi_pr pres ind act 3rd sg
+#to line up with pres xainei
 
 :le:bdu/llw
 :de:bd ullw
@@ -4257,7 +4273,7 @@ moving to r(a/ssw
 :de:blep reg_conj
 ;pr
 ;fu mid
-:fu act late
+;fu act late
 ;ao
 ;ap
 ;va,-t
@@ -4291,6 +4307,8 @@ moving to r(a/ssw
 @ opt end:eie
 ;ap
 ;pf
+:vs:blu_z w_stem late
+:vs:blu_s aor1 late
 
 :le:blusta/nw
 :vs:blustan w_stem
@@ -4395,12 +4413,13 @@ moving to r(a/ssw
 @ imperf ind act epic unaugmented
 @ imperf ind mp ionic unaugmented iterative 3rd pl
 :de:bosk e_stem
+;pr act late
 ;fu,-hs
 @ mid
 ;ao,-hs
 ;ap,-hq
 ;va,-ht
-:vs:bosk reg_fut mid doric end:eu=mai
+:vs:boskhs ew_fut doric mid
 
 :le:bostruxo/omai
 :de:bostrux ow_denom
@@ -4601,6 +4620,7 @@ moving to r(a/ssw
 :le:bro/xw
 :de:brox reg_conj
 ;ao
+;ap comp_only
 ;pf epic
 :vs:brox aor2_pass comp_only epic
 @ end:en 3rd pl epic
@@ -4672,6 +4692,7 @@ moving to r(a/ssw
 
 :le:bussodomeu/w
 :de:busso-dom euw
+:de:busso-dom ew_denom late
 
 :le:busso/w
 :de:buss ow_denom
@@ -4938,8 +4959,10 @@ moving to r(a/ssw
 ;ao mid
 @ end:o/meqa aor subj mid 1st pl short_subj
 @ end:etai aor subj mid 3rd sg short_subj
+;ap,-sq
 ;pp
 ;va,-st
+:vb:geu/meqa w_stem pres ind mp 1st pl
 
 :le:gefuri/zw
 :de:gefu_r izw
@@ -5491,8 +5514,9 @@ moving to r(a/ssw
 :le:dakrurroe/w
 :de:dakrurro ew_denom
 
-:le:dakruxe/wn
-:vs:dakru-xe w_stem part act
+:le:dakruxe/w
+:de:dakrux ev_stem
+;pr,evw_pr
 
 :le:dakru/w
 :de:dakru_ reg_conj
@@ -5521,6 +5545,7 @@ moving to r(a/ssw
 @ part aor
 ;pp,-h perfp_vow
 @ end:ato
+;pp,-a_ perfp_vow doric
 ;va,-ht
 :vs:da^m aor2_pass
 @ unaugmented epic
@@ -5644,6 +5669,7 @@ moving to r(a/ssw
 
 :le:dafnhfore/w
 :de:dafnh-for ew_denom
+:de:dafno-for ew_denom late
 
 :le:dayileu/omai
 :de:dayil euw
@@ -5785,6 +5811,7 @@ moving to r(a/ssw
 :le:deilai/nw
 :de:deil ainw
 ;pr
+;ap late
 
 :le:deilia/w
 :de:deil iaw_denom
@@ -6094,6 +6121,10 @@ moving to r(a/ssw
 #wrong dew for this one
 :vb:e)de/o ew_pr imperf mid ind 2nd sg
 #Budé
+:vb:deu=mai ew_pr pres ind mid 1st sg contr rare
+:vb:deu/menon ew_pr pres mid part masc acc sg rare
+:vb:deu/menon ew_pr pres mid part neut nom acc voc pl rare
+:vb:deume/na ew_pr pres mid part fem nom voc sg rare
 
 :le:dhqu/nw
 :vs:dhqun w_stem
@@ -6381,6 +6412,7 @@ moving to r(a/ssw
 :vs:did ow_pr late
 :vb:doi= omi_aor aor opt act 3sg comp_only needs_accent late
 :vs:dws aor1 late
+:vb:di/dwn omi_pr pres inf act aeolic
 
 :le:di/emai
 :vs:di emi_pr
@@ -6437,6 +6469,9 @@ moving to r(a/ssw
 
 :le:dike/w
 :de:dik ew_denom comp_only
+
+:le:a)ntidike/w
+:de:a)ntidik ew_denom
 
 :le:dikorrafe/w
 :de:di^korra^f ew_denom
@@ -6664,6 +6699,7 @@ moving to r(a/ssw
 ;pf
 ;pp
 :vs:dokei w_stem e_stem opt epic
+:vb:doke/hs emi_pr aeolic poetic 2nd sg pres ind act
 
 :le:dokima/zw
 -:vs:dokimaz w_stem
@@ -6862,6 +6898,9 @@ moving to r(a/ssw
 
 :le:drosi/zw
 :de:dros izw
+
+:le:druotome/w
+:de:druotom ew_denom
 
 :le:dru/ptw
 -:vs:drupt w_stem
@@ -7322,6 +7361,7 @@ moving to r(a/ssw
 ;ao,-hs epic unaugmented
 ;pf,-hk
 ;va,-ht
+:vs:e)qel emi_pr aeolic act
 
 :le:e)qhmologe/w
 :de:e)qhmo-log ew_denom
@@ -7737,7 +7777,7 @@ moving to r(a/ssw
 ;ao,-hr part
 
 :le:e)linu/w
-:de:e)li_nu reg_conj
+:de:e)li_nu_ reg_conj
 ;pr
 ;fu
 ;ao
@@ -7882,6 +7922,8 @@ moving to r(a/ssw
 @ mid
 ;ao,-es
 ;ao,-ess epic unaugmented
+;ap,-eq
+@ fut
 :vb:e)me/twsan ew_pr 3rd pl pres act imperat late
 
 :le:e)mnh/muke
@@ -8235,6 +8277,7 @@ moving to r(a/ssw
 ;pf
 ;pp
 #hall of shame
+:de:ta_d euw comp_only
 
 :le:xeire/w
 :de:xeir ew_denom  comp_only
@@ -8290,8 +8333,9 @@ moving to r(a/ssw
 @ fut
 ;ao,-as
 @ mid
-;ao,-ass,epic  3rd sg
+;ao,-ass,epic ind mid
 @  3rd sg unaugmented
+@ 2nd sg
 
 :le:e)rani/zw
 -:vs:e)ra^niz w_stem
@@ -8718,7 +8762,7 @@ moving to r(a/ssw
 :vs:e)rhs aor1 mid late comp_only
 
 :le:e(rpu/zw
-:de:e(rp uzw
+:de:e(rp uzw syll_aug
 ;pr
 
 :le:e(rpeto/omai
@@ -8738,6 +8782,11 @@ moving to r(a/ssw
 :de:e(rpu^ reg_conj attic syll_aug
 ;ao
 @ inf act
+:de:e)rp reg_conj syll_aug
+;pr
+
+:le:prose/rpw
+:vs:poqerp w_stem doric
 
 :le:e)/rrw
 :vs:e)rr w_stem
@@ -9315,6 +9364,7 @@ moving to r(a/ssw
 @ end:e/menai  aor inf act epic
 :vs:eu(r aor1,syll_aug,late
 :vb:eu(re/ aor2 2nd sg aor imperat act 
+:vs:eu)r aor2 aeolic
 
 :le:eu)roe/w
 :de:eu)ro ew_denom
@@ -9415,6 +9465,7 @@ moving to r(a/ssw
 ;ap,-anq
 ;ap,-anq fut
 ;pp
+:vs:eu)fragk perf_act late
 
 :le:eu)xariste/w
 :de:eu)xa^rist ew_denom
@@ -9626,6 +9677,7 @@ moving to r(a/ssw
 :de:z o_stem ionic
 ;pp,-w
 :vb:zh=qi ath_primary 2nd sg pres imperat act
+:vs:z aw_pr pres opt act
 
 :le:zeughlate/w
 :de:zeughla^t ew_denom
@@ -9747,17 +9799,16 @@ moving to r(a/ssw
 :de:zwnnu_ reg_conj
 ;pr
 
-:le:zw|ogone/w
+:le:zwogone/w
+:de:zwogon ew_denom
 :de:zw|ogon ew_denom
 
 :le:zwoqete/w
 :de:zwo-qet ew_denom
 
-:le:zw|opoie/w
-:de:zw|o-poi ew_denom
-
-:le:zwopoie/w2
+:le:zwopoie/w
 :de:zwo-poi ew_denom
+:de:zw|o-poi ew_denom
 
 :le:zwpone/w
 :de:zw-pon ew_denom
@@ -10433,6 +10484,11 @@ moving to r(a/ssw
 ;pr,mid,attic
 ;fu,-eus mid
 ;pr,-ei epic,act
+;ao,-eus rare
+:vb:e)/qoun ew_pr imperf ind act 3rd pl late
+
+:le:e)piprosqe/w
+:vs:e)piprosq ew_pr
 
 :le:qewre/w
 :de:qewr ew_denom
@@ -10603,13 +10659,13 @@ moving to r(a/ssw
 :vs:teqnh perf_act perf part act
 :vs:teqna perf_act perf part act doric
 :vs:teqnei perf_act perf part act
+:vs:teqnei perf2_act perf part act
 :vs:teqnhc fut_perf
 @ attic act
 :vb:teqnacou=mai fut_perf fut_perf ind mid 1st sg
 :vs:qnh/isk w_stem
 #:vs:qnh/|sk w_stem
 #catching some adscripts maybe
-:vb:teqnhw/s perf2_act perf part  epic comp_only
 
 :le:qoa/zw
 :de:qo azw
@@ -11144,6 +11200,13 @@ moving to r(a/ssw
 :le:i)kma/zw
 :de:i)km azw
 
+:le:i)kmai/nw
+:de:i)km ainw
+;pr
+;ao
+;ap
+:de:i(km ainw comp_only
+
 :le:i)kma/w
 :de:i)km aw_denom comp_only
 
@@ -11163,6 +11226,7 @@ moving to r(a/ssw
 :vb:i(/katai perfp_g 3rd pl perf ind mp ionic
 :vs:i)^k aor2 aeolic
 :de:i)kn e_stem aeolic
+:vb:i(/keuso aor2 doric imperat 2nd sg mid
 
 :le:i)ktai/nomai
 :de:i)kt ainw epic comp_only
@@ -11380,9 +11444,9 @@ moving to r(a/ssw
 ;pr
 
 :le:i(/sthmi
-:de:i(st aw_denom
-;pr ionic
-;pr late
+:vs:i(st aw_pr
+@ pr ionic act
+@ pr late
 
 #:le:i(/sthmi
 #:de:i(st a_stem
@@ -11465,8 +11529,8 @@ moving to r(a/ssw
 :vs:e(sthc fut_perf act
 @ mid
 :vs:e(sta perfp_vow
-:vb:ste/atai perfp_vow ionic no_redupl 3rd pl ind mp perf
-:vb:ste/ato perfp_vow ionic no_redupl 3rd pl ind mp plup
+-:vb:ste/atai perfp_vow ionic no_redupl 3rd pl ind mp perf
+-:vb:ste/ato perfp_vow ionic no_redupl 3rd pl ind mp plup
 :vb:sth/omen ath_primary 1st pl subj pres act epic
 :vb:sth/eton ath_primary 3rd dual subj pres act epic
 -:vb:i(/sta ami_pr pres imperat 2nd sg epic causal
@@ -12184,7 +12248,8 @@ moving to r(a/ssw
 :vb:kh/atai ath_primary 3rd pl pres ind mp poetic late
 #orphic
 :vb:khtai ath_primary 3rd sg pres subj mp aeolic
-
+:vb:ke/hntai ath_primary 3rd pl pres subj mp late
+:vb:ke/antai ath_primary 3rd pl pres ind mp late
 
 :le:pro/skeimai
 :vb:pro/skeai w_stem 2nd sg pres ind mp ionic late
@@ -12363,7 +12428,7 @@ moving to r(a/ssw
 ;ao,-as
 ;ao,-as unaugmented poetic
 ;ao,-ass unaugmented epic
-;ao,-ass mid
+;ao,-ass
 ;ao,-ass mid 3rd sg epic unaugmented
 ;pp,perfp_s
 ;ap,-asq aor_pass
@@ -12405,6 +12470,7 @@ moving to r(a/ssw
 @ ionic
 ;ao,-a_n
 ;ao,-hn ionic
+;ap
 ;pf,-agk
 :vs:kekerdak perf_act
 
@@ -12418,6 +12484,7 @@ moving to r(a/ssw
 
 :le:kerotupe/w
 :de:kero-tu^p ew_denom
+:de:kerw-tu^p ew_denom late
 
 :le:keroutia/w
 :de:kerout iaw_denom
@@ -12439,7 +12506,7 @@ moving to r(a/ssw
 ;pr
 ;fu
 ;ao
-:vs:kuq w_stem late
+#:vs:kuq w_stem late
 
 :le:kefalaio/w
 :de:kefa^lai ow_denom
@@ -12711,7 +12778,8 @@ moving to r(a/ssw
 :vs:keklhg perf2_act,part,epic
 @ nom masc pl
 :vs:keklhg w_stem part act epic
-:vs:glaz w_stem Pind.
+#:vs:glaz w_stem Pind.
+#separate for transparency
 -:vs:keklagc fut_perf mid
 :vs:kekla_g perf_act doric
 
@@ -13754,6 +13822,8 @@ moving to r(a/ssw
 ;pp,-h
 ;va,-hm wn_on
 ;va,-a_m wn_on
+:vs:kta_s aor1 mid doric
+
 :vb:e)kte/atai perfp_vow 3rd pl perf ind mp ionic
 :vb:e)kte/ato perfp_vow 3rd pl plup ind mp ionic
 :vb:kekth=sqe perfp_vow 2nd pl perf subj mp attic
@@ -13945,7 +14015,9 @@ moving to r(a/ssw
 ;ao
 ;ap,-sq
 @ fut
+;pf
 ;pp perfp_s
+:vs:kekuli perfp_s
 :de:ku^lind ew_denom
 
 :le:kuli/w
@@ -15595,6 +15667,8 @@ moving to r(a/ssw
 ;pr
 ;pr end:o/wn epic part
 :vs:meidiais aor1 aeolic
+:vs:meidi ami_pr
+:vb:meidi/ai ami_pr pres ind act 3rd sg
 
 :le:meili/ssw
 :de:meili ss
@@ -15960,7 +16034,8 @@ moving to r(a/ssw
 
 :le:mhruka/omai
 :de:mhruk aw_denom
-:de:ma_ruk a_stem mp comp_only pres doric
+:de:ma_ruk a_stem pres doric
+:de:ma_ruk izw doric
 
 :le:mhru/omai
 :de:mhru_ reg_conj mp
@@ -16059,22 +16134,22 @@ moving to r(a/ssw
 @ part act
 ;pr w_stem
 ;fp
-;ap
-;pp
+
 :de:mi_g reg_conj
 ;fu
 ;ao
 @ aor inf act
-;ap
 ;fp
 ;pp
 :de:mig reg_conj
 ;ao
+;ap
 ;pp
 @ 3rd sg epic plup unaugmented
 @ end:xatai 3rd pl ionic
 ;va,-t
 ;va,hs_es
+:vs:memix perf_act late
 :de:smig reg_conj late
 :de:smig numi late
 ;pr
@@ -16130,6 +16205,7 @@ moving to r(a/ssw
 @ imperf epic 3rd pl unaugmented
 ;pr,-hsk poetic
 ;pr,-h|sk pres_redupl
+;pr,-a_sk pres_redupl
 ;fu,-hs
 @ mid
 ;fu,-a_s,doric,aeolic
@@ -16154,9 +16230,10 @@ moving to r(a/ssw
 
 :le:a)namimnh/skw
 :vs:o)mnais aor1 aeolic
-:vs:one)mnais aor1 aeolic has_augment
+:vs:o)nemnais aor1 aeolic has_augment
 :vs:o)mnasq aor_pass
 :vs:a)mmnhs reg_fut
+:vs:o)mmimna_sk w_stem mp aeolic
 
 :le:mi/mnw
 :de:mn reg_conj syncope
@@ -16353,9 +16430,6 @@ moving to r(a/ssw
 :le:morfa/zw
 :de:morf azw
 
-:le:morfa/w
-:de:morf aw_denom
-
 :le:morfi/zw
 :de:morf izw comp_only
 
@@ -16402,6 +16476,11 @@ moving to r(a/ssw
 :le:moxle/w
 :de:moxl ew_denom
 
+:le:mudai/nw
+:de:mud ainw
+;pr
+;ao
+
 :le:muda/w
 :de:mu^d aw_denom
 
@@ -16419,8 +16498,8 @@ moving to r(a/ssw
 :le:muza/w
 :de:muz aw_denom
 :de:muz ew_denom comp_only
-:de:m uzw
-;pr
+:vs:muz w_stem 
+
 
 :le:mu/zw
 :de:m uzw
@@ -16769,6 +16848,8 @@ moving to r(a/ssw
 @ fut
 ;pp,-h perfp_vow
 ;va,-ht
+;ap,-eq late
+@ fut
 
 :le:ne/omai
 :vs:n ew_pr,mp,poetic
@@ -16788,11 +16869,8 @@ moving to r(a/ssw
 
 :le:neosseu/w
 :de:neoss euw
-:de:neott euw
-
-:le:neossotrofe/omai
-:de:neosso-trof ew_denom pass
-:de:neotto-trof ew_denom pass attic
+:de:noss euw ionic
+:de:neott euw attic
 
 :le:neourge/w
 :de:neourg ew_denom
@@ -17029,12 +17107,6 @@ moving to r(a/ssw
 
 :le:noshleu/w
 :de:noshl euw
-
-:le:nosseu/w
-:de:noss euw
-
-:le:nossopoie/omai
-:de:nosso-poi ew_denom
 
 :le:nossotrofe/w
 :de:nosso-trof ew_denom
@@ -17438,6 +17510,7 @@ moving to r(a/ssw
 :vs:e)w|c fut_perf
 :vs:o)eig w_stem aeolic
 :vs:o)i+g w_stem aeolic
+:vs:o)i+xq aor_pass poetic late
 
 :le:oi)da/nw
 :de:oi)d anw
@@ -17634,6 +17707,9 @@ moving to r(a/ssw
 :vb:w)/|mhn w_stem mp 1st sg imperf ind syncope
 :vb:oi)w= w_stem 1st sg pres ind act laconian doric
 :vb:w)/|meqa w_stem  mp  1st pl  imperf  ind syncope
+:vs:w)i+s aor1 late poetic
+:vs:oi)iss aor1 late poetic
+:vs:oi)is aor1 late poetic
 
 :le:oi)o/omai
 :vs:oi)wq aor_pass
@@ -17857,6 +17933,7 @@ moving to r(a/ssw
 ;ao
 ;ao epic 3rd sg opt end:eien
 :de:a(mart ew_denom
+:de:u(mart ew_denom
 
 :le:o)mbre/w
 :de:o)mbr ew_denom
@@ -18285,6 +18362,7 @@ moving to r(a/ssw
 ;pp,-a_ perfp_vow syll_aug r_e_i_alpha
 #added comp_only to curtail oy- parses as aor. 
 :vs:o)r emi_pr aeolic
+:vs:o)r ami_pr aeolic
 :vs:o)r aw_pr aeolic
 :vs:o(r emi_pr aeolic
 :vb:o)/rhmmi emi_pr aeolic 1st sg pres ind act
@@ -18293,6 +18371,7 @@ moving to r(a/ssw
 :le:prosora/w
 :vs:poqor emi_pr doric aeolic
 :vs:poqor aw_pr doric aeolic
+:vs:poqor ew_pr doric aeolic part
 
 :le:o(re/w
 :de:o(r ew_denom comp_only
@@ -18813,7 +18892,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 :de:o)fru aw_denom
 
 :le:o)fruo/omai
-:de:o)fru ow_denom pass
+:de:o)fru ow_denom
 
 :le:o)xeteu/w
 :de:o)xet euw
@@ -18844,6 +18923,10 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 
 :le:o)xle/w
 :de:o)xl ew_denom
+:vs:o)xl emi_pr aeolic
+
+:le:e)noxle/w
+:vb:e)nno/xlhs emi_pr 2nd sg pres ind act aeolic
 
 :le:o)xli/zw
 :de:o)xl izw
@@ -18899,6 +18982,11 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 
 :le:pagkratia/zw
 :de:pagkra^ti azw
+
+:le:paqai/nw
+:de:paq ainw
+;pr
+;ao
 
 :le:paqe/w
 :de:pa^q ew_denom comp_only
@@ -19211,6 +19299,9 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 :de:patronom ew_denom mp
 #pr only
 
+:le:patrotupte/w
+:de:patrotupt ew_denom
+
 :le:pau/w
 -:vs:pepaus fut_perf mid
 :de:pau reg_conj
@@ -19476,6 +19567,8 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 @ 3rd sg end:eto imperf
 @ 3rd pl end:onto imperf unaugmented
 @ part mid
+@ 3rd pl end:eun imperf late
+#porph
 
 :le:pempa/zw
 :de:pemp azw
@@ -19611,6 +19704,10 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 #trying to capture pardh/somai
 :vs:pepord perf_act
 @ plup end:ein unaugmented
+
+:le:a)pope/rdomai
+:vb:a)popardei= ew_pr pres ind act 3rd sg late
+#blocking dew readings
 
 :le:pe/rqw
 :vs:pra^q aor2
@@ -19788,6 +19885,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 @ 3rd pl end:en epic unaugmented
 ;va
 ;va,hs_es
+:vb:e)pa/ca aor1 aor mid ind 2nd sg doric
 
 :le:phda/w
 :de:phd aw_denom
@@ -19883,7 +19981,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 :de:pi^qa^n ow_denom
 
 :le:piqhki/zw
-:de:pi^qhk izw comp_only
+:de:pi^qhk izw
 
 :le:piqhkofage/w
 :de:pi^qhko-fa^g ew_denom
@@ -19977,6 +20075,8 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 ;ap,-hsq
 ;pp,-h perfp_s
 ;fp,-hs mid
+:vs:pimpr aw_pr late
+:vs:pipr aw_pr late
 
 :le:pino/omai
 :de:pi^n ow_denom mp
@@ -20467,6 +20567,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 :vb:po/hmmen emi_pr pres ind act 1st pl aeolic
 #:vb:poh/menoi emi_pr pres mp part masc nom voc pl
 :vs:pepohm perfp_vow perf mp part aeolic
+:vb:po/h|s ew_pr pres subj act 2nd sg aeolic
 
 :le:poiki/llw
 :de:poik illw
@@ -20686,6 +20787,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 ;ap fut
 ;ap
 ;pp
+:vs:poreus ew_fut mid doric
 
 :le:porqe/w
 :de:porq ew_denom
@@ -20868,9 +20970,12 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 
 :le:prhmai/nw
 :de:prhm ainw
+;pr
+;ao
 
 :le:prhni/zw
 :de:prhn izw
+:de:pra_n izw
 
 :le:pri/asqai
 #:de:pri a_stem
@@ -21061,6 +21166,9 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 ;pp perfp_s
 ;ap,-sq
 
+:le:a)poptu/w
+:vb:a)pu/ptusai aor1 aor inf act aeolic 
+
 :le:ptwska/zw
 :de:ptwsk azw
 
@@ -21145,6 +21253,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 @ imperat 2nd sg
 ;ao,aor2
 @ end:eu imperat 2nd sg aor mid epic
+:vs:peus ew_fut mid doric
 
 :le:puo/w
 :de:pu ow_denom
@@ -21293,6 +21402,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 
 :le:r(a|diourge/w
 :de:r(a|diourg ew_denom
+:de:r(adiourg ew_denom later
 
 :le:r(a/zw
 :vb:r(a/zwsi w_stem 3rd pl pres subj act
@@ -21373,6 +21483,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 
 :le:r(axi/zw
 :de:r(a^x izw
+:de:r(akk izw late
 
 :le:r(ayw|de/w
 :de:r(ayw|d ew_denom
@@ -21434,6 +21545,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 ;ao,-eus
 :vs:r(e ew_pr part mp poetic epic
 :vs:e)r)r( ew_pr has_augment
+:vb:e)\/rreun ew_pr imperf ind act 3rd pl
 
 :le:e)nre/w
 :vb:e)nrei= ew_pr 3rd sg pres ind act
@@ -21584,6 +21696,9 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 :de:a)rrix aw_denom
 :de:a)rix aw_denom
 #in Supp recognized as actual lemma
+
+:le:r(ogeu/w
+:de:r(og euw
 
 :le:r(ogxa/zw
 :de:r(ogx azw
@@ -21849,7 +21964,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 ;pp
 
 :le:saulo/omai
-:de:saul ow_denom pass
+:de:saul ow_denom
 
 :le:sauloprwktia/w
 :de:saulo-prwkt iaw_denom
@@ -22088,8 +22203,17 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 :le:si/zw
 :de:s izw
 
+:le:sikxai/nw
+:de:sikx ainw
+;pr
+;ao,-a_n late
+;ao,-hn
+;ap
+
 :le:sillai/nw
 :de:sill ainw
+;pr
+;ao
 :de:sill ow_denom
 
 :le:simbleu/w
@@ -22251,7 +22375,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 :de:skelet ow_denom
 
 :le:skeli/zw
-:de:skel izw comp_only
+:de:skel izw
 
 :le:ske/llw
 :de:sk ellw
@@ -22392,6 +22516,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 
 :le:skirta/w
 :de:skirt aw_denom
+:vs:skirta_s ew_fut doric
 
 #:le:sklh=nai
 #:de:skl a_stem
@@ -23566,6 +23691,7 @@ vb:o)nnw/rinne w_stem imperf ind act 3sg aeolic
 :le:sfendona/w
 :de:sfendon aw_denom
 :de:sfendon ew_denom late
+:de:sfendon izw late
 
 :le:sfeteri/zw
 :de:sfeter izw
@@ -24440,6 +24566,9 @@ s 3rd sg
 :vb:tiqe/amen emi_pr 1st pl pres ind act late
 :vb:qh=nai emi_aor aor inf act late
 :vs:qhs aor1 late
+:vb:qoi=en emi_aor aor opt act 3rd pl late
+:vb:qou= emi_aor aor mid imperat 2nd sg 
+:vb:qoi=o emi_aor aor opt mid 2nd sg late
 
 :le:tiqhne/w
 :de:ti^qhn ew_denom
@@ -24846,7 +24975,7 @@ s 3rd sg
 :vs:tetraf perf_act
 :vs:tra^p aor2_pass
 @ fut
-:vs:trafq  aor_pass aor inf pass ionic
+:vs:trafq  aor_pass ionic
 :vs:tetra perfp_p
 @ 3rd sg perf imperat pass
 @ 3rd sg plup ind pass
@@ -24883,7 +25012,7 @@ s 3rd sg
 @ epic unaugmented
 @ fut
 @ end:en 3rd pl
-#:vs:trafq aor_pass
+#:vs:trafq aor_pass trepw!
 :vs:teqra perfp_p
 :vb:te/trafqe perfp_p 2nd pl perf ind mp
 :vb:tetra/fqai perfp_p perf inf mp
@@ -24891,7 +25020,7 @@ s 3rd sg
 :de:tra^f reg_conj
 ;pr doric
 ;va,hs_es
-;ap
+#;ap trepw!
 :de:qra^f reg_conj
 ;pp
 @ inf
@@ -25212,10 +25341,13 @@ s 3rd sg
 #grammarians 
 :vb:tetu/pontes perf2_act perf part act masc nom pl
 #and Callimachus
+:vs:tupthq aor_pass late
+
 
 :le:turanneu/w
 :de:tu^rann euw
 :de:tu^rann ew_denom
+:de:tu^rannhsei w_stem desiderative
 
 :le:turanni/zw
 :de:tu^rann izw
@@ -25231,10 +25363,14 @@ s 3rd sg
 
 :le:tureu/w
 :de:tu_r euw
+:de:tu_r ew_denom
 
 :le:turi/sdw
 :de:tu_ri izw
 ;pr,-isd doric
+
+:le:turo/w
+:de:tu_r ow_denom
 
 :le:turopoie/w
 :de:tu_ro-poi ew_denom
@@ -25299,6 +25435,7 @@ s 3rd sg
 ;ao,-hn ionic
 ;ap
 ;pp late
+:vs:u)giain w_stem ionic rare
 
 :le:u(grai/nw
 :de:u(gr ainw r_e_i_alpha
@@ -25353,6 +25490,7 @@ s 3rd sg
 :vs:u(^lass w_stem
 :vs:u(^lask w_stem
 :vs:u(^lac aor1 late
+:vs:u)^lakt ew_pr rare ionic
 
 :le:u(la/w
 :de:u(^l aw_denom
@@ -25464,6 +25602,7 @@ s 3rd sg
 :le:u(ptia/w
 :vs:u(pti aw_pr pres part epic act
 :vb:u(ptia/h|si aw_pr 3rd sg  pres subj act epic
+:vs:u(pti aw_pr comp_only
 
 :le:u(ptio/w
 :de:u(pti ow_denom
@@ -25740,10 +25879,10 @@ s 3rd sg
 :de:fer reg_conj
 ;va,-t
 :vs:oi)s reg_fut
-@ end:w= doric
 @ end:eu=mes 1st pl fut ind act doric
 @ mid
-@ end:e/men w_stem pres inf act epic
+@ end:e/men w_stem  inf act epic
+:vs:oi)s ew_fut doric
 :vs:oi)s w_stem,epic,pres,imperat,act 2nd sg
 @ 3rd sg
 @ 3rd pl
@@ -25880,6 +26019,7 @@ s 3rd sg
 ;ap
 ;va
 :vs:e)fqe perfp_gg
+:vs:fqegc ew_fut mid doric
 
 :le:fqeiria/w
 :de:fqeir iaw_denom
@@ -25947,6 +26087,10 @@ s 3rd sg
 ;ap
 @ 3rd pl end:en epic
 :vs:fqeis aor1 epic Hes.
+:vs:fqeis reg_fut epic Hes.
+:vb:fqei=sqai ath_secondary aor inf mid epic
+:vb:fqei=to ath_secondary aor opt mid 3rd sg epic
+:vb:fqei/sqw ath_secondary aor imperat mid 3rd sg epic
 
 :le:fqogga/zomai
 :de:fqogg azw
@@ -26011,6 +26155,10 @@ s 3rd sg
 :vs:e)fileesk w_stem late imperf ind has_augment
 :vb:filee/skw w_stem late pres ind act 1st sg
 #silly compound blocking
+:vs:filas aor1 doric
+:vs:filas reg_fut doric
+:vs:filaq aor_pass doric
+:vs:pefila perfp_vow doric
 
 :le:filhde/w
 :de:fi^lhd ew_denom
@@ -26117,6 +26265,8 @@ s 3rd sg
 ;fu,-as
 ;ao,-as
 ;pp,-a,perfp_s
+:vs:flass ew_fut doric
+:vs:flass aor1 doric
 :vs:flasq aor_pass
 
 :le:flebotome/w
@@ -26209,6 +26359,7 @@ s 3rd sg
 @ end:en 3rd pl ind epic unaugmented
 @ fut
 ;pp
+:vs:fobaq aor_pass doric
 
 :le:foiba/zw
 :de:foib azw
@@ -26255,7 +26406,7 @@ s 3rd sg
 :de:for azw comp_only
 
 :le:forbio/omai
-:de:forbi ow_denom pass comp_only
+:de:forbi ow_denom comp_only
 
 :le:fore/w
 :de:for ew_denom frequentative
@@ -26272,6 +26423,7 @@ s 3rd sg
 ;fu,-es late
 ;ao,-es late
 :vb:forh/mmeqa emi_pr aeolic pres ind mp 1st pl
+:vs:for emi_pr
 
 :le:fori/zw
 :de:for izw comp_only
@@ -26422,6 +26574,7 @@ s 3rd sg
 
 :le:frone/w
 :de:fron ew_denom
+;pr
 ;pr epic subj sg end:e/h|si
 ;pr epic imperf end:eon unaugmented
 ;fu
@@ -26637,7 +26790,7 @@ s 3rd sg
 :le:fwne/w
 :de:fwn ew_denom
 :de:fwn a_stem doric
-;ao,-a_s,3rd,sg,ind
+;ao,-a_s
 :vs:fwnais aor1 aeolic
 
 :le:fwra/w
@@ -27192,9 +27345,11 @@ s 3rd sg
 ;ao,-hs mid
 ;ap,-hsq
 ;va,-hst 
+:vs:xrhs ew_fut mid doric
 :vs:xre w_stem,mid,ionic
 :vb:xre/wntai aw_pr metathesis 3rd pl pres ind mp
 :vb:e)xre/wnto aw_pr metathesis 3rd pl imperf ind mp
+:vs:kexrhs fut_perf mid
 
 :le:a)poxra/w
 :vb:a)po/xrh aw_pr 3rd sg pres ind act
@@ -27287,6 +27442,8 @@ s 3rd sg
 :vs:xrhz w_stem
 :vs:xrhd w_stem doric
 #merged
+:de:xrh/iz reg_conj
+#sigh
 
 :le:xrhi/skomai
 :de:xrhi skw mp frequentative
@@ -27342,6 +27499,8 @@ s 3rd sg
 
 :le:xroi/zw
 :de:xro izw
+:vs:xroic ew_fut mid doric
+:de:xroi izw epic late
 
 :le:xrone/w
 :de:xron ew_denom comp_only
@@ -27716,7 +27875,7 @@ s 3rd sg
 
 
 :le:w)/|zw
-:de:w) izw
+:vs:w)|z w_stem
 :vb:w)/izei w_stem pres ind act 3rd sg
 
 
@@ -27738,14 +27897,10 @@ s 3rd sg
 #not seeing the correct way today without ridiculous overgenerating
 
 :le:w)/zw
-:de:w)z  reg_conj
-;pr
+:vs:w)z  w_stem
 
 :le:w)/|zw
-:de:w)|z reg_conj
-;pr
-;fu
-;ao
+:vs:w)|z w_stem
 
 :le:w)qe/w
 :de:w)q reg_conj

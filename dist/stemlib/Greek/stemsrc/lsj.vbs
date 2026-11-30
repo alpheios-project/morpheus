@@ -238,12 +238,16 @@
 
 :le:a)eqlofore/w
 :de:a)eqlofor ew_denom
+:de:a)qlofor ew_denom late
 
 :le:a)eiloge/w
 :de:a)eilog ew_denom
 
 :le:a)eri/zw
 :de:a)er izw
+
+:le:a)eromuqe/w
+:de:a)eromuq ew_denom
 
 :le:a)eronome/w
 :de:a)eronom ew_denom
@@ -1144,8 +1148,8 @@
 #:de:a)ntapor ew_denom
 #
 :le:a)nte/so
-:vb:a)/nteso aor2 2nd sg aor imper mid 
-:vb:a)nte/so aor2 2nd sg aor imper mid
+:vb:a)/nteso aor2 2nd sg aor imperat mid 
+:vb:a)nte/so aor2 2nd sg aor imperat mid
 #gloss; compound cleanup
 
 :le:a)ntigoni/zw
@@ -1233,9 +1237,8 @@
 :de:a)palfit izw
 #no aug
 
-:le:a)parreno/w
-:de:a)parren ow_denom
-#no aug
+:le:a)pamfi/skw
+:vs:a)pamfisk w_stem
 
 :le:a)pateu/w
 :de:a)pat euw
@@ -2578,9 +2581,6 @@ moved bc ana- only shows up in tmesis
 :le:bursotome/w
 :de:bursotom ew_denom
 
-:le:bussodomeu/w
-:de:bursodom ew_denom
-
 :le:bohqe/w
 :de:bwq ew_denom
 
@@ -2796,7 +2796,7 @@ moved bc ana- only shows up in tmesis
 :de:gigglum ow_denom
 
 :le:gla/zw
-:de:gl azw
+:vs:glaz w_stem
 
 :le:glaka/w
 :de:glak aw_denom
@@ -2824,6 +2824,12 @@ moved bc ana- only shows up in tmesis
 
 :le:gluki/zw
 :de:gluk izw
+
+:le:glukologe/w
+:de:glukolog ew_denom
+
+:le:glukotrofe/w
+:de:glukotrof ew_denom
 
 :le:glukuqume/w
 :de:glukuqum ew_denom
@@ -3458,6 +3464,9 @@ moved bc ana- only shows up in tmesis
 :le:dixo/w
 :de:dix ow_denom
 
+:le:diyuxe/w
+:de:diyux ew_denom
+
 :le:diwnume/w
 :de:diwnum ew_denom
 #2
@@ -3471,6 +3480,7 @@ moved bc ana- only shows up in tmesis
 :le:dokimo/w
 :de:dokim ow_denom
 :vb:doki/mwmi omi_pr pres ind act 1st sg aeolic
+:vb:doki/moi omi_pr pres ind act 3rd sg aeolic
 
 :le:doko/w
 :de:dok ow_denom
@@ -5025,7 +5035,7 @@ check if this works for entelew
 :de:e)stekn ow_denom
 
 :le:e(stiarxe/w
-:de:e(stiarx ew_denom
+:de:e(stiarx ew_denom syll_aug
 
 :le:e(stiouxe/w
 :de:e(stioux ew_denom
@@ -5623,17 +5633,13 @@ check if this works for entelew
 :le:zwmopoie/w
 :de:zwmopoi ew_denom
 
-:le:zwogone/w
-:de:zwogon ew_denom
-
 :le:zwoqute/w
 :de:zwoqut ew_denom
+:de:zw|oqut ew_denom
 
 :le:zw|oplaste/w
 :de:zw|oplast ew_denom
-
-:le:zwopoie/w
-:de:zwopoi ew_denom
+:de:zwoplast ew_denom
 
 :le:zwotoke/w
 :de:zwotok ew_denom
@@ -5847,9 +5853,6 @@ check if this works for entelew
 
 :le:qeagwge/w
 :de:qeagwg ew_denom
-
-:le:qea/w
-:de:qe aw_denom
 
 :le:qeatromane/w
 :de:qeatroman ew_denom
@@ -6124,6 +6127,9 @@ check if this works for entelew
 
 :le:qurido/w
 :de:qurid ow_denom
+
+:le:qurokrouste/w
+:de:qurokroust ew_denom
 
 :le:qursa/zw
 :de:qurs azw
@@ -7800,6 +7806,8 @@ check if this works for entelew
 :le:krambali/zw
 :de:krambal izw
 
+:le:krana/w
+:vs:kranas aor1 doric comp_only
 :le:kranokope/w
 :de:kranokop ew_denom
 
@@ -8775,6 +8783,9 @@ check if this works for entelew
 :le:makroghra/w
 :de:makroghr aw_denom
 
+:le:makrohmereu/w
+:de:makrohmer euw
+
 :le:makrokatalhkte/w
 :de:makrokatalhkt ew_denom
 
@@ -8948,15 +8959,14 @@ check if this works for entelew
 
 :le:megaloerge/w
 :de:megaloerg ew_denom
-
-:le:megaloourge/w
-:de:megaloourg ew_denom
+:de:megalourg ew_denom
 
 :le:megalopoie/w
 :de:megalopoi ew_denom
 
 :le:megalorrhmone/w
 :de:megalorrhmon ew_denom
+:de:megalorhmon ew_denom
 
 :le:megalofwne/w
 :de:megalofwn ew_denom
@@ -9623,9 +9633,13 @@ check if this works for entelew
 
 :le:neossopoie/w
 :de:neossopoi ew_denom
+:de:neottopoi ew_denom attic
+:de:nossopoi ew_denom late
 
 :le:neossotrofe/w
 :de:neossotrof ew_denom
+:de:neottotrof ew_denom attic
+:de:nossotrof ew_denom late
 
 :le:neoxme/w
 :de:neoxm ew_denom
@@ -10776,6 +10790,9 @@ merge with w)le
 :le:paidonome/w
 :de:paidonom ew_denom
 
+:le:paidofqore/w
+:de:paidofqor ew_denom
+
 :le:paipala/w
 :de:paipal aw_denom
 
@@ -11759,8 +11776,9 @@ merge with w)le
 :le:praktikeu/omai
 :de:praktik euw
 
-:le:prani/zw
-:de:pran izw
+#:le:prani/zw
+#:de:pran izw
+#moved to prhnizw pace LSJ
 
 :le:prano/w
 :de:pran ow_denom
@@ -12140,6 +12158,9 @@ merge with w)le
 :le:r(aba/ssw
 :de:r(aba ss
 
+:le:r(abdeu/omai
+:de:r(abd euw
+
 :le:r(abdo/omai
 :de:r(abd ow_denom
 
@@ -12166,6 +12187,9 @@ merge with w)le
 
 :le:r(aketri/zw
 :de:r(aketr izw
+
+:le:r(akodute/w
+:de:r(akodut ew_denom
 
 :le:r(akofore/w
 :de:r(akofor ew_denom
@@ -12272,11 +12296,17 @@ merge with w)le
 :le:r(oizo/w
 :de:r(oiz ow_denom
 
+:le:r(ombe/w
+:de:r(omb ew_denom
+
 :le:r(ombo/w
 :de:r(omb ow_denom
 
 :le:r(omfa/zw
-:de:r(omf azw
+:de:r(omf azw 
+
+:le:r(opali/zw
+:de:r(opal izw 
 
 :le:r(ousi/zw
 :de:r(ous izw
@@ -12353,9 +12383,7 @@ merge with w)le
 
 :le:saikwne/w
 :de:saikwn ew_denom
-
-:le:saqri/zw
-:de:saqr izw
+:de:saikwn izw
 
 :le:sakeli/zw
 :de:sakel izw
@@ -13603,9 +13631,6 @@ merge with w)le
 
 :le:sfendiki/zw
 :de:sfendik izw
-
-:le:sfendoni/zw
-:de:sfendon izw
 
 :le:sfeteri/zomai
 :de:sfeter izw
@@ -14898,8 +14923,14 @@ merge with w)le
 :le:filerne/w
 :de:filern ew_denom
 
+:le:fileusebe/w
+:de:fileuseb ew_denom
+
 :le:filexqre/w
 :de:filexqr ew_denom
+
+:le:filhdone/w
+:de:filhdon ew_denom
 
 :le:filhteu/w
 :de:filht euw
@@ -15963,6 +15994,9 @@ merge with w)le
 :le:ywrofqalmia/w
 :de:ywrofqalm iaw_denom
 
+:le:w)atwqh/sw
+:vs:w)atwqhs reg_fut doric
+
 #:le:w)/|zw
 #:de:w) izw
 #:vb:w)/izei w_stem pres ind act 3rd sg 
@@ -16240,3 +16274,137 @@ merge with w)le
 :le:lagxa/nw
 :vb:lo/xon aor2 aor ind act 1st sg aeolic
 :vb:lo/xon aor2 aor ind act 3rd pl aeolic
+
+:le:a)ni/hmi
+:vb:o)ni/hsi emi_pr pres ind act 3rd sg aeolic
+
+#herodas
+:le:ai(re/w
+:vb:ai)rei=tai ew_pr pres ind mp 3rd sg ionic rare
+
+:le:a)kou/w
+:vb:a)kh/koukas perf_act perf ind act 2nd sg ionic rare
+
+:le:a(/llomai
+:vb:a)le/sqai aor2 aor mid inf ionic rare
+
+:le:a(marta/nw
+:vs:a)mart aor2 ionic rare
+
+:le:a(nda/nw
+:vs:a)ndan w_stem ionic rare
+
+:le:a)ni/sthmi
+:vb:a)/sthqi ami_aor aor imperat act 2nd sg ionic
+
+:le:a(/ptw
+:vb:a)/yon aor1 aor act imperat act 2nd sg ionic 
+
+:le:a(rmo/zw
+:vs:a)rmoz w_stem ionic rare
+
+:le:a(rpa/zw
+:vb:a)rpa/sasa aor1 aor act part fem nom voc sg ionic rare
+
+:le:a)fi/hmi
+:vb:a)fe/w emi_aor aor subj act 1st sg ionic rare
+
+:le:brw/zw
+:vs:brwz w_stem ionic
+
+:le:h(ssa/omai
+:vb:e)/sswmai perfp_vow perf ind mp 1st sg ionic
+
+:le:qnh/|skw
+:vb:qnh=iske w_stem pres act imperat 2nd sg
+#adscript
+
+:le:i(/sthmi
+:vb:e)/sthkas perf_act perf ind act 2nd sg ionic
+
+:le:katara/ssw
+:vb:kath/rhktai perfp_g perf ind mp 3rd sg ionic
+:vb:kath/raktai perfp_g perf ind mp 3rd sg ionic
+
+:le:katasbe/nnumi
+:vb:katasbw=sai aor1 aor inf act ionic
+
+:le:tre/xw
+:vb:drameu=sa aor2 aor act part fem nom voc sg ionic 
+
+:le:u(perbai/nw
+:vb:u)perbh=i ami_aor aor subj act 3rd sg ionic rare
+
+:le:u(pere/xw
+:vb:u)pere/cei reg_fut fut ind act 3rd sg ionic rare
+
+:le:u(pisxne/omai
+:vb:u)po/sxhtai aor2 aor subj mid 3rd sg ionic rare
+
+:le:u(/w
+:vb:u)/hi w_stem pres act subj 3rd sg ionic rare
+
+:le:xhrai/nw
+:de:xhr ainw
+
+:le:o(rma/w
+:vb:w)/rmhsan aor1 aor ind act 3rd pl ionic rare
+:vs:o)rm aw_pr ionic rare
+:vb:o)rmeu=sa aw_pr pres act part fem nom voc sg ionic rare
+
+:le:h(ge/omai
+:vb:h)gei=sqai ionic rare ew_pr pres mp inf
+:vb:h)gh=tai ionic rare ew_pr pres mp subj 3rd sg
+
+:le:e)/xw
+:vb:e)/cousi reg_fut fut ind act 3rd pl rare ionic
+:vb:e)/cein reg_fut ionic rare fut inf act
+
+:le:e)klu/w
+:vb:e)glu=sai aor1 aor inf act ionic rare
+
+:le:e)kdi/dwmi
+:vb:e)gdou=sa omi_aor aor part act fem nom voc sg
+
+:le:e(/lkw
+:vb:ei)=lke w_stem imperf ind act 3rd sg
+
+:le:daitreu/w
+:vb:e)daitreu=nto w_stem imperf ind mp 3rd pl ionic rare
+
+:le:e(/pomai
+:vb:e)/peu w_stem pres mp imperat 2nd sg ionic rare
+
+:le:eu(ri/skw
+:vs:eu)risk w_stem ionic rare
+:vs:eu)rhs reg_fut ionic rare
+
+:le:h(/kw
+:vs:h)k w_stem ionic rare
+
+:le:i(keteu/w
+:vs:i)keteu w_stem ionic rare
+
+:le:oi)ke/w
+:vb:w)/ikhkas perf_act perf act ind 2nd sg 
+
+:le:o(ra/w
+:vs:o)rwrhk perf_act ionic rare
+:vs:w)rhk perf_act ionic rare
+:vb:o)reu=sa aw_pr pres part act fem nom voc sg ionic rare
+
+:le:o(marte/w
+:vb:o)marteu=sa ew_pr pres part act fem nom voc sg ionic rare
+
+:le:pi/nw
+:vb:pieu=sa aor2 aor part act fem nom voc sg ionic rare
+
+:le:susfi/ggw
+:vs:sussfigg w_stem rare
+
+:le:u(fa/ptw
+:vb:u)fh=yen aor1 aor ind act 3rd sg ionic rare
+
+:le:xa/skw
+:vb:xaskeu/shi w_stem pres part act fem dat sg ionic rare
+

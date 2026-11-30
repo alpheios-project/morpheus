@@ -11,8 +11,8 @@
 :vb:e)smen irreg_mi pres ind act pl enclitic 1st 
 :vb:ei)men irreg_mi pres ind act pl enclitic 1st 
 :vb:ei)=men irreg_mi pres ind act pl enclitic 1st doric
-:vb:e)imen irreg_mi pres ind act pl enclitic 1st ionic
-:vb:e)imes irreg_mi pres ind act pl enclitic 1st doric
+#:vb:e)imen irreg_mi pres ind act pl enclitic 1st ionic
+:vb:ei)mes irreg_mi pres ind act pl enclitic 1st doric
 :vb:e)ste irreg_mi pres ind act pl enclitic 2nd
 :vb:e)isi irreg_mi pres ind act pl enclitic 3rd ionic
 :vb:ei)si irreg_mi pres ind act pl enclitic 3rd
@@ -35,6 +35,9 @@
 :vb:ei)=men irreg_mi pres inf act doric 
 :vb:e)men irreg_mi pres inf act poetic enclitic
 :vb:eu)=nta irreg_mi pres part act  neut pl nom voc acc doric
+:vb:eu)=nta irreg_mi pres part act  masc acc sg doric
+:vb:eu)=ntes irreg_mi pres part act  masc nom voc pl doric
+:vb:eu)/ntwn irreg_mi pres part act masc neut gen pl  doric ionic
 :vb:h)/men irreg_mi pres inf act doric
 :vb:h)=men irreg_mi pres inf act doric late
 :vb:h)=n irreg_mi imperf ind act sg 1st 
@@ -46,8 +49,10 @@
 :vb:h)/hn irreg_mi imperf ind act sg 1st epic
 :vb:h)=sqa irreg_mi imperf ind act sg 2nd 
 :vb:e)/hsqa irreg_mi imperf ind act sg 2nd  epic
+:vb:h)=sqas irreg_mi imperf ind act sg 2nd late
 :vb:h)=n irreg_mi imperf ind act sg 3rd 
 :vb:h)=s irreg_mi imperf ind act sg 3rd  doric
+:vb:h)=s irreg_mi imperf ind act sg 2nd late
 :vb:e)/hn irreg_mi imperf ind act sg 3rd epic
 :vb:h)/hn irreg_mi imperf ind act sg 3rd epic
 :vb:h)=en irreg_mi imperf ind act sg 3rd epic
@@ -140,6 +145,7 @@
 :vb:i)w/n   irreg_mi pres part act masc nom sg doric
 :vb:e)w/n   irreg_mi pres part act masc nom sg epic doric ionic
 :vb:ou)=sa   irreg_mi pres part act fem nom/voc sg attic epic doric ionic
+:vb:eu)=sa   irreg_mi pres part act fem nom/voc sg  doric 
 :vb:e)oi=sa   irreg_mi pres part act fem nom/voc sg doric suff_acc
 :vb:i)ou=sa   irreg_mi pres part act fem nom/voc sg doric suff_acc
 :vb:i)oi=sa   irreg_mi pres part act fem nom/voc sg doric suff_acc
@@ -174,6 +180,7 @@
 :vb:i)o/nta   irreg_mi pres part act masc acc sg doric
 :vb:e)o/nta   irreg_mi pres part act masc acc sg epic doric ionic
 :vb:ou)=san   irreg_mi pres part act fem acc sg attic epic doric ionic
+:vb:eu)=san  irreg_mi pres part act fem acc sg  doric     
 :vb:e)oi=san   irreg_mi pres part act fem acc sg doric suff_acc
 :vb:i)ou=san   irreg_mi pres part act fem acc sg doric suff_acc
 :vb:i)oi=san   irreg_mi pres part act fem acc sg doric suff_acc
@@ -1254,6 +1261,7 @@
 #:vb:h(sqe   ath_primary pres ind mid 2nd pl
 #:vb:h(ntai   ath_primary pres ind mid 3rd pl
 :vb:kaqw=mai   ath_primary pres subj mid 1st sg
+:vb:ka/qwmai   ath_primary pres subj mid 1st sg
 :vb:ka/qh|   ath_primary pres ind mid 2nd sg
 :vb:ka/qh|   ath_primary pres subj mid 2nd sg
 :vb:ka/qhai   ath_primary pres subj mid 2nd sg epic
@@ -1266,6 +1274,7 @@
 :vb:kaqw/mesqa   ath_primary pres subj mid 1st pl poetic
 :vb:ka/thsqe   ath_primary pres subj mid 2nd pl dissimilation
 :vb:kaqw=ntai   ath_primary pres subj mid 3rd pl
+:vb:ka/qwntai   ath_primary pres subj mid 3rd pl
 :vb:kaqoi/mhn   ath_primary pres opt mid 1st sg
 :vb:kaqh/|mhn   ath_primary pres opt mid 1st sg
 :vb:kaqoi/ma_n   ath_primary pres opt mid 1st sg doric aeolic
@@ -1320,6 +1329,7 @@
 :vb:i)/sa_mi   irreg_mi pres ind act 1st sg doric
 :vb:i)/sa_s   irreg_mi pres ind act 2nd sg doric
 :vb:i)/sa_sqa   irreg_mi pres ind act 2nd sg epic
+:vb:i)/saisqa   irreg_mi pres ind act 2nd sg doric
 :vb:i)/sa_ti   irreg_mi pres ind act 3rd sg doric
 :vb:i)/samen   irreg_mi pres ind act 1st pl doric
 :vb:i)/sate   irreg_mi pres ind act 2nd pl doric

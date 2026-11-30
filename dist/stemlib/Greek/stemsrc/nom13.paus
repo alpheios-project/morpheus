@@ -177,9 +177,6 @@
 :le:e)rinu/w
 :vs:e)rinu w_stem
 
-:le:e(stiato/rion
-:no:e(stia_tori os_ou neut
-
 :le:eu)/gews
 :aj:eu)ge ws_wn
 
@@ -227,9 +224,6 @@
 
 :le:i)shmeri/a
 :no:i)shmeri h_hs fem stem_acc
-
-:le:i(stia/twr
-:no:i(stia_t wr_oros masc
 
 :le:ka/lph
 :no:kalp h_hs fem
@@ -340,12 +334,6 @@
 :le:o)lu/nqh
 :no:o)lunq h_hs fem stem_acc
 
-:le:o(mo/xrous
-:aj:o(mo-xr oos_oon
-
-:le:o(mo/xrws
-:aj:o(mo-xrw s_tos
-
 :le:o)/robos
 :no:o)rob os_ou masc
 
@@ -394,9 +382,6 @@
 :le:r(a=xos
 :no:r(a_x hs_eos neut
 :no:r(hx hs_eos neut ionic
-
-:le:r(ino/kerws
-:aj:r(ino-ker ws_wn
 
 :le:sa/myouxon
 :no:samyoux os_ou neut
@@ -457,7 +442,7 @@
 :no:trimarkisi h_hs fem stem_acc
 
 :le:trio/fqalmos
-:aj:tri-ofqalm os_ou masc
+:aj:tri-ofqalm os_on
 
 :le:u(ph/xhsis
 :no:u(phxhs is_ews fem

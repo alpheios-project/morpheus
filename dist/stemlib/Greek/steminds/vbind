@@ -8,6 +8,7 @@
 1a(nein a(nei=n:a)ne/w:ew_pr:pres:inf:act
 1a)eisi a)/eisi:a)/hmi:ath_primary:pres:ind:act:3rd:pl
 1a)eisin a)/eisin:a)/hmi:ath_primary:pres:ind:act:3rd:pl:nu_movable
+1a)few a)fe/w:a)fi/hmi:emi_aor:aor:subj:act:1st:sg:ionic:rare
 1a)ga a)ga=:a)ga/w:aw_pr:pres:ind:act:3rd:sg
 1a)gato a)ga=to:a)gai/omai:aw_pr:imperf:ind:mp:3rd:sg
 1a)gaw a)ga/w:a)ga/w:aw_pr:pres:ind:act:1st:sg
@@ -19,8 +20,12 @@
 1a)goraesqai a)gora/esqai:a)gora/omai:aw_pr:pres:inf:mp:late:uncontr
 1a)gxranasqai a)gxra/nasqai:a)gxra/nasqai:ath_primary:pres:inf:mid
 1a)hnai a)h=nai:a)/hmi:ath_primary:pres:inf:act:epic
+1a)kaxhsqai a)ka/xhsqai:a)xeu/w:perfp_vow:perf:inf:mp:epic
+1a)kaxontai a)ka/xontai:a)xeu/w:w_stem:pres:ind:mp:epic:late
 1a)keousi a)ke/ousi:a)ke/omai:ew_pr:pres:ind:act:3rd:pl
 1a)keousin a)ke/ousin:a)ke/omai:ew_pr:pres:ind:act:3rd:pl:nu_movable
+1a)khkoukas a)kh/koukas:a)kou/w:perf_act:perf:ind:act:2nd:sg:ionic:rare
+1a)lesqai a)le/sqai:a(/llomai:aor2:aor:inf:mid:ionic:rare
 1a)leu a)/leu:a)leu/w:w_stem:pres:imperat:act:2nd:sg:poetic
 1a)lto a)=lto:a(/llomai:ath_secondary:aor:ind:mid:3rd:sg:epic
 1a)menai a)/menai:a)/w3:ath_primary:pres:inf:act:epic
@@ -45,7 +50,7 @@
 1a)nhnaka a)nh/naka:a)nai/nomai:perf_act:perf:ind:act:1st:sg:late
 1a)nhnuen a)nh/nuen:a)nh/nuen:w_stem:imperf:ind:act:3rd:sg
 1a)nqhnai a)nqh=nai:a)nqe/w:aor_pass:aor:inf:comp_only
-1a)nteso a)/nteso:a)nte/so:aor2:aor:mid:2nd:sg a)nte/so:a)nte/so:aor2:aor:mid:2nd:sg
+1a)nteso a)/nteso:a)nte/so:aor2:aor:imperat:mid:2nd:sg a)nte/so:a)nte/so:aor2:aor:imperat:mid:2nd:sg
 1a)nwgein a)nw/gein:a)/nwga:perf_act:plup:ind:act:3rd:sg
 1a)nwgmen a)/nwgmen:a)/nwga:perf_act:perf:ind:act:1st:pl
 1a)nwxqe a)/nwxqe:a)/nwga:perf_act:perf:imperat:act:2nd:pl
@@ -55,12 +60,14 @@
 1a)phura a)phu=ra:a)pou/ras:aor1:aor:ind:act:3rd:sg:late
 1a)phuras a)phu=ras:a)pou/ras:aor1:aor:ind:act:2nd:sg:late
 1a)phuron a)phu=ron:a)pou/ras:aor2:aor:ind:act:3rd:pl:late
+1a)popardei a)popardei=:a)pope/rdomai:ew_pr:pres:ind:act:3rd:sg:late
 1a)poquskein a)poqu/skein:a)poqu/skein:w_stem:pres:inf:act
 1a)poqussh| a)poqu/ssh|:a)poqu/ssei:w_stem:pres:ind:2nd:sg
 1a)poxrh a)po/xrh:a)poxra/w:aw_pr:pres:ind:act:3rd:sg
 1a)ppasamenos a)ppasa/menos:a)ppasa/menos:aor1:aor:part:mid:masc:nom:sg
 1a)ppena a)ppe/na:a(/ptw:perfp_p:perf:part:mp:fem:nom/voc:sg:aeolic
 1a)puderqh a)pude/rqh:a)podei/rw:aor_pass:aor:ind:pass:3rd:sg:aeolic
+1a)puptusai a)pu/ptusai:a)poptu/w:aor1:aor:inf:act:aeolic
 1a)raireatai a)raire/atai:ai(re/w:perfp_vow:perf:ind:mp:3rd:pl:ionic:attic_redupl
 1a)raireato a)raire/ato:ai(re/w:perfp_vow:plup:ind:mp:3rd:pl:ionic:unaugmented:attic_redupl
 1a)rao a)/rao:a)ra/omai:ami_pr:imperf:ind:mid:2nd:sg
@@ -68,17 +75,24 @@
 1a)rhretai a)rh/retai:a)rari/skw:w_stem:pres:ind:mp:3rd:sg:poetic
 1a)rkeiwn a)rkei/wn:a)rke/w:ew_pr:pres:part:act:masc:nom:sg:poetic
 1a)row|s a)ro/w|s:a)ro/w:ow_pr:o_stem:pres:subj:act:2nd:sg:epic
+1a)rpasasa a)rpa/sasa:a(rpa/zw:aor1:aor:part:act:fem:nom/voc:sg:ionic:rare
 1a)rteatai a)rte/atai:a)rta/w:perfp_vow:perf:ind:pass:3rd:pl:ionic:no_redupl
 1a)rwmenai a)rw/menai:a)ro/w:ath_primary:pres:inf:act:epic
+1a)sthqi a)/sthqi:a)ni/sthmi:ami_aor:aor:imperat:act:2nd:sg:ionic
 1a)uhromenai a)uhrome/nai:ai)/rw:w_stem:pres:part:mp:fem:nom/voc:pl:doric
+1a)yon a)/yon:a(/ptw:aor1:aor:imperat:act:2nd:sg:ionic
+1ai)reitai ai)rei=tai:ai(re/w:ew_pr:pres:ind:mp:3rd:sg:ionic:rare
 1ai)reumenon ai)reu/menon:ai(re/w:ew_pr:pres:part:mid:masc:acc:sg:epic
 1ai)teisai ai)tei=sai:ai)te/w:ew_pr:pres:ind:mp:2nd:sg:late
+1ai)thmeqa ai)th/meqa:ai)te/w:emi_pr:pres:ind:mp:1st:pl:doric
 1ba ba_:bai/nw:ath_h_aor:aor:imperat:act:2nd:sg
 1bacw ba/cw:ba/zw:reg_fut:fut:ind:act:1st:sg
 1ba| ba=|:bai/nw:ath_h_aor:aor:subj:act:3rd:sg:doric
 1banti ba=nti:bai/nw:ath_h_aor:aor:subj:act:3rd:pl:doric
 1basontas ba/sontas:bai/nw:reg_fut:fut:part:act:masc:acc:pl:doric:causal
 1bate ba=te:bai/nw:ath_h_aor:aor:imperat:act:2nd:pl:late ba=te:bai/nw:ath_h_aor:aor:subj:act:2nd:pl:late
+1bdhsi bdh=si:bde/w:emi_pr:pres:ind:act:3rd:sg
+1bdhsin bdh=sin:bde/w:emi_pr:pres:ind:act:3rd:sg:nu_movable
 1bebleatai beble/atai:ba/llw:perfp_vow:perf:ind:mp:3rd:pl:ionic
 1beblh|sqe beblh=|sqe:ba/llw:perfp_vow:perf:subj:mp:2nd:pl
 1bhseo bh/seo:bai/nw:aor1:aor:imperat:mid:2nd:sg:epic:ionic
@@ -111,19 +125,26 @@
 1deidite dei/dite:dei/dw:perf2_act:perf:imperat:act:2nd:pl:epic dei/dite:dei/dw:perf2_act:perf:ind:act:2nd:pl:epic
 1dein dei=n:dei=:ew_pr:pres:part:neut:nom/voc/acc:sg:impersonal
 1deontwn deo/ntwn:de/w:ew_pr:pres:imperat:act:3rd:pl
+1deumai deu=mai:de/w2:ew_pr:pres:ind:mid:1st:sg:contr:rare
+1deumena deume/na:de/w2:ew_pr:pres:part:mid:fem:nom/voc:sg:rare
+1deumenon deu/menon:de/w2:ew_pr:pres:part:mid:masc:acc:sg:rare deu/menon:de/w2:ew_pr:pres:part:mid:neut:nom/voc/acc:pl:rare
 1dexatai de/xatai:de/xomai:ath_primary:pres:ind:mp:3rd:pl:epic
 1dexnunto dexnu=nto:de/xomai:ath_primary:pres:opt:mid:3rd:pl
 1dexqai de/xqai:de/xomai:ath_secondary:aor:inf:mid:epic
 1didoamen dido/amen:di/dwmi:omi_pr:pres:ind:act:1st:pl:late
 1didoate dido/ate:di/dwmi:omi_pr:pres:ind:act:2nd:pl:late
+1didwn di/dwn:di/dwmi:omi_pr:pres:inf:act:aeolic
 1diefrasai die/frasai:die/frasai:perfp_r:perf:ind:mp:2nd:sg:doric:poetic
 1dihsai dih=sai:dihqe/w:aor1:aor:inf:act:ionic
 1dikaieun dikaieu=n:dikaio/w:ow_pr:imperf:ind:act:1st:sg:ionic
 1diyawn diya/wn:diya/w:aw_pr:pres:part:act:masc:nom:sg:epic
 1doi doi=:di/dwmi:omi_aor:aor:opt:act:comp_only:late
+1dokehs doke/hs:doke/w:emi_pr:pres:ind:act:2nd:sg:aeolic:poetic
+1dokimoi doki/moi:dokimo/w:omi_pr:pres:ind:act:3rd:sg:aeolic
 1dokimwmi doki/mwmi:dokimo/w:omi_pr:pres:ind:act:1st:sg:aeolic
 1dra| dra=|:didra/skw:ath_secondary:aor:subj:act:3rd:sg
 1dra|s dra=|s:didra/skw:ath_secondary:aor:subj:act:2nd:sg
+1drameusa drameu=sa:tre/xw:aor2:aor:part:act:fem:nom/voc:sg:ionic
 1dramhtai dramh/tai:tre/xw:ew_fut:fut:ind:mid:3rd:sg:doric
 1dwmeqon dw/meqon:di/dwmi:omi_aor:aor:subj:act:1st:dual:epic
 1e(afqh e(a/fqh:e(a/fqh:aor_pass:aor:ind:pass:3rd:sg:epic:syll_augment
@@ -227,6 +248,10 @@
 1e)bebleato e)beble/ato:ba/llw:perfp_vow:plup:ind:mp:3rd:pl:ionic
 1e)bhseto e)bh/seto:bai/nw:aor1:aor:ind:mid:3rd:sg:epic
 1e)cafazwn e)cafa/zwn:e)cafa/zwn:w_stem:pres:part:act:masc:nom:sg
+1e)cein e)/cein:e)/xw:reg_fut:fut:inf:act:ionic:rare
+1e)cousi e)/cousi:e)/xw:reg_fut:fut:ind:act:3rd:pl:ionic:rare
+1e)cousin e)/cousin:e)/xw:reg_fut:fut:ind:act:3rd:pl:ionic:nu_movable:rare
+1e)daitreunto e)daitreu=nto:daitreu/w:w_stem:imperf:ind:mp:3rd:pl:ionic:rare
 1e)deco e)/deco:de/xomai:ath_secondary:aor:ind:mid:2nd:sg:epic
 1e)dedeato e)dede/ato:de/w:perfp_vow:plup:ind:pass:3rd:pl:ionic
 1e)dedisan e)de/disan:dei/dw:perf2_act:plup:ind:act:3rd:pl
@@ -244,8 +269,10 @@
 1e)faso e)/faso:fhmi/:ath_primary:imperf:ind:mp:2nd:sg
 1e)fato e)/fato:fhmi/:ath_primary:imperf:ind:mp:3rd:sg
 1e)fhsqa e)/fhsqa:fhmi/:ath_primary:imperf:ind:act:2nd:sg
+1e)gdousa e)gdou=sa:e)kdi/dwmi:omi_aor:aor:part:act:fem:nom/voc:sg
 1e)ghnato e)gh/nato:gei/nomai:aor1:aor:ind:mid:3rd:sg:doric:poetic
 1e)gkikra e)gki/kra:e)gki/krhmi:ath_primary:pres:imperat:act:2nd:sg
+1e)glusai e)glu=sai:e)klu/w:aor1:aor:inf:act:ionic:rare
 1e)grhgorqai e)grh/gorqai:e)gei/rw:perf_act:perf:inf:pass:attic_redupl
 1e)grhgorqasi e)grhgo/rqasi:e)gei/rw:perf_act:plup:ind:pass:3rd:pl:epic:attic_redupl
 1e)grhgorqasin e)grhgo/rqasin:e)gei/rw:perf_act:plup:ind:pass:3rd:pl:epic:nu_movable:attic_redupl
@@ -264,8 +291,6 @@
 1e)hton e)/hton:ei)mi/:irreg_mi:pres:subj:act:2nd:dual:epic:ionic e)/hton:ei)mi/:irreg_mi:pres:subj:act:3rd:dual:epic:ionic
 1e)ikthn e)i/+kthn:e)/oika:perf_act:plup:ind:act:3rd:dual:epic
 1e)ikton e)/i+kton:e)/oika:perf_act:perf:ind:act:3rd:dual:epic
-1e)imen :ei)mi/:irreg_mi:pres:ind:act:1st:pl:ionic:enclitic
-1e)imes :ei)mi/:irreg_mi:pres:ind:act:1st:pl:doric:enclitic
 1e)isi :ei)mi/:irreg_mi:pres:ind:act:3rd:pl:ionic:enclitic
 1e)isin e)isin:ei)mi/:irreg_mi:pres:ind:act:3rd:pl:ionic:enclitic:nu_movable
 1e)kaqhmhn e)kaqh/mhn:ka/qhmai:ath_primary:imperf:ind:mid:1st:sg
@@ -315,6 +340,7 @@
 1e)nihlai e)nih=lai:e)nih=lai:aor1:aor:inf:act
 1e)nihlizein e)nihli/zein:e)nihli/zein:w_stem:pres:inf:act
 1e)nispes e)ni/spes:e)ne/pw:aor2:aor:imperat:act:2nd:sg:epic
+1e)nnoxlhs e)nno/xlhs:e)noxle/w:emi_pr:pres:ind:act:2nd:sg:aeolic
 1e)nqalucas e)nqalu/cas:e)nqalu/cas:aor1:aor:part:masc:nom:sg
 1e)nrei e)nrei=:e)nre/w:ew_pr:pres:ind:act:3rd:sg
 1e)nruh| e)nruh=|:e)nre/w:aor2_pass:aor:subj:pass:3rd:sg
@@ -365,6 +391,7 @@
 1e)ousi e)ou=si:ei)mi/:irreg_mi:pres:part:act:masc/neut:dat:pl:epic:doric:ionic:suff_acc e)ou=si:ei)mi/:irreg_mi:pres:part:act:masc/neut:dat:pl:epic:suff_acc
 1e)ousin e)ou=sin:ei)mi/:irreg_mi:pres:part:act:masc/neut:dat:pl:epic:doric:ionic:suff_acc:nu_movable e)ou=sin:ei)mi/:irreg_mi:pres:part:act:masc/neut:dat:pl:epic:suff_acc:nu_movable
 1e)ouswn e)ousw=n:ei)mi/:irreg_mi:pres:part:act:fem:gen:pl:epic:doric:ionic
+1e)paca e)pa/ca:ph/gnumi:aor1:aor:ind:mid:2nd:sg:doric
 1e)pahn e)pa/hn:pau/w:aor2_pass:aor:ind:pass:1st:sg:late
 1e)paidein e)pa/idein:e)pa/|dw:w_stem:pres:inf:act
 1e)paideis e)pa/ideis:e)pa/|dw:w_stem:pres:ind:act:2nd:sg
@@ -377,6 +404,7 @@
 1e)pepiqmen e)pe/piqmen:pei/qw:perf_act:plup:ind:act:1st:pl:epic:syncope
 1e)pepoieato e)pepoie/ato:poie/w:perfp_vow:plup:ind:mp:3rd:pl:late
 1e)peporpeato e)peporpe/ato:porpa/w:perfp_vow:plup:ind:mp:3rd:pl:ionic
+1e)peu e)/peu:e(/pomai:w_stem:pres:imperat:mp:2nd:sg:ionic:rare
 1e)pibais e)pi/bais:e)pibai/nw:ath_h_aor:aor:part:act:masc:nom/voc:sg:aeolic
 1e)pieisamenh e)pieisame/nh:e)piei/somai:aor1:aor:part:act:fem:nom/voc:sg:epic
 1e)pieisomai e)piei/somai:e)piei/somai:reg_fut:fut:ind:mid:epic
@@ -394,11 +422,13 @@
 1e)qesan :ti/qhmi:emi_aor:aor:ind:act:3rd:pl
 1e)qete :ti/qhmi:emi_aor:aor:ind:act:2nd:pl
 1e)qeu :ti/qhmi:emi_aor:aor:ind:mid:2nd:sg
+1e)qoun e)/qoun:qe/w:ew_pr:imperf:ind:act:3rd:pl:late
 1e)reio e)/reio:e)rw=:ath_secondary:aor:imperat:mid:2nd:sg:epic
 1e)rhsomen e)rh/somen:e)/romai:reg_fut:fut:ind:act:1st:pl:late
 1e)rradatai e)rra/datai:r(ai/nw:ath_secondary:perf:ind:mp:3rd:pl:epic
 1e)rradato e)rra/dato:r(ai/nw:ath_secondary:plup:ind:mp:3rd:pl:epic
 1e)rraxa e)/rraxa:r(a/ssw:perf_act:perf:ind:act:1st:sg
+1e)rreun e)\/rreun:r(e/w:ew_pr:imperf:ind:act:3rd:pl
 1e)rrigonti e)rri/gonti:r(ige/w:perf_act:perf:part:act:masc:dat:sg:epic
 1e)rruesqai e)rru/esqai:e)ru/w2:w_stem:pres:inf:mp:late
 1e)rruto e)/rruto:e)ru/w2:ath_secondary:aor:ind:mid:3rd:sg
@@ -441,9 +471,11 @@
 1e)ssua e)ssu/a_:seu/w:ath_secondary:aor:ind:act:3rd:sg:doric:laconia:has_augment
 1e)ssuh e)ssu/h:seu/w:ath_secondary:aor:ind:act:3rd:sg:has_augment
 1e)ssuo e)/ssuo:seu/w:ath_secondary:aor:ind:mid:2nd:sg:poetic
+1e)sswmai e)/sswmai:h(ssa/omai:perfp_vow:perf:ind:mp:1st:sg:ionic
 1e)stai :ei)mi/:reg_fut:fut:ind:mid:3rd:sg e)/stai:ei)mi/:reg_fut:fut:ind:mid:3rd:sg
 1e)stalato e)sta/lato:ste/llw:perfp_l:plup:ind:pass:3rd:pl:epic
 1e)ste :ei)mi/:irreg_mi:pres:imperat:act:2nd:pl :ei)mi/:irreg_mi:pres:ind:act:2nd:pl:enclitic
+1e)sthkas e)/sthkas:i(/sthmi:perf_act:perf:ind:act:2nd:sg:ionic
 1e)sti :ei)mi/:irreg_mi:pres:ind:act:3rd:sg:enclitic
 1e)stin :ei)mi/:irreg_mi:pres:ind:act:3rd:sg:enclitic:nu_movable
 1e)ston :ei)mi/:irreg_mi:pres:ind:act:2nd:dual:enclitic :ei)mi/:irreg_mi:pres:ind:act:3rd:dual:enclitic e)/ston:ei)mi/:irreg_mi:pres:imperat:act:2nd:dual e)/ston:ei)mi/:irreg_mi:pres:ind:act:2nd:dual
@@ -562,8 +594,11 @@
 1ei)hthn ei)/hthn:ei)mi/:irreg_mi:pres:opt:act:3rd:dual
 1ei)hton ei)/hton:ei)mi/:irreg_mi:pres:opt:act:2nd:dual
 1ei)lhlouqmen ei)lh/louqmen:e)/rxomai:perf_act:perf:ind:act:1st:pl
+1ei)lke ei)=lke:e(/lkw:w_stem:imperf:ind:act:3rd:sg
+1ei)lken ei)=lken:e(/lkw:w_stem:imperf:ind:act:3rd:sg:nu_movable
 1ei)men :ei)mi/:irreg_mi:pres:ind:act:1st:pl:enclitic :ei)mi/:irreg_mi:pres:inf:act:doric ei)=men:ei)mi/:irreg_mi:pres:ind:act:1st:pl:doric:enclitic ei)=men:ei)mi/:irreg_mi:pres:inf:act:doric ei)=men:ei)mi/:irreg_mi:pres:opt:act:1st:pl
 1ei)menai ei)/menai:ei)mi/:irreg_mi:pres:inf:act:doric
+1ei)mes :ei)mi/:irreg_mi:pres:ind:act:1st:pl:doric:enclitic
 1ei)mi :ei)=mi:irreg_mi:pres:ind:act:1st:sg :ei)mi/:irreg_mi:pres:ind:act:1st:sg:enclitic
 1ei)nai ei)=nai:ei)mi/:irreg_mi:pres:inf:act
 1ei)pe ei)pe/:ei)=pon:aor2:aor:imperat:act:2nd:sg
@@ -586,9 +621,13 @@
 1ememneato ememne/ato:mimnh/skw:perfp_vow:plup:mp:3rd:pl:ionic
 1eu( :i(/hmi:aor2:aor:imperat:mid:epic:doric:ionic:contr
 1eu(re eu(re/:eu(ri/skw:aor2:aor:imperat:act:2nd:sg
-1eu)nta eu)=nta:ei)mi/:irreg_mi:pres:part:act:neut:nom/voc/acc:pl:doric
+1eu)nta eu)=nta:ei)mi/:irreg_mi:pres:part:act:masc:acc:sg:doric eu)=nta:ei)mi/:irreg_mi:pres:part:act:neut:nom/voc/acc:pl:doric
+1eu)ntes eu)=ntes:ei)mi/:irreg_mi:pres:part:act:masc:nom/voc:pl:doric
+1eu)ntwn eu)/ntwn:ei)mi/:irreg_mi:pres:part:act:masc/neut:gen:pl:doric:ionic
 1eu)rhce eu)/rhce:r(h/gnumi:aor1:aor:ind:act:3rd:sg:aeolic
 1eu)rhcen eu)/rhcen:r(h/gnumi:aor1:aor:ind:act:3rd:sg:aeolic:nu_movable
+1eu)sa eu)=sa:ei)mi/:irreg_mi:pres:part:act:fem:nom/voc:sg:doric
+1eu)san eu)=san:ei)mi/:irreg_mi:pres:part:act:fem:acc:sg:doric
 1eu)vide eu)/vide:o(ra/w:aor2:aor:ind:act:3rd:sg:aeolic:late
 1eu)viden eu)/viden:o(ra/w:aor2:aor:ind:act:3rd:sg:aeolic:nu_movable:late
 1fagesai fa/gesai:e)sqi/w:reg_fut:fut:ind:mid:2nd:sg:late
@@ -676,6 +715,9 @@
 1fnti :fhmi/:ath_primary:pres:ind:act:3rd:pl:doric:enclitic
 1forhmmeqa forh/mmeqa:fore/w:emi_pr:pres:ind:mp:1st:pl:aeolic
 1fousa fou=sa:fu/w:ath_u_aor:aor:part:act:fem:nom/voc:sg
+1fqeisqai fqei=sqai:fqi/w:ath_secondary:aor:inf:mid:epic
+1fqeisqw fqei/sqw:fqi/w:ath_secondary:aor:imperat:mid:3rd:sg:epic
+1fqeito fqei=to:fqi/w:ath_secondary:aor:opt:mid:3rd:sg:epic
 1fqimhn fqi_/mhn:fqi/w:ath_secondary:aor:opt:mid:1st:sg:epic
 1fqito fqi=to:fqi/w:ath_secondary:aor:opt:mid:3rd:sg:epic
 1fuh fu/h:fu/w:ath_u_aor:aor:opt:act:3rd:sg
@@ -702,6 +744,7 @@
 1geloiwntes geloi/wntes:gela/w:aw_pr:pres:part:act:masc:nom:pl:epic
 1genetai ge/netai:gi/gnomai:w_stem:pres:ind:mp:3rd:sg:late:rare
 1gennato ge/nnato:gei/nomai:aor1:aor:ind:mid:3rd:sg:aeolic
+1geumeqa geu/meqa:geu/w:w_stem:pres:ind:mp:1st:pl
 1ghranai ghra/nai:ghra/skw:ami_aor:aor:inf:act ghra=nai:ghra/skw:ami_aor:aor:inf:act
 1ghrantessi ghra/ntessi:ghra/skw:ath_secondary:aor:part:act:masc:dat:pl:epic
 1ghrantessin ghra/ntessin:ghra/skw:ath_secondary:aor:part:act:masc:dat:pl:epic:nu_movable
@@ -755,6 +798,8 @@
 1h)fiesan h)fi/esan:a)fi/hmi:emi_pr:imperf:ind:act:3rd:pl:comp_only:late
 1h)fieto h)fi/eto:a)fi/hmi:emi_pr:imperf:ind:mp:3rd:sg:comp_only:late
 1h)fion h)/fion:a)fi/hmi:w_stem:imperf:ind:act:3rd:pl:late
+1h)geisqai h)gei=sqai:h(ge/omai:ew_pr:pres:inf:mp:ionic:rare
+1h)ghtai h)gh=tai:h(ge/omai:ew_pr:pres:subj:mp:3rd:sg:ionic:rare
 1h)gineskon h)gi/neskon:a)gine/w:ew_pr:imperf:ind:act:1st:sg:iterative h)gi/neskon:a)gine/w:ew_pr:imperf:ind:act:3rd:pl:iterative
 1h)hn h)/hn:ei)mi/:irreg_mi:imperf:ind:act:1st:sg:epic h)/hn:ei)mi/:irreg_mi:imperf:ind:act:3rd:sg:epic
 1h)| h)=|:ei)mi/:irreg_mi:pres:subj:act:3rd:sg:contr
@@ -815,7 +860,7 @@
 1h)nwgein h)nw/gein:a)/nwga:perf_act:plup:ind:act:3rd:sg
 1h)pomen :e(/pw:w_stem:imperf:ind:act:1st:pl:aeolic:poetic
 1h)pon :e(/pw:w_stem:imperf:ind:act:1st:sg:aeolic:poetic :e(/pw:w_stem:imperf:ind:act:3rd:pl:aeolic:poetic
-1h)s h)=s:ei)mi/:irreg_mi:imperf:ind:act:3rd:sg:doric
+1h)s h)=s:ei)mi/:irreg_mi:imperf:ind:act:2nd:sg:late h)=s:ei)mi/:irreg_mi:imperf:ind:act:3rd:sg:doric
 1h)san h)=san:ei)mi/:irreg_mi:imperf:ind:act:3rd:pl:has_augment
 1h)sas h)/sas:h)qe/w:aor1:aor:part:act:masc:nom/voc:sg:ionic
 1h)si h)=si:ei)mi/:irreg_mi:pres:subj:act:3rd:sg:epic:contr h)=si:h)mi/:irreg_mi:pres:ind:act:3rd:sg:aeolic
@@ -823,6 +868,7 @@
 1h)skein h)/skein:a)ske/w:ew_pr:ew_denom:imperf:ind:act:3rd:sg:epic:nu_movable
 1h)so h)=so:ei)mi/:irreg_mi:imperf:ind:mid:2nd:sg
 1h)sqa h)=sqa:ei)mi/:irreg_mi:imperf:ind:act:2nd:sg
+1h)sqas h)=sqas:ei)mi/:irreg_mi:imperf:ind:act:2nd:sg:late
 1h)sqe h)=sqe:ei)mi/:irreg_mi:pres:subj:act:2nd:pl:epic:contr
 1h)ste h)=ste:ei)mi/:irreg_mi:imperf:ind:act:2nd:pl:attic
 1h)sthn h)/sthn:ei)mi/:irreg_mi:imperf:ind:act:3rd:dual
@@ -977,6 +1023,7 @@
 1i(hton i(/hton:i(/hmi:irreg_mi:pres:subj:act:2nd:dual:suff_acc i(/hton:i(/hmi:irreg_mi:pres:subj:act:3rd:dual:suff_acc
 1i(katai i(/katai:i(kne/omai:perfp_g:perf:ind:mp:3rd:pl:ionic
 1i(kato i(/kato:i(kne/omai:perfp_g:plup:ind:mp:3rd:pl:ionic:unaugmented
+1i(keuso i(/keuso:i(kne/omai:aor2:imperat:mid:2nd:sg:doric
 1i(laoti i(lao/ti:i(/lhmi:perf2_act:perf:part:act:masc/neut:dat:sg:doric
 1i(nti i(nti/:i(/hmi:irreg_mi:pres:ind:act:3rd:pl:doric
 1i(o :i(/hmi:aor2:aor:imperat:mid:doric:laconia
@@ -1139,6 +1186,7 @@
 1i)ouswn i)ousw=n:ei)=mi:irreg_mi:pres:part:act:fem:gen:pl:attic:epic:doric:ionic i)ousw=n:ei)mi/:irreg_mi:pres:part:act:fem:gen:pl:doric
 1i)qi :ei)=mi:irreg_mi:pres:imperat:act:2nd:sg
 1i)sais i)/sais:oi)=da:irreg_mi:pres:ind:act:2nd:sg:doric
+1i)saisqa i)/saisqa:oi)=da:irreg_mi:pres:ind:act:2nd:sg:doric
 1i)samen i)/samen:oi)=da:irreg_mi:pres:ind:act:1st:pl:doric
 1i)sami i)/sa_mi:oi)=da:irreg_mi:pres:ind:act:1st:sg:doric
 1i)san :ei)=mi:irreg_mi:imperf:ind:act:3rd:pl:epic:ionic :oi)=da:perf_act:plup:ind:act:3rd:pl:epic
@@ -1204,10 +1252,10 @@
 1kaqoito kaqoi=to:ka/qhmai:ath_primary:pres:opt:mid:3rd:sg
 1kaqou ka/qou:ka/qhmai:ath_primary:pres:imperat:mid:2nd:sg
 1kaqouso ka/qouso:ka/qhmai:ath_primary:pres:imperat:mid:2nd:sg:late
-1kaqwmai kaqw=mai:ka/qhmai:ath_primary:pres:subj:mid:1st:sg
+1kaqwmai ka/qwmai:ka/qhmai:ath_primary:pres:subj:mid:1st:sg kaqw=mai:ka/qhmai:ath_primary:pres:subj:mid:1st:sg
 1kaqwmeqa kaqw/meqa:ka/qhmai:ath_primary:pres:subj:mid:1st:pl
 1kaqwmesqa kaqw/mesqa:ka/qhmai:ath_primary:pres:subj:mid:1st:pl:poetic
-1kaqwntai kaqw=ntai:ka/qhmai:ath_primary:pres:subj:mid:3rd:pl
+1kaqwntai ka/qwntai:ka/qhmai:ath_primary:pres:subj:mid:3rd:pl kaqw=ntai:ka/qhmai:ath_primary:pres:subj:mid:3rd:pl
 1kaskalizetai kaskali/zetai:kaskali/zetai:w_stem:pres:ind:mp:3rd:sg
 1kastaqeis kasta/qeis:kaqi/sthmi:aor_pass:aor:part:pass:masc:nom:sg:aeolic
 1katagrenton kata/grenton:kata/grhmi:emi_pr:pres:imperat:act:3rd:pl:aeolic
@@ -1215,11 +1263,16 @@
 1katahssato katah/ssato:kata/hmi2:aor1:aor:ind:mid:3rd:sg:aeolic
 1katakunwn katakunw=n:katakunw=n:ew_pr:pres:part:act:masc:nom:sg
 1katakuwn kataku/wn:katakunw=n:w_stem:pres:part:act:masc:nom:sg
+1katasbwsai katasbw=sai:katasbe/nnumi:aor1:aor:inf:act:ionic
+1kathraktai kath/raktai:katara/ssw:perfp_g:perf:ind:mp:3rd:sg:ionic
+1kathrhktai kath/rhktai:katara/ssw:perfp_g:perf:ind:mp:3rd:sg:ionic
 1kathsqe ka/thsqe:ka/qhmai:ath_primary:pres:subj:mid:2nd:pl
 1kathsqon ka/thsqon:ka/qhmai:ath_primary:pres:subj:mid:2nd:dual
+1keantai ke/antai:kei=mai:ath_primary:pres:ind:mp:3rd:pl:late
 1keatai ke/atai:kei=mai:ath_primary:pres:ind:mp:3rd:pl:epic:ionic
 1keato ke/ato:kei=mai:ath_primary:imperf:ind:mp:3rd:pl:epic:ionic:unaugmented
 1keetai ke/etai:kei=mai:ath_primary:pres:ind:mp:3rd:pl:ionic
+1kehntai ke/hntai:kei=mai:ath_primary:pres:subj:mp:3rd:pl:late
 1keiatai kei/atai:kei=mai:ath_primary:pres:ind:mp:3rd:pl:epic:ionic
 1keitai kei=tai:kei=mai:ath_primary:pres:subj:mp:3rd:sg:epic
 1keiwn kei/wn:kei/w2:w_stem:pres:part:act:masc:nom/voc:sg:epic
@@ -1274,6 +1327,7 @@
 1mateisqai matei=sqai:ma/thmi:ew_pr:pres:inf:mp:aeolic:late
 1mathnai math=nai:ma/thmi:emi_pr:pres:inf:act:aeolic:late
 1mathshn math/shn:ma/thmi2:reg_fut:fut:ind:act:aeolic math/shn:ma/thmi:reg_fut:fut:ind:act:aeolic
+1meidiai meidi/ai:meidia/w:ami_pr:pres:ind:act:3rd:sg
 1memetreatai memetre/atai:metre/w:perfp_vow:perf:ind:mp:3rd:pl:ionic
 1memfomh me/mfomh:me/mfomai:w_stem:pres:ind:mp:1st:sg
 1memna|ato memna/|ato:mimnh/skw:perfp_vow:plup:ind:mp:3rd:pl:doric
@@ -1316,14 +1370,18 @@
 1o)lisqhnai o)lisqh=nai:o)lisqa/nw:aor_pass:aor:inf:pass:late
 1o)lisqw o)lisqw=:o)lisqa/nw:aor_pass:aor:subj:pass:1st:sg:late
 1o)llenai o)lle/nai:o)/llumi:ath_primary:pres:inf:act
+1o)marteusa o)marteu=sa:o(marte/w:ew_pr:pres:part:act:fem:nom/voc:sg:ionic:rare
 1o)mmemeixmenon o)mmemei/xmenon:a)namei/gnumi:perfp_g:perf:part:mp:masc:acc:sg:aeolic o)mmemei/xmenon:a)namei/gnumi:perfp_g:perf:part:mp:neut:nom/acc:sg:aeolic
 1o)n o)/n:ei)mi/:irreg_mi:pres:part:act:masc:voc:sg o)/n:ei)mi/:irreg_mi:pres:part:act:neut:nom/voc/acc:sg
 1o)naiato o)nai/ato:o)ni/nhmi:ami_aor:aor:opt:mp:3rd:pl:poetic
 1o)nartais o)na/rtais:a)narta/w:ami_pr:pres:part:act:masc:nom:sg
+1o)nelwn o)ne/lwn:a)naire/w:aor2:aor:part:act:masc:nom/voc:sg:aeolic
 1o)nemeixnuto o)nemei/xnuto:a)namei/gnumi:umi_pr:imperf:ind:mp:3rd:sg:aeolic
 1o)nemignuto o)nemi/gnuto:a)namei/gnumi:umi_pr:imperf:ind:mp:3rd:sg:aeolic
 1o)netrope o)ne/trope:a)natre/pw:aor2:aor:ind:act:3rd:sg:aeolic
 1o)netropen o)ne/tropen:a)natre/pw:aor2:aor:ind:act:3rd:sg:aeolic:nu_movable
+1o)nihsi o)ni/hsi:a)ni/hmi:emi_pr:pres:ind:act:3rd:sg:aeolic
+1o)nihsin o)ni/hsin:a)ni/hmi:emi_pr:pres:ind:act:3rd:sg:aeolic:nu_movable
 1o)nkaleontes o)nkale/ontes:a)nakale/w:ew_pr:pres:part:act:masc:nom/voc:pl:aeolic:poetic
 1o)nnelhn o)nne/lhn:a)naire/w:aor2:aor:inf:act:aeolic
 1o)nnwrine o)nnw/rine:a)nori/nw:w_stem:imperf:ind:act:aeolic
@@ -1341,8 +1399,10 @@
 1o)ntoin o)/ntoin:ei)mi/:irreg_mi:pres:part:act:masc/neut:gen/dat:dual
 1o)ntos o)/ntos:ei)mi/:irreg_mi:pres:part:act:masc/neut:gen:sg
 1o)ntwn o)/ntwn:ei)mi/:irreg_mi:pres:imperat:act:3rd:pl:attic o)/ntwn:ei)mi/:irreg_mi:pres:part:act:masc/neut:gen:pl
+1o)reusa o)reu=sa:o(ra/w:aw_pr:pres:part:act:fem:nom/voc:sg:ionic:rare
 1o)rhmmi o)/rhmmi:o(ra/w:emi_pr:pres:ind:act:1st:sg:aeolic
 1o)rmatai o)/rmatai:o(rma/w:ami_pr:pres:ind:mp:3rd:sg:aeolic
+1o)rmeusa o)rmeu=sa:o(rma/w:aw_pr:pres:part:act:fem:nom/voc:sg:ionic:rare
 1o)rnumenoi o)rnume/noi:o)/rnumi:umi_pr:pres:part:mp:masc:nom/voc:pl:doric
 1o)rqai o)/rqai:o)/rnumi:ath_secondary:aor:inf:mid
 1o)rucai o)ru=cai:o)ru/ssw:aor1:aor:inf:act:rare
@@ -1441,6 +1501,7 @@
 1phrhtw phrh/tw:peira/w:aw_pr:pres:imperat:act:3rd:sg
 1phsqa ph=sqa:fhmi/:ath_primary:pres:subj:act:2nd:sg:epic
 1phsqe ph=sqe:fhmi/:ath_primary:pres:subj:act:2nd:pl:epic
+1pieusa pieu=sa:pi/nw:aor2:aor:part:act:fem:nom/voc:sg:ionic:rare
 1pimpleisi pi/mpleisi:pi/mplhmi:emi_pr:pres:ind:act:3rd:pl:aeolic
 1pimpleisin pi/mpleisin:pi/mplhmi:emi_pr:pres:ind:act:3rd:pl:aeolic:nu_movable
 1pineumenwn pineume/nwn:pi/nw:w_stem:pres:part:mp:masc/fem/neut:gen:pl:ionic
@@ -1450,6 +1511,7 @@
 1plh|s plh=|s:ple/w:ew_pr:pres:subj:act:2nd:sg:rare
 1plh|to plh=|to:pi/mplhmi:ath_secondary:aor:opt:mp:3rd:sg
 1plws plw/s:ple/w:ath_w_aor:aor:part:act:masc:nom:sg:epic
+1poh|s po/h|s:poie/w:ew_pr:pres:subj:act:2nd:sg:aeolic
 1pohmmen po/hmmen:poie/w:emi_pr:pres:ind:act:1st:pl:aeolic
 1potao(mai pota/o(mai:pota/omai:reg_fut:fut:ind:mid:1st:sg:doric
 1pothtai poth/tai:pota/omai:aw_pr:pres:ind:mp:3rd:sg:doric
@@ -1495,6 +1557,10 @@
 1qhnai qh=nai:ti/qhmi:emi_aor:aor:inf:act:late
 1qhsai qh=sai:qh=sai:aor1:aor:inf:act:late
 1qhsqai qh=sqai:qh=sai:ath_primary:pres:inf:mp
+1qnhiske qnh=iske:qnh/|skw:w_stem:pres:imperat:act:2nd:sg
+1qoien qoi=en:ti/qhmi:emi_aor:aor:opt:act:3rd:pl:late
+1qoio qoi=o:ti/qhmi:emi_aor:aor:opt:mid:2nd:sg:late
+1qou qou=:ti/qhmi:emi_aor:aor:imperat:mid:2nd:sg
 1qursaddwa(n qursaddwa(=n:qursa/zw:w_stem:pres:part:act:fem:gen:pl:doric
 1qursaddwan qursaddwa=n:qursa/zw:w_stem:pres:part:act:fem:gen:pl:doric
 1r(assate r(a/ssate:r(ai/nw:aor1:aor:imperat:act:2nd:pl:epic
@@ -1509,8 +1575,6 @@
 1sawis sa/wis:sw/|zw:omi_pr:pres:subj:act:2nd:sg:aeolic
 1skopan skopa=n:skopa/w:aw_pr:pres:inf:act
 1speio spei=o:e(/pomai:aor2:aor:imperat:mid:2nd:sg:epic
-1steatai ste/atai:i(/sthmi:perfp_vow:perf:ind:mp:3rd:pl:ionic:no_redupl
-1steato ste/ato:i(/sthmi:perfp_vow:plup:ind:mp:3rd:pl:ionic:no_redupl
 1stheton sth/eton:i(/sthmi:ath_primary:pres:subj:act:3rd:dual:epic
 1sthomen sth/omen:i(/sthmi:ath_primary:pres:subj:act:1st:pl:epic
 1strafhti stra/fhti:stre/fw:aor2_pass:aor:imperat:pass:2nd:sg:late
@@ -1539,7 +1603,6 @@
 1teqnaih teqnai/h:qnh/|skw:perf2_act:perf:opt:act:3rd:sg:epic
 1teqnaihn teqnai/hn:qnh/|skw:perf2_act:perf:opt:act:1st:sg:epic
 1teqnaihs teqnai/hs:qnh/|skw:perf2_act:perf:opt:act:2nd:sg:epic
-1teqnhws teqnhw/s:qnh/|skw:perf2_act:perf:part:epic:comp_only
 1tetimeatai tetime/atai:tima/w:perfp_vow:perf:ind:mp:3rd:pl:ionic
 1tetlaih tetlai/h:tla/w:ath_secondary:perf:opt:act:3rd:sg:epic
 1tetlaihn tetlai/hn:tla/w:ath_secondary:perf:opt:act:1st:sg:epic
@@ -1562,7 +1625,12 @@
 1u(poyiasai u(poyia=sai:u(poyia/omai:aw_pr:pres:ind:mp:2nd:sg:late
 1u(ptiah|si u(ptia/h|si:u(ptia/w:aw_pr:pres:subj:act:3rd:sg:epic
 1u(ptiah|sin u(ptia/h|sin:u(ptia/w:aw_pr:pres:subj:act:3rd:sg:epic:nu_movable
+1u)fhyen u)fh=yen:u(fa/ptw:aor1:aor:ind:act:3rd:sg:ionic:rare
+1u)hi u)/hi:u(/w:w_stem:pres:subj:act:3rd:sg:ionic:rare
 1u)pagon u)/pagon:u(pa/gw:w_stem:imperf:ind:act:1st:sg:aeolic u)/pagon:u(pa/gw:w_stem:imperf:ind:act:3rd:pl:aeolic
+1u)perbhi u)perbh=i:u(perbai/nw:ami_aor:aor:subj:act:3rd:sg:ionic:rare
+1u)perecei u)pere/cei:u(pere/xw:reg_fut:fut:ind:act:3rd:sg:ionic:rare
+1u)posxhtai u)po/sxhtai:u(pisxne/omai:aor2:aor:subj:mid:3rd:sg:ionic:rare
 1ve(koureuwn ve(koureu/wn:e(kureu/w:w_stem:pres:part:act:masc:nom:sg
 1vike vi=ke:ei)/kw:w_stem:pres:imperat:act:2nd:sg
 1voida voi=da:oi)=da:ath_primary:perf:ind:act:1st:sg:aeolic
@@ -1585,6 +1653,7 @@
 1w) w)=:ei)mi/:irreg_mi:pres:subj:act:1st:sg:attic:epic:doric:contr
 1w)flee w)/flee:o)fliska/nw:aor2:aor:ind:act:3rd:sg:ionic
 1w)fleen w)/fleen:o)fliska/nw:aor2:aor:ind:act:3rd:sg:ionic:nu_movable
+1w)ikhkas w)/ikhkas:oi)ke/w:perf_act:perf:ind:act:2nd:sg
 1w)|meqa w)/|meqa:oi)/omai:w_stem:imperf:ind:mp:1st:pl:syncope
 1w)|mhn w)/|mhn:oi)/omai:w_stem:imperf:ind:mp:1st:sg:syncope
 1w)|noxoaise w)|noxo/aise:oi)noxoeu/w:aor1:aor:ind:act:3rd:sg
@@ -1606,6 +1675,7 @@
 1w)nomazousin w)noma/zousin:o)noma/zw:w_stem:pres:ind:act:3rd:pl:nu_movable:late
 1w)noumhnen w)nou/mhnen:o)nomai/nw:aor1:aor:ind:act:3rd:sg
 1w)nti w)=nti:ei)mi/:irreg_mi:pres:subj:act:3rd:pl:doric:contr
+1w)rmhsan w)/rmhsan:o(rma/w:aor1:aor:ind:act:3rd:pl:ionic:rare
 1w)rqen w)=rqen:o)/rnumi:aor2:aor:ind:act:3rd:pl
 1w)rto w)=rto:o)/rnumi:aor2:aor:ind:mid:3rd:sg:epic:pb:a)na/:
 1w)si w)=si:ei)mi/:irreg_mi:pres:subj:act:3rd:pl:attic:epic:doric:contr
@@ -1615,6 +1685,7 @@
 1w)yeon w)/yeon:o)yei/w:w_stem:imperf:ind:act:1st:sg
 1xalaisi xa/laisi:xala/w:ami_pr:pres:ind:act:3rd:pl:aeolic
 1xalaisin xa/laisin:xala/w:ami_pr:pres:ind:act:3rd:pl:aeolic:nu_movable
+1xaskeushi xaskeu/shi:xa/skw:w_stem:pres:part:act:fem:dat:sg:ionic:rare
 1xaw xa/w:xa/w:aw_pr:pres:ind:act:1st:sg:rare
 1xh|s xh=|s:xe/w:ew_pr:pres:subj:act:2nd:sg:rare
 1xhre xh=re:xai/rw:w_stem:pres:imperat:act:2nd:sg
@@ -1740,6 +1811,7 @@
 3a)erobat :a)erobate/w:ew_denom
 3a)erodrom :a)erodrome/w:ew_denom
 3a)erometr :a)erometre/w:ew_denom
+3a)eromuq :a)eromuqe/w:ew_denom
 3a)eronom :a)eronome/w:ew_denom
 3a)eropor :a)eropore/w:ew_denom
 3a)ert :a)erta/zw:aw_denom :a)erta/zw:azw
@@ -2165,6 +2237,7 @@
 3a)nti :a)ntia/zw:azw :a)ntio/omai:ow_denom
 3a)ntibol :a)ntibole/w:ew_denom
 3a)ntico :a)nticoe/w:ew_denom
+3a)ntidik :a)ntidike/w:ew_denom
 3a)ntifer :a)ntiferi/zw:izw
 3a)ntignwmon :a)ntignwmone/w:ew_denom
 3a)ntigon :a)ntigoni/zw:izw
@@ -2197,7 +2270,6 @@
 3a)paiol :a)paiola/w:aw_denom
 3a)palfit :a)palfiti/zw:izw
 3a)paq :a)paqe/w:ew_denom
-3a)parren :a)parreno/w:ow_denom
 3a)pat :a)pata/w:aw_denom :a)pata/w:ew_denom:ionic :a)pateu/w:euw :a)patu/llw:ullw
 3a)ped :a)pedi/zw:izw
 3a)pedopoi :a)pedopoie/w:ew_denom
@@ -2280,6 +2352,7 @@
 3a)qhna :a)qhnai/zw:izw
 3a)ql a)_ql:a)qle/w:ew_denom:contr a)_ql:a)qleu/w:euw:contr
 3a)qli :a)qlio/omai:ow_denom
+3a)qlofor :a)eqlofore/w:ew_denom:late
 3a)qloqet :a)qloqete/w:ew_denom
 3a)qr :a)qre/w:ew_denom
 3a)qro :a)qroi/zw:izw
@@ -2426,7 +2499,7 @@
 3a)spak :a)spaka/zomai:azw
 3a)spali :a)spalieu/omai:euw :a)spalieu/w:euw
 3a)spar :a)spari/zw:izw
-3a)spid :a)spido/omai:ow_denom:pass :a)spido/w:ow_denom:comp_only
+3a)spid :a)spido/w:ow_denom:comp_only
 3a)spidofor :a)spidofore/w:ew_denom
 3a)splagxn :a)splagxne/w:ew_denom
 3a)spor :a)spore/w:ew_denom
@@ -2553,7 +2626,7 @@
 3ai)cwn :ai)cwneu/omai:euw
 3ai)doi :ai)doio/w:ow_denom
 3ai)g :ai)gi/zw:izw:comp_only
-3ai)geir :ai)geiro/omai:ow_denom:pass
+3ai)geir :ai)geiro/omai:ow_denom:comp_only
 3ai)gi :ai)gia/zw:azw
 3ai)gl :ai)gla/zw:azw
 3ai)globol :ai)globole/w:ew_denom
@@ -2855,10 +2928,9 @@
 3buq :buqi/zw:izw
 3burs :burseu/w:euw :burso/w:ow_denom
 3bursodey :bursodeye/w:ew_denom
-3bursodom :bussodomeu/w:ew_denom
 3bursotom :bursotome/w:ew_denom
 3buss :busso/w:ow_denom
-3bussodom :bussodomeu/w:euw
+3bussodom :bussodomeu/w:euw :bussodomeu/w:ew_denom:late
 3bwkol :boukole/w:ew_denom:doric
 3bwkoli :boukolia/zomai:azw:doric
 3bwl :bouleu/w:euw:doric :bwla/zw:azw
@@ -2920,6 +2992,7 @@
 3da :da/ptw:ptw :da/ssw:ss :dai/zw:izw da+:dai/zw:izw:aor
 3dadu :dadu/ssomai:ss
 3dafnhfor :dafnhfore/w:ew_denom
+3dafnofor :dafnhfore/w:ew_denom:late
 3da| :dhi+o/w:ow_denom
 3daid :daida/llw:allw :da|do/omai:ow_denom
 3daidal :daida/llw:ow_denom :daidaleu/omai:euw :daidalo/w:ow_denom
@@ -3144,6 +3217,7 @@
 3dixostat :dixostate/w:ew_denom
 3dixotom :dixotome/w:ew_denom
 3diy :diya/w:aw_denom
+3diyux :diyuxe/w:ew_denom
 3dnof :dnofe/w:ew_denom:comp_only
 3dnopal :dnopali/zw:izw
 3do :doia/zw:azw
@@ -3217,6 +3291,7 @@
 3drufa :drufa/ssw:ss
 3drufakt :drufakto/w:ow_denom
 3drum :druma/zw:azw
+3druotom :druotome/w:ew_denom
 3drwp :drwpa/zw:azw
 3drwpak :drwpaki/zw:izw
 3du :dua/w:aw_denom :dua/zw:azw:comp_only
@@ -3364,13 +3439,13 @@
 3e(rmhn :e(rmhneu/w:euw
 3e(rmolog :e(rmologe/w:ew_denom
 3e(rmomax :e(rmomaxe/w:ew_denom
-3e(rp :e(rpu/zw:uzw
+3e(rp :e(rpu/zw:uzw:syll_augment
 3e(rpet :e(rpeto/omai:ow_denom:comp_only
 3e(rpull :e(rpullo/omai:ow_denom:comp_only
 3e(ss :h(ssa/omai:ow_denom:ionic
 3e(st :e(stia/w:iaw_denom:syll_augment
 3e(sti :e(stio/omai:ow_denom
-3e(stiarx :e(stiarxe/w:ew_denom
+3e(stiarx :e(stiarxe/w:ew_denom:syll_augment
 3e(stioux :e(stiouxe/w:ew_denom
 3e(tair :e(taire/w:ew_denom :e(taireu/omai:euw :e(tairi/zw:izw
 3e(tairopoi :e(tairopoie/omai:ew_denom
@@ -4060,8 +4135,10 @@
 3filerg :filerge/w:ew_denom
 3filerist :fileriste/w:ew_denom
 3filern :filerne/w:ew_denom
+3fileuseb :fileusebe/w:ew_denom
 3filexqr :filexqre/w:ew_denom
 3filhd :filhde/w:ew_denom
+3filhdon :filhdone/w:ew_denom
 3filhko :filhkoe/w:ew_denom
 3filht :filhteu/w:euw
 3fili :filia/zw:azw :filio/w:ow_denom
@@ -4165,7 +4242,7 @@
 3fonokton :fonoktone/w:ew_denom
 3for :fora/zw:azw:comp_only :fore/w:ew_denom:frequentat :foreu/w:euw :fori/zw:izw:comp_only :foro/omai:ow_denom:comp_only :foru/nw:unw
 3forbei :forbeio/w:ow_denom
-3forbi :forbio/omai:ow_denom:pass:comp_only
+3forbi :forbio/omai:ow_denom:comp_only
 3foretr :foretri/zw:izw
 3form :formi/zw:izw
 3formofor :formofore/w:ew_denom
@@ -4375,7 +4452,6 @@
 3gigart gi_gart:gigarti/zw:izw:comp_only
 3gigglum :gigglumo/omai:ow_denom
 3giggr :giggra/zw:azw
-3gl :gla/zw:azw
 3glag :glaga/w:aw_denom
 3glak :glaka/w:aw_denom
 3glam :glama/w:aw_denom
@@ -4388,6 +4464,8 @@
 3gloi :gloia/zw:azw :gloio/omai:ow_denom
 3gloiopoi :gloiopoie/omai:ew_denom
 3gluk :gluka/zw:azw :gluki/zw:izw
+3glukolog :glukologe/w:ew_denom
+3glukotrof :glukotrofe/w:ew_denom
 3glukufwg :glukufwge/w:ew_denom
 3glukukarp :glukukarpe/w:ew_denom
 3glukumuq glukumu_q:glukumuqe/w:ew_denom
@@ -4606,7 +4684,7 @@
 3i(ppotrof :i(ppotrofe/w:ew_denom
 3i(ppwn :i(ppwne/w:ew_denom
 3i(r :i(era/omai:aw_denom :i(ereu/w:euw :i(reu/w:euw i_(r:i(ero/w:ow_denom:ionic
-3i(st :e(stia/w:iaw_denom:ionic :i(/sthmi:aw_denom
+3i(st :e(stia/w:iaw_denom:ionic
 3i(stiodrom :i(stiodrome/w:ew_denom
 3i(stiopoi :i(stiopoie/omai:ew_denom
 3i(stor :i(store/w:ew_denom
@@ -5022,6 +5100,7 @@
 3kerotup :kerotupe/w:ew_denom
 3kerout :keroutia/w:iaw_denom
 3kertom :kertome/w:ew_denom
+3kerwtup :kerotupe/w:ew_denom:late
 3kestr :kestreu/w:euw
 3kestrofulak :kestrofulake/w:ew_denom
 3ket :keteu/w:euw
@@ -5726,7 +5805,7 @@
 3lwpodut :lwpodute/w:ew_denom
 3lwrotom :lwrotome/w:ew_denom
 3lwt :lwte/w:ew_denom :lwti/zomai:izw
-3m :mu/rw:urw :mu/zw:uzw :muza/w:uzw
+3m :mu/rw:urw :mu/zw:uzw
 3ma :ma/ssw:ss
 3mad :mada/w:aw_denom :madi/zw:izw
 3madar :madaria/w:iaw_denom :madaro/w:ow_denom
@@ -5749,6 +5828,7 @@
 3makrofu :makrofue/w:ew_denom
 3makrofwn :makrofwne/w:ew_denom
 3makroghr :makroghra/w:aw_denom
+3makrohmer :makrohmereu/w:euw
 3makrokatalhkt :makrokatalhkte/w:ew_denom
 3makrokom :makrokome/w:ew_denom
 3makrolog :makrologe/w:ew_denom
@@ -5792,7 +5872,7 @@
 3mart :martu/romai:urw
 3martur :marture/w:ew_denom
 3marturopoi :marturopoie/w:ew_denom
-3maruk ma_ruk:mhruki/zw:izw:doric
+3maruk ma_ruk:mhruka/omai:izw:doric ma_ruk:mhruki/zw:izw:doric
 3mas :masa/omai:aw_denom
 3mass :masa/omai:aw_denom
 3mast :masta/zw:azw :masteu/w:euw :masti/zw:izw :mastia/w:iaw_denom
@@ -5832,9 +5912,10 @@
 3megalofwn :megalofwne/w:ew_denom
 3megalognwmon :megalognwmone/w:ew_denom
 3megalograf :megalografe/w:ew_denom
-3megaloourg :megaloourge/w:ew_denom
 3megalopoi :megalopoie/w:ew_denom
+3megalorhmon :megalorrhmone/w:ew_denom
 3megalorrhmon :megalorrhmone/w:ew_denom
+3megalourg :megaloerge/w:ew_denom
 3megaloyux :megaloyuxe/w:ew_denom
 3megar :megari/zw:izw
 3megeq :megeqo/omai:ow_denom :megequ/nw:unw
@@ -6035,9 +6116,10 @@
 3monotrop :monotrope/w:ew_denom
 3monoxord :monoxordi/zw:izw
 3monoxron :monoxrone/w:ew_denom
+3monqul :o)nquleu/w:euw
 3monw|d :monw|de/w:ew_denom
 3mor :mora/zomai:azw :more/w:ew_denom
-3morf :morfa/w:aw_denom :morfa/zw:azw :morfi/zw:izw:comp_only :morfo/w:ow_denom :morfu/nw:unw
+3morf :morfa/zw:azw :morfi/zw:izw:comp_only :morfo/w:ow_denom :morfu/nw:unw
 3morfopoi :morfopoie/w:ew_denom
 3morg :morgeu/w:euw
 3morm :mormu/nw:unw :mormu/rw:urw
@@ -6175,9 +6257,10 @@
 3neoprag :neoprage/w:ew_denom
 3neoss :neosseu/w:euw
 3neossopoi :neossopoie/w:ew_denom
-3neossotrof :neossotrofe/omai:ew_denom:pass :neossotrofe/w:ew_denom
-3neott :neosseu/w:euw
-3neottotrof :neossotrofe/omai:ew_denom:pass:attic
+3neossotrof :neossotrofe/w:ew_denom
+3neott :neosseu/w:euw:attic
+3neottopoi :neossopoie/w:ew_denom:attic
+3neottotrof :neossotrofe/w:ew_denom:attic
 3neourg :neourge/w:ew_denom
 3neoxm :neoxme/w:ew_denom :neoxmi/zw:izw :neoxmo/w:ow_denom
 3neur :neuri/zw:izw:comp_only :neuro/w:ow_denom
@@ -6236,9 +6319,9 @@
 3nosolog :nosologe/w:ew_denom
 3nosopoi :nosopoie/w:ew_denom
 3nosotuf :nosotufe/w:ew_denom
-3noss :nosseu/w:euw
-3nossopoi :nossopoie/omai:ew_denom
-3nossotrof :nossotrofe/w:ew_denom
+3noss :neosseu/w:euw:ionic
+3nossopoi :neossopoie/w:ew_denom:late
+3nossotrof :neossotrofe/w:ew_denom:late :nossotrofe/w:ew_denom
 3nost :noste/w:ew_denom :nosti/zw:izw
 3not :note/w:ew_denom :noti/zw:izw :notia/w:iaw_denom
 3nouqet :nouqete/w:ew_denom
@@ -6417,7 +6500,7 @@
 3o)fqalmobol :o)fqalmobole/w:ew_denom
 3o)fqalmopon :o)fqalmopone/w:ew_denom
 3o)fqalmwrux :o)fqalmwruxe/w:ew_denom
-3o)fru :o)frua/w:aw_denom :o)frua/zw:azw :o)fruo/omai:ow_denom:pass
+3o)fru :o)frua/w:aw_denom :o)frua/zw:azw :o)fruo/omai:ow_denom
 3o)gk :o)gka/omai:aw_denom :o)gke/w:ew_denom:comp_only :o)gko/w:ow_denom :o)gku/llomai:ullw
 3o)gkal :o)gkale/w:ew_denom
 3o)gkolog :o)gkologe/w:ew_denom
@@ -6732,6 +6815,7 @@
 3paiderast :paideraste/w:ew_denom :paiderasteu/w:euw
 3paidofil :paidofile/w:ew_denom
 3paidofor :paidofore/w:ew_denom
+3paidofqor :paidofqore/w:ew_denom
 3paidokom :paidokome/w:ew_denom
 3paidokton :paidoktone/w:ew_denom
 3paidonom :paidonome/w:ew_denom
@@ -6829,6 +6913,7 @@
 3patrofon :patrofone/w:ew_denom
 3patrokton :patroktone/w:ew_denom
 3patronom :patronome/omai:ew_denom:mp :patronome/w:ew_denom
+3patrotupt :patrotupte/w:ew_denom
 3patrwn :patrwneu/w:euw
 3patrwnum :patrwnume/omai:ew_denom
 3pattal :passaleu/w:euw:attic
@@ -6965,7 +7050,7 @@
 3piqan :piqaneu/omai:euw :piqano/w:ow_denom
 3piqanolog :piqanologe/w:ew_denom
 3piqanopoi :piqanopoie/w:ew_denom
-3piqhk :piqhki/zw:izw:comp_only
+3piqhk :piqhki/zw:izw
 3piqhkofag :piqhkofage/w:ew_denom
 3piss :pissi/zw:izw :pisso/w:ow_denom
 3pissaloif :pissaloife/w:ew_denom
@@ -7200,7 +7285,7 @@
 3prait :praiteu/w:euw
 3praktik :praktikeu/omai:euw
 3praktor :praktoreu/w:euw
-3pran :prani/zw:izw :prano/w:ow_denom
+3pran :prano/w:ow_denom pra_n:prhni/zw:izw
 3pras :prasi/zw:izw
 3prasi :prasia/zw:azw :prasio/w:ow_denom
 3prasin :prasini/zw:izw
@@ -7412,7 +7497,7 @@
 3qaumat :qaumati/zomai:izw
 3qaumatopoi :qaumatopoie/w:ew_denom
 3qaumatourg :qaumasiourge/w:ew_denom :qaumatourge/w:ew_denom
-3qe :qea/omai:aw_denom :qea/w:aw_denom :qea/zw:azw:comp_only :qeo/w:ow_denom:comp_only
+3qe :qea/omai:aw_denom :qea/zw:azw:comp_only :qeo/w:ow_denom:comp_only
 3qeagwg :qeagwge/w:ew_denom
 3qeatr qea_tr:qeatri/zw:izw
 3qeatroman :qeatromane/w:ew_denom
@@ -7573,6 +7658,7 @@
 3qureofor :qureofore/w:ew_denom
 3qurid :qurido/w:ow_denom
 3qurokop :qurokope/w:ew_denom
+3qurokroust :qurokrouste/w:ew_denom
 3qurs :qursa/zw:azw :qurso/w:ow_denom
 3qursofor :qursofore/w:ew_denom
 3qurwr :qurwre/w:ew_denom
@@ -7590,11 +7676,12 @@
 3qwum qwu+m:qauma/zw:azw:ionic
 3r(a :r(a/ptw:ptw r(a_:r(ai/zw:izw
 3r(aba :r(aba/ssw:ss
-3r(abd :r(abdi/zw:izw :r(abdo/omai:ow_denom
+3r(abd :r(abdeu/omai:euw :r(abdi/zw:izw :r(abdo/omai:ow_denom
 3r(abdofor :r(abdofore/w:ew_denom
 3r(abdonom :r(abdonome/w:ew_denom
 3r(abdoux :r(abdouxe/w:ew_denom
 3r(adan :r(adani/zw:izw
+3r(adiourg :r(a|diourge/w:ew_denom:later
 3r(afanid r(afani_d:r(afanido/w:ow_denom
 3r(ag :r(ago/w:ow_denom r(a_g:r(agi/zw:izw
 3r(aib :r(aibo/w:ow_denom
@@ -7603,6 +7690,8 @@
 3r(a|stwn :r(a|stwne/w:ew_denom :r(a|stwneu/w:euw
 3r(ak :r(ako/w:ow_denom
 3r(aketr :r(aketri/zw:izw
+3r(akk :r(axi/zw:izw:late
+3r(akodut :r(akodute/w:ew_denom
 3r(akofor :r(akofore/w:ew_denom
 3r(an :r(ani/zw:izw
 3r(ant :r(anti/zw:izw
@@ -7653,14 +7742,16 @@
 3r(od :r(odi/zw:izw
 3r(odan :r(odani/zw:izw
 3r(of :r(ofe/w:aw_denom :r(ofe/w:ew_denom
+3r(og :r(ogeu/w:euw
 3r(ogk :r(ogkia/w:iaw_denom
 3r(ogx :r(ogxa/zw:azw
 3r(ogxal :r(ogxali/zw:izw
 3r(oibd :r(oibde/w:ew_denom
 3r(oibdw|d :r(oibdw|de/w:ew_denom
 3r(oiz :r(oize/w:aw_denom :r(oize/w:ew_denom :r(oizo/w:ow_denom
-3r(omb :r(ombe/w:ew_denom:comp_only :r(ombi/zw:izw :r(ombo/w:ow_denom
+3r(omb :r(ombe/w:ew_denom :r(ombe/w:ew_denom:comp_only :r(ombi/zw:izw :r(ombo/w:ow_denom
 3r(omf :r(omfa/zw:azw
+3r(opal :r(opali/zw:izw
 3r(oq :r(oqe/w:ew_denom
 3r(oqi :r(oqia/zw:azw
 3r(oqopug :r(oqopugi/zw:izw
@@ -7702,7 +7793,7 @@
 3saghfor :saghfore/w:ew_denom
 3saghn :saghneu/w:euw
 3sagmat :sagmati/zw:izw :sagmato/w:ow_denom
-3saikwn :saikwne/w:ew_denom
+3saikwn :saikwne/w:ew_denom :saikwne/w:izw
 3sak :sakeu/w:euw :saki/zw:izw
 3sakel :sakeli/zw:izw
 3sakk :sakeu/w:ew_denom :saki/zw:izw
@@ -7723,7 +7814,7 @@
 3saostr :saostre/w:ew_denom
 3sapr :sapri/zw:izw :sapro/w:ow_denom :sapru/nomai:unw
 3saprofag :saprofage/w:ew_denom
-3saqr :saqri/zw:izw :saqro/w:ow_denom
+3saqr :saqro/w:ow_denom
 3sar :saro/w:ow_denom
 3sard :sarda/zw:azw
 3sardan :sardano/w:ow_denom
@@ -7738,7 +7829,7 @@
 3sarwn :sarwni/zw:izw
 3satrap :satrapeu/w:euw
 3satur :saturi/zw:izw :saturia/w:iaw_denom
-3saul :saulo/omai:ow_denom:pass
+3saul :saulo/omai:ow_denom
 3sauloprwkt :sauloprwktia/w:iaw_denom
 3sauni :saunia/zw:azw
 3sbat :a)mfisbhte/w:ew_denom:ionic:pb:a)mfi/:
@@ -7780,7 +7871,7 @@
 3sfarag :sfarage/omai:ew_denom :sfaragi/zw:izw
 3sfedan :sfedana/w:aw_denom
 3sfendik :sfendiki/zw:izw
-3sfendon :sfendona/w:aw_denom :sfendona/w:ew_denom:late :sfendoni/zw:izw
+3sfendon :sfendona/w:aw_denom :sfendona/w:ew_denom:late :sfendona/w:izw:late
 3sfeter :sfeteri/zomai:izw :sfeteri/zw:izw
 3sfhk :sfhko/w:ow_denom
 3sfhn :sfhno/w:ow_denom
@@ -7891,7 +7982,7 @@
 3skatofag :skatofage/w:ew_denom
 3ske :ske/ptomai:ptw :skeua/zw:azw
 3sked :skeda/nnumi:azw :skeda/w:aw_denom
-3skel :skeli/zw:izw:comp_only
+3skel :skeli/zw:izw
 3skelet :skeleteu/w:euw :skeleti/zw:izw :skeleto/w:ow_denom
 3skep :skepa/w:aw_denom :skepa/zw:azw
 3skeparn :skeparni/zw:izw
@@ -8346,6 +8437,7 @@
 3tabl :tabli/zw:izw
 3taci :tacio/omai:ow_denom
 3taciarx :taciarxe/w:ew_denom
+3tad ta_d:thdeu/w:euw:comp_only
 3tafi :tafia/zw:azw:comp_only
 3tafr :tafreu/w:euw
 3tafrobol :tafrobole/w:ew_denom
@@ -8686,7 +8778,7 @@
 3tumpanofor :tumpanofore/omai:ew_denom
 3tuntl :tuntla/zw:azw
 3tup :tupa/zw:azw :tupe/w:ew_denom :tupo/w:ow_denom
-3tur :ture/w:ew_denom tu_r:tureu/w:euw tu_r:turo/w:ow_denom:comp_only
+3tur :ture/w:ew_denom tu_r:tureu/w:euw tu_r:tureu/w:ew_denom tu_r:turo/w:ow_denom tu_r:turo/w:ow_denom:comp_only
 3turann :turanneu/w:euw :turanneu/w:ew_denom :turanni/zw:izw :turannia/w:iaw_denom
 3turannokton :turannoktone/w:ew_denom
 3turb :turba/zw:azw
@@ -8751,6 +8843,7 @@
 3u(lourg u(_lourg:u(lourge/w:ew_denom
 3u(loxar :u(loxare/w:ew_denom
 3u(lwr :u(lwre/w:ew_denom
+3u(mart :o(marte/w:ew_denom
 3u(men :u(meno/w:ow_denom
 3u(menai :u(menaio/w:ow_denom
 3u(mn :u(mne/w:ew_denom
@@ -8820,7 +8913,6 @@
 3w(ronom :w(ronome/w:ew_denom :w(ronomeu/w:euw
 3w(roqet :w(roqete/w:ew_denom
 3w(roskop :w(roskope/w:ew_denom
-3w) :w)/|zw:izw
 3w)b :w)ba/zw:azw
 3w)dun :o)duna/w:ew_denom
 3w)fel :w)fele/w:ew_denom
@@ -9053,6 +9145,7 @@
 3xrim :xri/mptw:ptw
 3xristian :xristiani/zw:izw
 3xro :xroa/zw:azw :xroi/zw:izw
+3xroi :xroi/zw:izw:epic:late
 3xron :xrone/w:ew_denom:comp_only :xroni/zw:izw :xrono/w:ow_denom
 3xroni :xronio/omai:ow_denom
 3xronograf :xronografe/w:ew_denom
@@ -9214,9 +9307,10 @@
 3zw| :zw|o/w:ow_denom
 3zw|graf :zwgrafe/w:ew_denom
 3zw|ofag :zw|ofage/w:ew_denom
-3zw|ogon :zw|ogone/w:ew_denom
+3zw|ogon :zwogone/w:ew_denom
 3zw|oplast :zw|oplaste/w:ew_denom
-3zw|opoi :zw|opoie/w:ew_denom
+3zw|opoi :zwopoie/w:ew_denom
+3zw|oqut :zwoqute/w:ew_denom
 3zw|otok :zwotoke/w:ew_denom
 3zw|otrof :zw|otrofe/w:ew_denom
 3zwm :zwmeu/w:euw
@@ -9224,7 +9318,8 @@
 3zwofor :zwofore/w:ew_denom
 3zwofut :zwofute/w:ew_denom
 3zwogon :zwogone/w:ew_denom
-3zwopoi :zwopoie/w2:ew_denom :zwopoie/w:ew_denom
+3zwoplast :zw|oplaste/w:ew_denom
+3zwopoi :zwopoie/w:ew_denom
 3zwoqet :zwoqete/w:ew_denom
 3zwoqut :zwoqute/w:ew_denom
 3zwotok :zwotoke/w:ew_denom
@@ -9391,6 +9486,7 @@ a)eriz :a)eri/zw:w_stem:izw
 a)erobat :a)erobate/w:ew_pr:ew_denom
 a)erodrom :a)erodrome/w:ew_pr:ew_denom
 a)erometr :a)erometre/w:ew_pr:ew_denom
+a)eromuq :a)eromuqe/w:ew_pr:ew_denom
 a)eronom :a)eronome/w:ew_pr:ew_denom
 a)eropor :a)eropore/w:ew_pr:ew_denom
 a)erq :ai)/rw:aor_pass:eirw:epic:ionic
@@ -9588,7 +9684,7 @@ a)kaust :a)kausto/w:ow_pr:ow_denom
 a)kax :a)xeu/w:aor2:redupl
 a)kaxe :a)xeu/w:ath_primary:perf:part:pass
 a)kaxei :a)xeu/w:perfp_vow:plup:ind:pass:3rd:pl:epic:unaugmented
-a)kaxh :a)xeu/w:ath_primary:pass :a)xeu/w:ath_primary:perf:part:pass :a)xeu/w:perfp_vow:opt:pass :a)xeu/w:perfp_vow:plup:ind:pass:3rd:pl:epic:unaugmented
+a)kaxh :a)xeu/w:ath_primary:perf:part:pass :a)xeu/w:perfp_vow:mp :a)xeu/w:perfp_vow:plup:ind:pass:3rd:pl:epic:unaugmented
 a)kaxhs :a)xeu/w:aor1:ev_stem:epic:unaugmented:attic_redupl :a)xeu/w:reg_fut:ev_stem:attic_redupl
 a)kaxiz :a)kaxi/zomai:w_stem:izw :a)kaxi/zw:w_stem:izw
 a)kaxun a)kaxu_n:a)kaxu/nw:w_stem:unw
@@ -9699,7 +9795,7 @@ a)leaz :a)lea/zw:w_stem:azw
 a)lec :a)le/cw:aor1:reg_conj :a)le/cw:reg_fut:reg_conj :a)le/cw:w_stem
 a)lecandriz :a)lecandri/zw:w_stem:izw
 a)lechs :a)le/cw:aor1:e_suppl :a)le/cw:reg_fut:e_suppl
-a)leein :a)leei/nw:aor1:einw:inf:act:late :a)leei/nw:w_stem:einw
+a)leein :a)leei/nw:aor1:einw :a)leei/nw:w_stem:einw
 a)leg :a)le/gw:w_stem
 a)legiz :a)legi/zw:w_stem:izw
 a)legun a)legu_n:a)legu/nw:w_stem:unw
@@ -9819,6 +9915,7 @@ a)malqeu :a)malqeu/w:w_stem:euw
 a)maqain :a)maqai/nw:w_stem:ainw
 a)maqun a)maqu_n:a)maqu/nw:w_stem:unw
 a)mareu :a)mareu/w:w_stem:euw
+a)mart :a(marta/nw:aor2:ionic:rare
 a)maruss :a)maru/ssw:w_stem:ss
 a)mas a)_mas:a)ma/w:reg_fut:a_stem:mid:3rd:sg
 a)maur :a)mauro/w:ow_pr:ow_denom
@@ -9950,6 +10047,7 @@ a)natrikofu :a)natrixofue/w:ew_pr:ew_denom
 a)natripl :a)natriplo/w:ow_pr:ow_denom
 a)naxeluss :a)naxelu/ssomai:w_stem:ss
 a)naxliz :a)naxli/zw:w_stem:izw
+a)ndan :a(nda/nw:w_stem:ionic:rare
 a)ndixaz :a)ndixa/zw:w_stem:azw
 a)ndr :a)ndro/w:ow_pr:ow_denom
 a)ndrafuss :a)ndrafu/ssw:w_stem:ss
@@ -10000,8 +10098,9 @@ a)nnwnarx :a)nnwnarxe/w:ew_pr:ew_denom
 a)nnwneu :a)nnwneu/omai:w_stem:euw
 a)nohtain :a)nohtai/nw:w_stem:ainw
 a)nohteu :a)nohteu/w:w_stem:euw
-a)noic :a)noi/gnumi:aor1:reg_conj:root_preverb:rpb:a)na/:
-a)noig :a)noi/gnumi:aor2_pass:root_preverb:rpb:a)na/: :a)noi/gnumi:w_stem:reg_conj:imperf:ind:act:root_preverb:rare:rpb:a)na/:
+a)noic :a)noi/gnumi:aor1:reg_conj:late
+a)noig :a)noi/gnumi:aor2_pass:late :a)noi/gnumi:w_stem:reg_conj:late
+a)noixq :a)noi/gnumi:aor_pass:reg_conj:late
 a)nokwxeu :a)nokwxeu/w:w_stem:euw
 a)nolb :a)nolbe/w:ew_pr:ew_denom
 a)nom :a)nome/w:ew_pr:ew_denom
@@ -10046,6 +10145,7 @@ a)nti :a)ntia/w:aw_pr:a_stem
 a)ntias :a)ntia/w:aor1:a_stem :a)ntia/w:reg_fut:a_stem
 a)ntibol :a)ntibole/w:ew_pr:ew_denom
 a)ntico :a)nticoe/w:ew_pr:ew_denom
+a)ntidik :a)ntidike/w:ew_pr:ew_denom
 a)ntiferiz :a)ntiferi/zw:w_stem:izw
 a)ntignwmon :a)ntignwmone/w:ew_pr:ew_denom
 a)ntigoniz :a)ntigoni/zw:w_stem:izw
@@ -10094,8 +10194,8 @@ a)pafisk :a)pafi/skw:w_stem:skw
 a)paideut :a)paideute/w:ew_pr:ew_denom
 a)paiol :a)paiola/w:aw_pr:aw_denom
 a)palfitiz :a)palfiti/zw:w_stem:izw
+a)pamfisk :a)pamfi/skw:w_stem
 a)paq :a)paqe/w:ew_pr:ew_denom
-a)parren :a)parreno/w:ow_pr:ow_denom
 a)pat :a)pata/w:ew_pr:ew_denom:ionic
 a)pateu :a)pateu/w:w_stem:euw
 a)patull :a)patu/llw:w_stem:ullw
@@ -10267,6 +10367,7 @@ a)rkteu :a)rkteu/w:w_stem:euw
 a)rkuwr :a)rkuwre/w:ew_pr:ew_denom
 a)rmeniz :a)rmeni/zw:w_stem:izw
 a)rmenopoi :a)rmenopoie/w:ew_pr:ew_denom
+a)rmoz :a(rmo/zw:w_stem:ionic:rare
 a)rn :a)/rnumai:umi_pr:numi:mp :a)rne/omai:ew_pr:ew_denom
 a)rneu :a)rneu/w:w_stem:euw
 a)ro :a)ro/w:ath_primary:o_stem
@@ -10400,7 +10501,7 @@ a)spakaz :a)spaka/zomai:w_stem:azw
 a)spalieu :a)spalieu/omai:w_stem:euw :a)spalieu/w:w_stem:euw
 a)spariz :a)spari/zw:w_stem:izw
 a)spaz :a)spa/zomai:w_stem:azw
-a)spid :a)spido/omai:ow_pr:ow_denom:pass :a)spido/w:ow_pr:ow_denom:comp_only
+a)spid :a)spido/w:ow_pr:ow_denom:comp_only
 a)spidofor :a)spidofore/w:ew_pr:ew_denom
 a)spiz :a)spi/zw:w_stem:izw
 a)splagxn :a)splagxne/w:ew_pr:ew_denom
@@ -10477,6 +10578,7 @@ a)tit :a)tite/w:ew_pr:ew_denom
 a)titall :a)tita/llw:w_stem:allw
 a)tiz :a)ti/zw:w_stem:izw:poetic
 a)tlht :a)tlhte/w:ew_pr:ew_denom
+a)tlofor :a)eqlofore/w:ew_pr:ew_denom:late
 a)tloqet :a)qloqete/w:ew_pr:ew_denom
 a)tm :a)tme/w:ew_pr:ew_denom:comp_only
 a)tmeu :a)tmeu/w:w_stem:euw
@@ -10572,7 +10674,7 @@ ai)des :ai)de/omai:aor1:e_stem :ai)de/omai:reg_fut:e_stem
 ai)desq :ai)de/omai:aor_pass:e_stem
 ai)dess :ai)de/omai:aor1:e_stem:imperat:mid:2nd:sg:epic :ai)de/omai:reg_fut:e_stem:epic
 ai)doi :ai)doio/w:ow_pr:ow_denom
-ai)geir :ai)geiro/omai:ow_pr:ow_denom:pass
+ai)geir :ai)geiro/omai:ow_pr:ow_denom:comp_only
 ai)giaz :ai)gia/zw:w_stem:azw
 ai)giz :ai)gi/zw:w_stem:izw:comp_only
 ai)glaz :ai)gla/zw:w_stem:azw
@@ -10620,6 +10722,7 @@ ai)simw :ai)simo/w:perfp_vow:ow_denom:no_redupl
 ai)siopoi :ai)siopoie/w:ew_pr:ew_denom
 ai)sq :ai)sqa/nomai:aor2:anw:mid :ai)sqa/nomai:w_stem:mp:attic:later
 ai)sqan :ai)sqa/nomai:w_stem:anw:mp
+ai)sqanq :ai)sqa/nomai:aor_pass:late
 ai)sqhq :ai)sqa/nomai:aor_pass
 ai)sqhs :ai)sqa/nomai:reg_fut:anw:mid
 ai)sqht :ai)sqa/nomai:os_on:anw
@@ -10897,7 +11000,7 @@ blefq :ble/pw:aor_pass:reg_conj
 blemeain :blemeai/nw:w_stem:ainw:pres:act
 blep :ble/pw:w_stem:reg_conj
 blept :ble/pw:os_on:reg_conj
-bley :ble/pw:aor1:reg_conj :ble/pw:reg_fut:reg_conj:mid
+bley :ble/pw:aor1:reg_conj :ble/pw:reg_fut:reg_conj:act:late :ble/pw:reg_fut:reg_conj:mid
 blh :ba/llw:ath_secondary:aor:ind:dual :ba/llw:ath_secondary:aor:ind:mid:3rd:sg:epic:syncope :ba/llw:ath_secondary:aor:inf:mp:epic:stem_acc :ba/llw:ath_secondary:aor:part:mid:epic :ba/llw:s_tos:e_stem:masc/fem
 blhq :ba/llw:aor_pass:e_stem
 blhs :ba/llw:reg_fut:e_stem:mid
@@ -10913,12 +11016,12 @@ bliss :bli/ttw:w_stem:ss
 blituriz :blituri/zomai:w_stem:izw
 bliz :bli/zw:w_stem:izw
 blu blu_:blu/w:w_stem
-blus :blu/zw:aor1:reg_conj :blu/zw:reg_fut:reg_conj
+blus :blu/zw:aor1:reg_conj :blu/zw:reg_fut:reg_conj blu_s:blu/zw:aor1:late
 blusq :blu/zw:aor_pass:reg_conj
 blusqain :blusta/nw:w_stem
 blustan :blusta/nw:w_stem
 bluxaz :bluxa/zw:w_stem:azw
-bluz :blu/zw:w_stem:reg_conj
+bluz :blu/zw:w_stem:reg_conj blu_z:blu/zw:w_stem:late
 blwsk :blw/skw:w_stem:o_stem
 bo :boo/w:ow_pr:ow_denom
 boaq boa_q:bohqe/w:ew_pr:ew_denom:doric
@@ -10947,9 +11050,9 @@ borbor :borboro/w:ow_pr:ow_denom
 borboriz :borbori/zw:w_stem:izw
 borboruz :borboru/zw:w_stem:uzw
 boreu :boreu/w:w_stem:euw
-bosk :bo/skw:reg_fut:mid:doric :bo/skw:w_stem:skw :boske/w:ew_pr:ew_denom:comp_only
+bosk :bo/skw:ew_pr:e_stem:act:late :bo/skw:w_stem:skw :boske/w:ew_pr:ew_denom:comp_only
 boskhq :bo/skw:aor_pass:e_stem
-boskhs :bo/skw:aor1:e_stem :bo/skw:reg_fut:e_stem
+boskhs :bo/skw:aor1:e_stem :bo/skw:ew_fut:mid:doric :bo/skw:reg_fut:e_stem
 boskht :bo/skw:os_on:e_stem
 bostrux :bostruxo/omai:ow_pr:ow_denom
 bostruxiz :bostruxi/zw:w_stem:izw
@@ -11034,6 +11137,7 @@ brot :broto/omai:ow_pr:ow_denom
 brotokton :brotoktone/w:ew_pr:ew_denom
 brox :bro/xw:aor2_pass:epic:comp_only :broxe/w:ew_pr:ew_denom:comp_only
 broxiz :broxi/zw:w_stem:izw:comp_only
+broxq :bro/xw:aor_pass:reg_conj:comp_only
 broxqiz :broxqi/zw:w_stem:izw:comp_only
 bru :bruo/omai:ow_pr:ow_denom bru_:bru/w:w_stem:reg_conj
 bruaz :brua/zw:w_stem:azw :brua/zw:w_stem:azw:comp_only
@@ -11052,6 +11156,7 @@ brwm :brwma/omai:aw_pr:aw_denom :brwme/w:ew_pr:ew_denom
 brwmatiz :brwmati/zw:w_stem:izw
 brwq :bibrw/skw:aor_pass:o_stem
 brws :bibrw/skw:aor1:o_stem :bibrw/skw:reg_fut:o_stem:mid
+brwz :brw/zw:w_stem:ionic
 bu bu_:bu/w:w_stem:reg_conj
 bukan :bukana/w:aw_pr:aw_denom
 bukaniz :boukini/zw:w_stem:izw
@@ -11063,12 +11168,12 @@ buqiz :buqi/zw:w_stem:izw
 burs :burso/w:ow_pr:ow_denom
 burseu :burseu/w:w_stem:euw
 bursodey :bursodeye/w:ew_pr:ew_denom
-bursodom :bussodomeu/w:ew_pr:ew_denom
 bursotom :bursotome/w:ew_pr:ew_denom
 bus bu_s:bu/w:aor1:reg_conj bu_s:bu/w:reg_fut:reg_conj
 busodomeu :bussodomeu/w:w_stem:euw
 busq bu_sq:bu/w:aor_pass:reg_conj
 buss :busso/w:ow_pr:ow_denom
+bussodom :bussodomeu/w:ew_pr:ew_denom:late
 buz :bu/zw2:w_stem:uzw :bu/zw:w_stem:uzw
 buzan :buza/nw:w_stem
 buzas :buza/nw:aor1 :buza/nw:aor2:ind:2nd:late
@@ -11161,6 +11266,7 @@ dab :dai/w:aor2_pass
 dac da_c:da/knw:reg_fut:reg_conj:doric
 daduss :dadu/ssomai:w_stem:ss
 dafnhfor :dafnhfore/w:ew_pr:ew_denom
+dafnofor :dafnhfore/w:ew_pr:ew_denom:late
 dahs :da/w:reg_fut:e_stem:mid:intrans
 daht :da/w:os_on:e_stem:intrans
 dai :dai/w2:w_stem:reg_conj :dai/w:w_stem:reg_conj:mp :dai/w:w_stem:reg_conj:pres:act :dhi+o/w:ow_pr:ow_denom
@@ -11190,7 +11296,7 @@ dakruq dakru_q:dakru/w:aor_pass:reg_conj
 dakrurro :dakrurroe/w:ew_pr:ew_denom
 dakrus dakru_s:dakru/w:aor1:reg_conj dakru_s:dakru/w:reg_fut:reg_conj
 dakrut dakru_t:dakru/w:os_on:reg_conj
-dakruxe :dakruxe/wn:w_stem:part:act
+dakrux :dakruxe/w:evw_pr:ev_stem
 daktuliz :daktuli/zw:w_stem:izw
 daktulodeikt :daktulodeikte/w:ew_pr:ew_denom
 dal da_l:dhle/omai:ew_pr:ew_denom:doric
@@ -11265,6 +11371,7 @@ dedisk :deidi/skomai:w_stem:mp :deidi/ssomai:w_stem:mp
 dediw :diw/kw:perfp_g:reg_conj
 dediwx :diw/kw:perf_act:reg_conj:attic:prose:later
 dediyhk :diya/w:perf_act:a_stem
+dedma dedma_:dama/zw:perfp_vow:a_stem:doric
 dedmh :dama/zw:perfp_vow:a_stem :de/mw:perfp_vow:e_suppl:syncope
 dedmhs :dama/zw:fut_perf:a_stem:mid
 dedo :di/dwmi:perfp_vow:o_stem :doke/w:perfp_g:reg_conj
@@ -11302,6 +11409,7 @@ deikt :dei/knumi:os_on:reg_conj
 deil :dei/lomai:w_stem:mp :deilo/omai:ow_pr:ow_denom
 deilain :deilai/nw:w_stem:ainw
 deilandr :deilandre/w:ew_pr:ew_denom
+deilanq :deilai/nw:aor_pass:ainw:late
 deili :deilia/w:aw_pr:iaw_denom
 deilokop :deilokope/w:ew_pr:ew_denom
 deim :de/mw:aor1
@@ -11571,6 +11679,7 @@ dixostat :dixostate/w:ew_pr:ew_denom
 dixotom :dixotome/w:ew_pr:ew_denom
 diy :diya/w:ajw_pr:a_stem :diya/w:aw_pr:aw_denom
 diyhs :diya/w:aor1:a_stem :diya/w:reg_fut:a_stem
+diyux :diyuxe/w:ew_pr:ew_denom
 diz :di/zw:w_stem:epic:unaugmented di_z:di/zw:w_stem
 diza diza_:di/zhmai:ath_primary:a_stem:mp
 dizas diza_s:di/zhmai:aor1:a_stem:mid:epic:doric:aeolic diza_s:di/zhmai:reg_fut:a_stem:mid:epic:doric:aeolic
@@ -11680,6 +11789,7 @@ drufakt :drufakto/w:ow_pr:ow_denom
 drufass :drufa/ssw:w_stem:ss
 drufaz :drufa/zw:w_stem:azw
 drumaz :druma/zw:w_stem:azw
+druotom :druotome/w:ew_pr:ew_denom
 druss :dru/ssomai:w_stem:ss :dru/ssw:w_stem:ss
 drw :dra/w:w_stem:pres:opt:act:1st:sg:epic
 drwpakiz :drwpaki/zw:w_stem:izw
@@ -11885,7 +11995,7 @@ e(rp :e(/rpw:w_stem:reg_conj:syll_augment
 e(rpet :e(rpeto/omai:ow_pr:ow_denom:comp_only
 e(rpull :e(rpullo/omai:ow_pr:ow_denom:comp_only
 e(rpus :e(/rpw:aor1:reg_conj:attic:syll_augment
-e(rpuz :e(rpu/zw:w_stem:uzw
+e(rpuz :e(rpu/zw:w_stem:uzw:syll_augment
 e(ry :e(/rpw:reg_fut:reg_conj:syll_augment
 e(s :e(/nnumi:aor1:reg_conj:epic:unaugmented :e(/nnumi:reg_fut:reg_conj :e(/zomai:aor1:reg_conj:act:epic:syll_augment:causal :e(/zomai:aor1:reg_conj:mid:epic :i(/zw:aor1:part:act
 e(sd :e(/zomai:w_stem:reg_conj:doric
@@ -11902,7 +12012,7 @@ e(sthc :i(/sthmi:fut_perf :i(/sthmi:fut_perf:act :i(/sthmi:fut_perf:mid
 e(sthk :i(/sthmi:perf_act :i(/sthmi:perf_act:plup :i(/sthmi:perf_act:plup:ionic
 e(sti :e(stio/omai:ow_pr:ow_denom
 e(stia e(stia_:e(stia/w:perfp_vow:iaw_denom:attic:syll_augment:no_redupl
-e(stiarx :e(stiarxe/w:ew_pr:ew_denom
+e(stiarx :e(stiarxe/w:ew_pr:ew_denom:syll_augment
 e(stioux :e(stiouxe/w:ew_pr:ew_denom
 e(tair :e(taire/w:ew_pr:ew_denom
 e(taireu :e(taireu/omai:w_stem:euw
@@ -12179,8 +12289,8 @@ e)lhle :e)lau/nw:perfp_d:plup:ind:pass:3rd:pl:epic:unaugmented:attic_redupl :e)l
 e)lhli :e(li/ssw:perfp_g:syll_augment
 e)lhlouq :e)/rxomai:perf_act:attic_redupl
 e)lhluq :e)/rxomai:perf_act:attic_redupl :e)/rxomai:perf_act:plup:ionic:unaugmented:attic_redupl
-e)linu e)li_nu:e)linu/w:w_stem:reg_conj
-e)linus e)li_nus:e)linu/w:aor1:reg_conj e)li_nus:e)linu/w:reg_fut:reg_conj
+e)linu e)li_nu_:e)linu/w:w_stem:reg_conj
+e)linus e)li_nu_s:e)linu/w:aor1:reg_conj e)li_nu_s:e)linu/w:reg_fut:reg_conj
 e)liss :e(li/ssw:w_stem:ss:syll_augment
 e)lk :e(/lkw:w_stem:aeolic
 e)llatt :e)lasso/w:ow_pr:ow_denom:late
@@ -12203,6 +12313,7 @@ e)m :e)me/w:ew_fut:e_stem :e)me/w:ew_pr:e_stem
 e)mboleu :e)mboleu/w:w_stem:euw
 e)mbruotom :e)mbruotome/w:ew_pr:ew_denom
 e)mbruoulk :e)mbruoulke/w:ew_pr:ew_denom
+e)meq :e)me/w:aor_pass:e_stem
 e)mes :e)me/w:aor1:e_stem :e)me/w:reg_fut:e_stem
 e)mess :e)me/w:aor1:e_stem:epic:unaugmented
 e)methriz :e)methri/zw:w_stem:izw
@@ -12365,6 +12476,7 @@ e)pimhnieu :e)pimhnieu/w:w_stem:euw
 e)pimwl :e)pimwle/w:ew_pr:ew_denom
 e)pipamfal :e)pipamfala/w:aw_pr:aw_denom
 e)piplaz :e)pipla/zw:w_stem:azw
+e)piprosq :e)piprosqe/w:ew_pr
 e)piqalun e)piqalu_n:e)piqalu/nw:w_stem:unw
 e)piqhmat :e)piqhmato/w:ow_pr:ow_denom
 e)piqusi :e)piqusia/w:aw_pr:iaw_denom
@@ -12397,7 +12509,7 @@ e)pwriaz :e)pwria/zw:w_stem:azw
 e)q :e)/qw:w_stem
 e)qeir :e)qei/rw:w_stem:eirw
 e)qeiraz :e)qeira/zw:w_stem:azw
-e)qel :e)qe/lw:w_stem
+e)qel :e)qe/lw:emi_pr:act:aeolic :e)qe/lw:w_stem
 e)qelexqr :e)qelexqre/w:ew_pr:ew_denom
 e)qelhs :e)qe/lw:aor1:e_suppl :e)qe/lw:aor1:e_suppl:epic:unaugmented :e)qe/lw:reg_fut:e_suppl
 e)qelht :e)qe/lw:os_on:e_suppl
@@ -12414,7 +12526,7 @@ e)raniz :e)rani/zw:w_stem:izw
 e)raq :e)ra/w2:aor_pass:a_stem
 e)ras :e)/ramai:aor1:a_stem :e)ra/w2:aor1:a_stem
 e)rasq :e)/ramai:aor_pass:a_stem
-e)rass :e)/ramai:aor1:a_stem:3rd:sg:epic
+e)rass :e)/ramai:aor1:a_stem:ind:mid:epic
 e)rasteu :e)rasteu/w:w_stem:euw
 e)rastri :e)rastria/w:aw_pr:iaw_denom
 e)ratiz :e)rati/zw:w_stem:izw
@@ -12497,6 +12609,7 @@ e)riopwl :e)riopwle/w:ew_pr:ew_denom
 e)riourg :e)riourge/w:ew_pr:ew_denom
 e)rip :e)rei/pw:aor2:act :e)rei/pw:aor2_pass :e)rei/pw:ow_pr:ow_denom :e)ripo/w:ow_pr:ow_denom
 e)rn :e)rno/omai:ow_pr:ow_denom
+e)rp :e(/rpw:w_stem:reg_conj:syll_augment
 e)rr :e)/rrw:w_stem
 e)rra :r(a/ssw:perfp_g :r(ai/nw:perfp_n:ainw :r(ai/nw:perfp_n:ainw:pass:3rd:pl
 e)rrai :r(ai/w:perfp_s:reg_conj:late
@@ -12791,6 +12904,7 @@ eu)fhm :eu)fhme/w:ew_pr:ew_denom
 eu)fhmiz :eu)fhmi/zomai:w_stem:izw
 eu)for :eu)fore/w:ew_pr:ew_denom
 eu)fqogg :eu)fqogge/w:ew_pr:ew_denom
+eu)fragk :eu)frai/nw:perf_act:late
 eu)frain :eu)frai/nw:w_stem:ainw :eu)frai/nw:w_stem:ainw:imperf:syll_augment
 eu)fran :eu)frai/nw:ew_fut:ainw :eu)frai/nw:ew_fut:ainw:epic:ionic :eu)frai/nw:ew_fut:ainw:mid :eu)frai/nw:ew_fut:ainw:mid:2nd:sg:ionic eu)fra_n:eu)frai/nw:aor1:ainw:attic eu)fra_n:eu)frai/nw:aor1:ainw:attic:syll_augment
 eu)franq :eu)frai/nw:aor_pass:ainw :eu)frai/nw:aor_pass:ainw:fut :eu)frai/nw:aor_pass:ainw:syll_augment
@@ -12926,8 +13040,11 @@ eu)qurrhmon :eu)qurrhmone/w:ew_pr:ew_denom
 eu)quskop :eu)quskope/w:ew_pr:ew_denom
 eu)qutom :eu)qutome/w:ew_pr:ew_denom
 eu)quwr :eu)quwre/w:ew_pr:ew_denom
+eu)r :eu(ri/skw:aor2:aeolic
+eu)rhs :eu(ri/skw:reg_fut:ionic:rare
 eu)ripidaristofaniz :eu)ripidaristofani/zw:w_stem:izw
 eu)ripidiz :eu)ripidi/zw:w_stem:izw:comp_only
+eu)risk :eu(ri/skw:w_stem:ionic:rare
 eu)ro :eu)roe/w:ew_pr:ew_denom
 eu)rubateu :eu)rubateu/omai:w_stem:euw
 eu)run eu)ru_n:eu)ru/nw:w_stem:unw
@@ -13110,17 +13227,21 @@ filampel :filampele/w:ew_pr:ew_denom :filampelo/w:ow_pr:ow_denom
 filanagnwst :filanagnwste/w:ew_pr:ew_denom
 filanqrwp :filanqrwpe/w:ew_pr:ew_denom
 filanqrwpeu :filanqrwpeu/omai:w_stem:euw
+filaq :file/w:aor_pass:doric
 filargur :filargure/w:ew_pr:ew_denom
 filarx :filarxe/w:ew_pr:ew_denom
 filarxi :filarxia/w:aw_pr:iaw_denom
+filas :file/w:aor1:doric :file/w:reg_fut:doric
 filaut :filaute/w:ew_pr:ew_denom
 filendeikt :filendeikte/w:ew_pr:ew_denom
 filerast :fileraste/w:ew_pr:ew_denom
 filerg :filerge/w:ew_pr:ew_denom
 filerist :fileriste/w:ew_pr:ew_denom
 filern :filerne/w:ew_pr:ew_denom
+fileuseb :fileusebe/w:ew_pr:ew_denom
 filexqr :filexqre/w:ew_pr:ew_denom
 filhd :filhde/w:ew_pr:ew_denom
+filhdon :filhdone/w:ew_pr:ew_denom
 filhko :filhkoe/w:ew_pr:ew_denom
 filhteu :filhteu/w:w_stem:euw
 fili :filio/w:ow_pr:ow_denom
@@ -13187,6 +13308,7 @@ fladi :fladia/w:aw_pr:iaw_denom
 flanuss :flanu/ssw:w_stem:ss
 flas :fla/w:aor1:a_stem :fla/w:reg_fut:a_stem
 flasq :fla/w:aor_pass
+flass :fla/w:aor1:doric :fla/w:ew_fut:doric
 flauriz :flauri/zw:w_stem:izw
 flebaz :fleba/zw:w_stem:azw
 flebotom :flebotome/w:ew_pr:ew_denom
@@ -13234,6 +13356,7 @@ fluhr :fluare/w:ew_pr:ew_denom:ionic
 fluktain :fluktaino/w:ow_pr:ow_denom
 flus :flu/w:aor1:reg_conj :flu/w:reg_fut:reg_conj
 fluz :flu/zw:w_stem:uzw
+fobaq :fobe/w:aor_pass:doric
 foberiz :foberi/zw:w_stem:izw
 foberopoi :foberopoie/w:ew_pr:ew_denom
 fobiz :fobi/zw:w_stem:izw
@@ -13258,10 +13381,10 @@ folid :folido/omai:ow_pr:ow_denom
 fon :fona/w:aw_pr:aw_denom :fono/w:ow_pr:ow_denom
 foneu :foneu/w:w_stem:euw
 fonokton :fonoktone/w:ew_pr:ew_denom
-for :foro/omai:ow_pr:ow_denom:comp_only
+for :fore/w:emi_pr :foro/omai:ow_pr:ow_denom:comp_only
 foraz :fora/zw:w_stem:azw:comp_only
 forbei :forbeio/w:ow_pr:ow_denom
-forbi :forbio/omai:ow_pr:ow_denom:pass:comp_only
+forbi :forbio/omai:ow_pr:ow_denom:comp_only
 fores :fore/w:aor1:e_stem:late :fore/w:reg_fut:e_stem:late
 foretriz :foretri/zw:w_stem:izw
 foreu :foreu/w:w_stem:euw
@@ -13291,7 +13414,7 @@ fqas :fqa/nw:aor1:a_stem :fqa/nw:reg_fut:a_stem
 fqass :fqa/nw:aor1:doric
 fqat :fqate/omai:ew_pr:ew_denom:pres:mid:comp_only :fqate/w:ew_pr:ew_denom
 fqaz :fqa/nw:w_stem:azw:late
-fqegc :fqe/ggomai:aor1:reg_conj:mid :fqe/ggomai:reg_fut:reg_conj:mid
+fqegc :fqe/ggomai:aor1:reg_conj:mid :fqe/ggomai:ew_fut:mid:doric :fqe/ggomai:reg_fut:reg_conj:mid
 fqegg :fqe/ggomai:w_stem:reg_conj:act:late:rare :fqe/ggomai:w_stem:reg_conj:mp
 fqegkt :fqe/ggomai:os_on:reg_conj
 fqegxq :fqe/ggomai:aor_pass:reg_conj
@@ -13301,7 +13424,7 @@ fqeiriz :fqeiri/zomai:w_stem:izw :fqeiri/zw:w_stem:izw
 fqeirokton :fqeiroktone/w:ew_pr:ew_denom
 fqeirotrag :fqeirotrage/w:ew_pr:ew_denom
 fqeirotrwkt :fqeirotrwkte/w:ew_pr:ew_denom
-fqeis :fqi/w:aor1:epic
+fqeis :fqi/w:aor1:epic :fqi/w:reg_fut:epic
 fqer :fqei/rw:ew_fut:eirw :fqei/rw:ew_fut:eirw:ionic :fqei/rw:ew_fut:eirw:mid
 fqers :fqei/rw:reg_fut:eirw:epic
 fqhs :fqa/nw:reg_fut:anw
@@ -13432,7 +13555,7 @@ fwlaz :fwla/zw:w_stem:azw
 fwleu :fwleu/w:w_stem:euw
 fwn :fwne/w:ew_pr:ew_denom
 fwnais :fwne/w:aor1:aeolic
-fwnas fwna_s:fwne/w:aor1:a_stem:ind:3rd:sg:doric
+fwnas fwna_s:fwne/w:aor1:a_stem:doric
 fwnask :fwnaske/w:ew_pr:ew_denom
 fwnomax :fwnomaxe/w:ew_pr:ew_denom
 fwr :fwra/w:aw_pr:aw_denom
@@ -13580,6 +13703,7 @@ geronti :gerontia/w:aw_pr:iaw_denom
 geu :geu/w:w_stem:reg_conj
 geumatiz :geumati/zw:w_stem:izw
 geus :geu/w:aor1:reg_conj :geu/w:aor1:reg_conj:mid :geu/w:reg_fut:reg_conj :geu/w:reg_fut:reg_conj:mid
+geusq :geu/w:aor_pass:reg_conj
 geust :geu/w:os_on:reg_conj
 gewdait :gewdaite/omai:ew_pr:ew_denom
 gewgraf :gewgrafe/w:ew_pr:ew_denom
@@ -13627,7 +13751,7 @@ glauki :glaukia/w:aw_pr:iaw_denom
 glaukiz :glauki/zw:w_stem:izw
 glauss :glau/ssw:w_stem:comp_only:poetic
 glay :gla/fw:aor1:reg_conj
-glaz :gla/zw:w_stem:azw :kla/zw:w_stem
+glaz :gla/zw:w_stem
 gleuk :gleuka/w:aw_pr:aw_denom
 gleukiz :gleuki/zomai:w_stem:izw
 glhn :glhna/omai:aw_pr:aw_denom
@@ -13650,6 +13774,8 @@ glukanq :glukai/nw:aor_pass:ainw
 glukaz :gluka/zw:w_stem:azw
 glukhn :glukai/nw:aor1:ainw
 glukiz :gluki/zw:w_stem:izw
+glukolog :glukologe/w:ew_pr:ew_denom
+glukotrof :glukotrofe/w:ew_pr:ew_denom
 glukufwg :glukufwge/w:ew_pr:ew_denom
 glukukarp :glukukarpe/w:ew_pr:ew_denom
 glukumuq glukumu_q:glukumuqe/w:ew_pr:ew_denom
@@ -13845,11 +13971,16 @@ h)gereq :h)gere/qomai:w_stem:mp:epic
 h)gor :h)gore/w:ew_pr:ew_denom:comp_only
 h)goreu :h)goreu/w:w_stem:euw:comp_only
 h)| :ai)/rw:perfp_r:late :h)io/w:ow_pr:ow_denom h)i+:e)/oika:perfp_g:ind:mp
+h)ic h)=ic:a)i/+ssw:aor1:has_augment
 h)|d :oi)=da:perf_act:plup:ind:act:1st:sg:has_augment :oi)=da:perf_act:plup:ind:act:2nd:sg:has_augment :oi)=da:perf_act:plup:ind:act:sg:has_augment
 h)|de :ai)de/omai:perfp_s:e_stem
 h)|nek :ai)ne/w:perf_act:e_stem
+h)irh h)/irh:ai(re/w:perfp_vow
+h)irhk h)/irhk:ai(re/w:perf_act
 h)is h)i+s:a)i/+w:aor1:ind:has_augment
-h)|sqh :ai)sqa/nomai:perfp_vow:anw
+h)isq h)/isq:a)ei/dw:aor_pass:has_augment
+h)|sqh :ai)sqa/nomai:perfp_vow:anw h)/isqh:ai)sqa/nomai:perfp_vow
+h)k :h(/kw:w_stem:ionic:rare
 h)kou :a)kou/w:perfp_s:reg_conj
 h)kroa h)kroa_:a)kroa/omai:perfp_vow:aL_stem:mid
 h)lain :h)lai/nw:w_stem:ainw
@@ -13876,6 +14007,7 @@ h)mus h)mu_s:h)mu/w:aor1:reg_conj h)mu_s:h)mu/w:reg_fut:reg_conj
 h)ne :fe/rw:perfp_g:late
 h)nei :fe/rw:perfp_g:ionic
 h)nic :ai)ni/ssomai:aor1:has_augment:late:rare
+h)noi :a)noi/gnumi:perfp_g:reg_conj:late
 h)nu :a)nu/w:perfp_s:reg_conj
 h)nuk :a)nu/w:perf_act:reg_conj
 h)nwxl :e)noxle/w:ew_pr:imperf:has_augment
@@ -13983,6 +14115,7 @@ i(kan :i(ka/nw:w_stem:anw :i(kano/w:ow_pr:ow_denom
 i(kanodot :i(kanodote/w:ew_pr:ew_denom
 i(kanopoi :i(kanopoie/w:ew_pr:ew_denom
 i(keteu :i(keteu/w:w_stem:euw
+i(kmain :i)kmai/nw:w_stem:ainw:comp_only
 i(kn :i(kne/omai:ew_pr:e_stem
 i(ktoreu :i(ktoreu/w:w_stem:euw
 i(l :i(la/skomai:ew_pr:ew_denom :i(le/omai:ew_pr:ew_denom i(_l:i(la/skomai:ami_aor:a_stem:imperat i(_l:i(la/skomai:ami_pr:a_stem:mp i(_l:i(la/skomai:aw_pr:a_stem:mp
@@ -14034,7 +14167,7 @@ i(reu :i(ereu/w:w_stem:euw :i(reu/w:w_stem:euw
 i(s :i(/zw:aor1:aor:act
 i(sd :i(/zw:w_stem:doric
 i(ss :i(/zw:aor1:act:epic
-i(st :i(/sthmi:ami_pr:causal:pres_redupl :i(/sthmi:ami_pr:mp :i(/sthmi:aw_pr:a_stem:comp_only :i(/sthmi:aw_pr:aw_denom
+i(st :i(/sthmi:ami_pr:causal:pres_redupl :i(/sthmi:ami_pr:mp :i(/sthmi:aw_pr :i(/sthmi:aw_pr:a_stem:comp_only
 i(stan :i(/sthmi:w_stem:anw:comp_only :i(/sthmi:w_stem:anw:late
 i(stiodrom :i(stiodrome/w:ew_pr:ew_denom
 i(stiopoi :i(stiopoie/omai:ew_pr:ew_denom
@@ -14102,8 +14235,12 @@ i)iz :i)i/zw:w_stem:izw
 i)k :i(kne/omai:aor2:aeolic
 i)kan :i(ka/nw:w_stem:anw:aeolic
 i)kel :i)kelo/w:ow_pr:ow_denom
+i)keteu :i(keteu/w:w_stem:ionic:rare
 i)km :i)kma/w2:aw_pr:aw_denom :i)kma/w:aw_pr:aw_denom:comp_only
+i)kmain :i)kmai/nw:w_stem:ainw
+i)kmanq :i)kmai/nw:aor_pass:ainw
 i)kmaz :i)kma/zw:w_stem:azw
+i)kmhn :i)kmai/nw:aor1:ainw
 i)kn :i(kne/omai:ew_pr:e_stem:aeolic
 i)kquofag :i)xquofage/w:ew_pr:ew_denom
 i)kquofor :i)xquofore/w:ew_pr:ew_denom
@@ -14613,7 +14750,8 @@ kekruf :kru/ptw:perf_act
 kekth :kta/omai:perfp_vow:a_stem:mp
 kekths :kta/omai:fut_perf:a_stem:mp
 kekuf keku_f:ku/ptw:perf_act
-kekuli kekuli_:kuli/ndw:perfp_s:reg_conj
+kekuli :kuli/ndw:perfp_s kekuli_:kuli/ndw:perfp_s:reg_conj
+kekulik kekuli_k:kuli/ndw:perf_act:reg_conj
 kekuq :keu/qw:aor2:subj:epic:redupl
 kekurh :kure/w:perfp_vow:e_stem
 kekurhk :kure/w:perf_act:e_stem
@@ -14661,7 +14799,7 @@ kerannu :kera/nnumi:w_stem:numi
 keras :kera/nnumi:aor1:a_stem :kera/nnumi:aor1:a_stem:unaugmented:poetic :kera/nnumi:reg_fut:a_stem
 kerasfor :kerasfore/w:ew_pr:ew_denom
 kerasq :kera/nnumi:aor_pass:a_stem
-kerass :kera/nnumi:aor1:a_stem:epic:unaugmented :kera/nnumi:aor1:a_stem:mid:3rd:sg:epic:unaugmented :kera/nnumi:aor1:a_stem:mid:epic
+kerass :kera/nnumi:aor1:a_stem:epic :kera/nnumi:aor1:a_stem:epic:unaugmented :kera/nnumi:aor1:a_stem:mid:3rd:sg:epic:unaugmented
 kerast :kera/nnumi:os_on:a_stem
 kerat :kerato/w:ow_pr:ow_denom
 keratiz :kerati/zw:w_stem:izw
@@ -14673,6 +14811,7 @@ kerbol :kerbole/w:ew_pr:ew_denom
 kerd :kerdai/nw:ew_pr:ew_denom
 kerdain :kerdai/nw:w_stem:ainw
 kerdan :kerdai/nw:ew_fut:ainw kerda_n:kerdai/nw:aor1:ainw:epic:doric:aeolic
+kerdanq :kerdai/nw:aor_pass:ainw
 kerdhn :kerdai/nw:aor1:ainw:ionic
 kerdogam :kerdogame/w:ew_pr:ew_denom
 kerkiz :kerki/zw:w_stem:izw
@@ -14686,6 +14825,7 @@ kerouti :keroutia/w:aw_pr:iaw_denom
 kerq :kei/rw:aor_pass:eirw :kei/rw:aor_pass:eirw:aor:part
 kers :kei/rw:aor1:eirw:epic :kei/rw:aor1:eirw:mid:epic
 kertom :kertome/w:ew_pr:ew_denom
+kerwtup :kerotupe/w:ew_pr:ew_denom:late
 kestreu :kestreu/w:w_stem:euw
 kestrofulak :kestrofulake/w:ew_pr:ew_denom
 keteu :keteu/w:w_stem:euw
@@ -14711,6 +14851,7 @@ kexod :xe/zw:perf_act
 kexra :xra/omai:perfp_vow:a_stem:late :xra/w2:perfp_s:a_stem :xrai/nw:perfp_n:ainw
 kexrh :xra/omai:perfp_vow:a_stem :xra/w2:perfp_s:a_stem :xra/w2:perfp_vow:a_stem :xra/w2:perfp_vow:a_stem:ionic
 kexrhk :xra/w2:perf_act:a_stem
+kexrhs :xra/omai:fut_perf:mid
 kexri :xri/w:perfp_s:reg_conj:late kexri_:xri/w:perfp_s:reg_conj kexri_:xri/w:perfp_s:reg_conj:plup:3rd:sg kexri_:xri/w:perfp_vow:reg_conj kexri_:xri/w:perfp_vow:reg_conj:plup:3rd:sg
 kexrik kexri_k:xri/w:perf_act:reg_conj
 kexrw :xrw/|zw:perfp_d:reg_conj
@@ -15129,6 +15270,7 @@ kraiz krai+z:krai/zw:w_stem:izw
 kramatopoi :kramatopoie/w:ew_pr:ew_denom
 krambaliz :krambali/zw:w_stem:izw
 kran :krai/nw:ew_fut:ainw :krai/nw:ew_fut:ainw:mid:epic kra_n:krai/nw:aor1:ainw:attic
+kranas :krana/w:aor1:doric:comp_only
 kraniz kra_niz:krani/zw:w_stem:izw:comp_only
 kranokop :kranokope/w:ew_pr:ew_denom
 kranopoi :kranopoie/w:ew_pr:ew_denom
@@ -15243,6 +15385,7 @@ ktam kta_m:kta/omai:wn_on:a_stem:mp:doric:aeolic
 ktan :ktei/nw:aor2 :ktei/nw:aor2_pass:late :ktei/nw:ew_fut:epic
 ktanq :ktei/nw:aor_pass:late
 ktaq :ktei/nw:aor_pass:aor:ind:pass:3rd:pl:epic
+ktas kta_s:kta/omai:aor1:mid:doric
 kteatiz :kteati/zw:w_stem:izw
 ktein :ktei/nw:aor1:einw :ktei/nw:umi_pr:numi :ktei/nw:w_stem:einw
 kten :ktei/nw:ew_fut:einw
@@ -15344,7 +15487,7 @@ kuphrolog :kuphrologe/w:ew_pr:ew_denom
 kupriaz :kupria/zw:w_stem:azw
 kupriz :kupri/zw:w_stem:izw
 kuptaz :kupta/zw:w_stem:azw:frequentat
-kuq :keu/qw:aor2 :keu/qw:w_stem:late
+kuq :keu/qw:aor2
 kur :kure/w:ew_pr:e_stem ku_r:kure/w:w_stem:reg_conj ku_r:kuro/w:ow_pr:ow_denom
 kurhbaz :kurhba/zw:w_stem:azw
 kurhs :kure/w:aor1:e_stem :kure/w:reg_fut:e_stem
@@ -15905,6 +16048,7 @@ makrobol :makrobole/w:ew_pr:ew_denom
 makrofu :makrofue/w:ew_pr:ew_denom
 makrofwn :makrofwne/w:ew_pr:ew_denom
 makroghr :makroghra/w:aw_pr:aw_denom
+makrohmereu :makrohmereu/w:w_stem:euw
 makrokatalhkt :makrokatalhkte/w:ew_pr:ew_denom
 makrokom :makrokome/w:ew_pr:ew_denom
 makrolog :makrologe/w:ew_pr:ew_denom
@@ -15977,8 +16121,8 @@ marn :ma/rnamai:ami_pr:nhmi:mp
 martur :marture/w:ew_pr:ew_denom martu_r:martu/romai:w_stem:urw
 marturopoi :marturopoie/w:ew_pr:ew_denom
 maru ma_ru_:mhru/omai:w_stem:reg_conj:mp:doric
-maruk ma_ruk:mhruka/omai:aw_pr:a_stem:pres:mp:doric:comp_only
-marukiz ma_rukiz:mhruki/zw:w_stem:izw:doric
+maruk ma_ruk:mhruka/omai:aw_pr:a_stem:pres:doric
+marukiz ma_rukiz:mhruka/omai:w_stem:izw:doric ma_rukiz:mhruki/zw:w_stem:izw:doric
 marus ma_ru_s:mhru/omai:aor1:reg_conj:mid:doric ma_ru_s:mhru/omai:reg_fut:reg_conj:mid:doric
 mary :ma/rptw:aor1:ind:act:epic:syll_augment
 mas :ma/ssw:aor1 :mai/omai:aor1:aor:mid:comp_only :masa/omai:aw_pr:aw_denom
@@ -16039,9 +16183,10 @@ megalofron :megalofrone/w:ew_pr:ew_denom
 megalofwn :megalofwne/w:ew_pr:ew_denom
 megalognwmon :megalognwmone/w:ew_pr:ew_denom
 megalograf :megalografe/w:ew_pr:ew_denom
-megaloourg :megaloourge/w:ew_pr:ew_denom
 megalopoi :megalopoie/w:ew_pr:ew_denom
+megalorhmon :megalorrhmone/w:ew_pr:ew_denom
 megalorrhmon :megalorrhmone/w:ew_pr:ew_denom
+megalourg :megaloerge/w:ew_pr:ew_denom
 megaloyux :megaloyuxe/w:ew_pr:ew_denom
 megalun megalu_n:megalu/nw:w_stem:unw
 megariz :megari/zw:w_stem:izw
@@ -16055,6 +16200,7 @@ mei :meio/w:ow_pr:ow_denom
 meiagwg :meiagwge/w:ew_pr:ew_denom
 meic :mei/gnumi:aor1:reg_conj :mei/gnumi:reg_fut:reg_conj
 meid :meida/w:aw_pr:aw_denom
+meidi :meidia/w:ami_pr
 meidiais :meidia/w:aor1:aeolic
 meig :mei/gnumi:w_stem:reg_conj
 meign :mei/gnumi:umi_pr:numi
@@ -16142,7 +16288,7 @@ memi :mei/gnumi:perfp_g:reg_conj memi_:mei/gnumi:perfp_g:reg_conj
 memia :miai/nw:perfp_n:ainw
 memiagk :miai/nw:perf_act:ainw
 memic memi_c:mei/gnumi:fut_perf:numi memi_c:mei/gnumi:fut_perf:reg_conj
-memig memi_g:mei/gnumi:perfp_vow:numi
+memix :mei/gnumi:perf_act:late
 memna memna_:mimnh/skw:perfp_vow:a_stem:epic:doric:aeolic
 memnai :mimnh/skw:perfp_vow:aeolic
 memnh :mimnh/skw:perfp_vow:a_stem
@@ -16272,7 +16418,7 @@ mianq :miai/nw:aor_pass:ainw :miai/nw:aor_pass:ainw:epic:unaugmented :miai/nw:ao
 miant :miai/nw:os_on:ainw
 miarofag :miarofage/w:ew_pr:ew_denom
 mic :mei/gnumi:aor1:reg_conj mi_c:mei/gnumi:aor1:reg_conj mi_c:mei/gnumi:reg_fut:reg_conj
-mig :mei/gnumi:aor2_pass :mei/gnumi:hs_es:reg_conj:comp_only mi_g:mei/gnumi:aor2_pass:numi
+mig :mei/gnumi:aor2_pass :mei/gnumi:hs_es:reg_conj:comp_only
 migaz :miga/zomai:w_stem:azw:mp
 mign mi_gn:mei/gnumi:umi_pr:numi
 mignu mi_gnu:mei/gnumi:w_stem:numi
@@ -16293,6 +16439,7 @@ mimaul :mimaule/w:ew_pr:ew_denom
 mimhlaz :mimhla/zw:w_stem:azw
 mimn :mi/mnw:w_stem:reg_conj:syncope:pres_redupl
 mimnaisk :mimnh/skw:w_stem:aeolic
+mimnask mimna_sk:mimnh/skw:w_stem:a_stem:doric:aeolic:pres_redupl
 mimnaz :mimna/zw:w_stem:azw
 mimnh|sk :mimnh/skw:w_stem:a_stem:pres_redupl
 mimnhsk :mimnh/skw:w_stem:a_stem:pres_redupl
@@ -16322,7 +16469,7 @@ mit :mito/omai:ow_pr:ow_denom
 mitr :mitro/w:ow_pr:ow_denom
 mitrhfor :mitrhfore/w:ew_pr:ew_denom
 mitrofor :mitrofore/w:ew_pr:ew_denom
-mixq mi_xq:mei/gnumi:aor_pass:reg_conj
+mixq :mei/gnumi:aor_pass:reg_conj
 mn :mna/omai:aw_pr:a_stem:mp
 mnas mna_s:mimnh/skw:aor1:a_stem:epic:doric:aeolic mna_s:mimnh/skw:reg_fut:a_stem:doric:aeolic
 mnasidwr mna_sidwr:mnasidwre/w:ew_pr:ew_denom mna_sidwr:mnhsidwre/w:ew_pr:ew_denom:doric
@@ -16392,10 +16539,11 @@ monotrof :monotrofe/w:ew_pr:ew_denom
 monotrop :monotrope/w:ew_pr:ew_denom
 monoxordiz :monoxordi/zw:w_stem:izw
 monoxron :monoxrone/w:ew_pr:ew_denom
+monquleu :o)nquleu/w:w_stem:euw
 monw|d :monw|de/w:ew_pr:ew_denom
 mor :more/w:ew_pr:ew_denom
 moraz :mora/zomai:w_stem:azw
-morf :morfa/w:aw_pr:aw_denom :morfo/w:ow_pr:ow_denom
+morf :morfo/w:ow_pr:ow_denom
 morfaz :morfa/zw:w_stem:azw
 morfiz :morfi/zw:w_stem:izw:comp_only
 morfopoi :morfopoie/w:ew_pr:ew_denom
@@ -16435,7 +16583,9 @@ mual :mualo/w:ow_pr:ow_denom
 muc :muca/w:aw_pr:aw_denom
 mucaz :muca/zw:w_stem:azw
 mud :muda/w:aw_pr:aw_denom
+mudain :mudai/nw:w_stem:ainw
 mudaz :muda/zomai:w_stem:azw
+mudhn :mudai/nw:aor1:ainw
 mudroktup :mudroktupe/w:ew_pr:ew_denom
 muel :muelo/omai:ow_pr:ow_denom
 muk :muka/omai:aor2:epic :muko/omai:ow_pr:ow_denom mu_k:muka/omai:aw_pr:aw_denom
@@ -16491,7 +16641,7 @@ muwpaz :muwpa/zw:w_stem:azw
 muwpiz :muwpi/zw:w_stem:izw
 mux :muxo/omai:ow_pr:ow_denom
 muxqiz :muxqi/zw:w_stem:izw
-muz :mu/zw:w_stem:uzw :muza/w:aw_pr:aw_denom :muza/w:ew_pr:ew_denom:comp_only :muza/w:w_stem:uzw
+muz :mu/zw:w_stem:uzw :muza/w:aw_pr:aw_denom :muza/w:w_stem
 mw :mw=mai:ath_primary:doric
 mwk :mwka/omai:aw_pr:aw_denom
 mwkeu :mwka/omai:w_stem:euw :mwkeu/w:w_stem:euw
@@ -16603,9 +16753,10 @@ neopoi :neopoie/w:ew_pr:ew_denom
 neoprag :neoprage/w:ew_pr:ew_denom
 neosseu :neosseu/w:w_stem:euw
 neossopoi :neossopoie/w:ew_pr:ew_denom
-neossotrof :neossotrofe/omai:ew_pr:ew_denom:pass :neossotrofe/w:ew_pr:ew_denom
-neotteu :neosseu/w:w_stem:euw
-neottotrof :neossotrofe/omai:ew_pr:ew_denom:pass:attic
+neossotrof :neossotrofe/w:ew_pr:ew_denom
+neotteu :neosseu/w:w_stem:euw:attic
+neottopoi :neossopoie/w:ew_pr:ew_denom:attic
+neottotrof :neossotrofe/w:ew_pr:ew_denom:attic
 neourg :neourge/w:ew_pr:ew_denom
 neoxm :neoxme/w:ew_pr:ew_denom :neoxmo/w:ow_pr:ow_denom
 neoxmiz :neoxmi/zw:w_stem:izw
@@ -16688,9 +16839,9 @@ nosokom :nosokome/w:ew_pr:ew_denom
 nosolog :nosologe/w:ew_pr:ew_denom
 nosopoi :nosopoie/w:ew_pr:ew_denom
 nosotuf :nosotufe/w:ew_pr:ew_denom
-nosseu :nosseu/w:w_stem:euw
-nossopoi :nossopoie/omai:ew_pr:ew_denom
-nossotrof :nossotrofe/w:ew_pr:ew_denom
+nosseu :neosseu/w:w_stem:euw:ionic
+nossopoi :neossopoie/w:ew_pr:ew_denom:late
+nossotrof :neossotrofe/w:ew_pr:ew_denom:late :nossotrofe/w:ew_pr:ew_denom
 nost :noste/w:ew_pr:ew_denom
 nostiz :nosti/zw:w_stem:izw
 not :note/w:ew_pr:ew_denom
@@ -16914,7 +17065,7 @@ o)fqalmiz :o)fqalmi/zomai:w_stem:izw
 o)fqalmobol :o)fqalmobole/w:ew_pr:ew_denom
 o)fqalmopon :o)fqalmopone/w:ew_pr:ew_denom
 o)fqalmwrux :o)fqalmwruxe/w:ew_pr:ew_denom
-o)fru :o)frua/w:aw_pr:aw_denom :o)fruo/omai:ow_pr:ow_denom:pass
+o)fru :o)frua/w:aw_pr:aw_denom :o)fruo/omai:ow_pr:ow_denom
 o)fruaz :o)frua/zw:w_stem:azw
 o)gk :o)gka/omai:aw_pr:aw_denom :o)gke/w:ew_pr:ew_denom:comp_only :o)gko/w:ow_pr:ow_denom
 o)gkal :o)gkale/w:ew_pr:ew_denom
@@ -16933,6 +17084,7 @@ o)is o)i+s:oi)/omai:aor1:reg_conj:mid:epic
 o)isq o)i+sq:oi)/omai:aor_pass:reg_conj
 o)iss o)i+ss:oi)/omai:aor1:reg_conj:mid:epic o)i+ss:oi)/omai:reg_fut:reg_conj:fut:mid:epic
 o)isteu o)i+steu:o)i+steu/w:w_stem:euw
+o)ixq o)i+xq:oi)/gw:aor_pass:poetic:late
 o)iz o)i+z:oi)/zw:w_stem
 o)izu o)i+zu:o)izu/w:w_stem:reg_conj
 o)izus o)i+zus:o)izu/w:aor1:reg_conj
@@ -17010,6 +17162,7 @@ o)mix o)mi_x:o)mixe/w:ew_pr:ew_denom
 o)mixl :o)mixlo/omai:ow_pr:ow_denom
 o)mmat :o)mmato/w:ow_pr:ow_denom
 o)mmen :a)name/nw:w_stem:aeolic
+o)mmimnask o)mmimna_sk:a)namimnh/skw:w_stem:mp:aeolic
 o)mn :o)/mnumi:umi_pr:numi :o)/mnumi:umi_pr:numi:pres:imperat:act:2nd:sg
 o)mnais :a)namimnh/skw:aor1:aeolic
 o)mnasq :a)namimnh/skw:aor_pass
@@ -17039,6 +17192,7 @@ o)neirolekt :o)neirolekte/w:ew_pr:ew_denom
 o)neiropol :o)neiropole/w:ew_pr:ew_denom
 o)neiropomp :o)neiropompe/w:ew_pr:ew_denom
 o)neirwss :o)neirw/ssw:w_stem:ss
+o)nemnais :a)namimnh/skw:aor1:aeolic:has_augment
 o)neu :o)neu/w:w_stem:euw
 o)nh :o)ni/nhmi:ath_secondary:mid
 o)nhlat :o)nhlate/w:ew_pr:ew_denom
@@ -17094,7 +17248,7 @@ o)pwriz :o)pwri/zw:w_stem:izw
 o)pwrofor :o)pwrofore/w:ew_pr:ew_denom
 o)pwrotrof :o)pwrotrofe/w:ew_pr:ew_denom
 o)q :o)/qomai:w_stem:mp :o)qe/w:ew_pr:ew_denom
-o)r :o(ra/w:aw_pr:aeolic :o(ra/w:emi_pr:aeolic :o)/rnumi:aor2:mid :o)/rnumi:ath_secondary:aor:imperat:mid:2nd:sg :o)/rnumi:ath_secondary:mid:3rd:sg :o)/rnumi:ath_secondary:part:mid :o)/rnumi:ew_fut:mid :o)/romai:w_stem:mp :o)rro/w:ow_pr:ow_denom:comp_only
+o)r :o(ra/w:ami_pr:aeolic :o(ra/w:aw_pr:aeolic :o(ra/w:emi_pr:aeolic :o)/rnumi:aor2:mid :o)/rnumi:ath_secondary:aor:imperat:mid:2nd:sg :o)/rnumi:ath_secondary:mid:3rd:sg :o)/rnumi:ath_secondary:part:mid :o)/rnumi:ew_fut:mid :o)/romai:w_stem:mp :o)rro/w:ow_pr:ow_denom:comp_only
 o)r)r( :o)rro/w:ow_pr:ow_denom:comp_only
 o)rbiopoi :o)rbiopoie/w:ew_pr:ew_denom
 o)rduleu :o)rduleu/w:w_stem:euw
@@ -17133,6 +17287,7 @@ o)rgui :o)rguio/omai:ow_pr:ow_denom:mp
 o)riganiz :o)rigani/zw:w_stem:izw
 o)rign :o)rigna/omai:aw_pr:aw_denom
 o)rin o)ri_n:o)ri/nw:w_stem:inw
+o)rm :o(rma/w:aw_pr:ionic:rare
 o)rmeniz :o)rmeni/zw:w_stem:izw:comp_only
 o)rn :o)/rnumi:umi_pr:numi
 o)rne :o)rneo/w:ow_pr:ow_denom :o)rneo/w:ow_pr:ow_denom:comp_only
@@ -17198,6 +17353,7 @@ o)ruxhs :o)ru/ssw:reg_fut:mid
 o)ruzotrof :o)ruzotrofe/w:ew_pr:ew_denom
 o)rwr :o)/rnumi:perf_act:attic_redupl :o)/rnumi:perf_act:plup:3rd:sg:attic_redupl :o)/rnumi:w_stem:ind:mid:3rd:sg:epic:attic_redupl :o)/rnumi:w_stem:subj:mid:3rd:sg:epic:attic_redupl
 o)rwre :o)re/gw:perfp_g:perf:ind:mp:3rd:pl:attic_redupl :o)re/gw:perfp_g:plup:3rd:pl:unaugmented:attic_redupl
+o)rwrhk :o(ra/w:perf_act:ionic:rare
 o)rwru :o)ru/ssw:perfp_g:attic_redupl
 o)rwrux :o)ru/ssw:perf_act:attic_redupl :o)ru/ssw:perf_act:plup:attic_redupl
 o)rx :o)rxe/omai:ew_pr:ew_denom
@@ -17235,7 +17391,7 @@ o)xetagwg :o)xetagwge/w:ew_pr:ew_denom
 o)xeteu :o)xeteu/w:w_stem:euw
 o)xethg :o)xethge/w:ew_pr:ew_denom
 o)xeu :o)xeu/w:w_stem:euw
-o)xl :o)xle/w:ew_pr:ew_denom
+o)xl :o)xle/w:emi_pr:aeolic
 o)xlagwg :o)xlagwge/w:ew_pr:ew_denom
 o)xlaz :o)xla/zw:w_stem:azw
 o)xleu :o)xleu/w:w_stem:euw
@@ -17286,6 +17442,8 @@ oi)gnu :oi)/gw:w_stem:late
 oi)hkiz :oi)aki/zw:w_stem:izw:ionic
 oi)hq :oi)/omai:aor_pass:e_stem
 oi)hs :oi)/omai:aor1:e_stem:late :oi)/omai:reg_fut:mid
+oi)is :oi)/omai:aor1:poetic:late
+oi)iss :oi)/omai:aor1:poetic:late
 oi)k :e)/oika:perf_act:part:ionic:syll_augment :e)/oika:perf_act:perf:ionic:syll_augment :ei)ko/s:perf_act:part:act:ionic :oi)ke/w:emi_pr:aeolic
 oi)kei :oi)ke/w:w_stem:e_stem:epic :oi)kei/w:w_stem :oi)keio/w:ow_pr:ow_denom
 oi)keiopoi :oi)keiopoie/w:ew_pr:ew_denom
@@ -17338,7 +17496,7 @@ oi)noxoeu :oi)noxoeu/w:w_stem:euw
 oi)noxohs :oi)noxoeu/w:aor1:ew_denom:aor:inf:act:syll_augment :oi)noxoeu/w:aor1:ew_denom:syll_augment
 oi)nw :oi)no/w:perfp_vow:ow_denom:ionic:no_redupl
 oi)opol :oi)opole/w:ew_pr:ew_denom
-oi)s :fe/rw:aor1:late :fe/rw:reg_fut :fe/rw:w_stem:pres:imperat:act:2nd:sg:epic :fe/rw:w_stem:pres:imperat:act:3rd:pl:epic :fe/rw:w_stem:pres:imperat:act:3rd:sg:epic
+oi)s :fe/rw:aor1:late :fe/rw:ew_fut:doric :fe/rw:reg_fut :fe/rw:w_stem:pres:imperat:act:2nd:sg:epic :fe/rw:w_stem:pres:imperat:act:3rd:pl:epic :fe/rw:w_stem:pres:imperat:act:3rd:sg:epic
 oi)sq :fe/rw:aor_pass
 oi)st :fe/rw:os_on
 oi)steu :o)i+steu/w:w_stem:euw
@@ -17357,7 +17515,6 @@ oi)xq :oi)/gw:aor_pass:reg_conj:syll_augment
 oi)xwk :oi)/xomai:perf_act:o_stem:epic:ionic:no_redupl
 oiz :oi)/zw:w_stem
 oizhaz :voizha/zw:w_stem:azw
-one)mnais :a)namimnh/skw:aor1:aeolic:has_augment
 ou)den :ou)deno/w:ew_pr:ew_denom:comp_only :ou)deno/w:ow_pr:ow_denom:comp_only
 ou)deniz :ou)deni/zw:w_stem:izw:comp_only
 ou)diz :ou)di/zw:w_stem:izw:comp_only
@@ -17413,6 +17570,7 @@ paiderasteu :paiderasteu/w:w_stem:euw
 paideu :paideu/w:w_stem:euw
 paidofil :paidofile/w:ew_pr:ew_denom
 paidofor :paidofore/w:ew_pr:ew_denom
+paidofqor :paidofqore/w:ew_pr:ew_denom
 paidokom :paidokome/w:ew_pr:ew_denom
 paidokton :paidoktone/w:ew_pr:ew_denom
 paidonom :paidonome/w:ew_pr:ew_denom
@@ -17496,6 +17654,8 @@ paptal :paptala/omai:aw_pr:aw_denom
 paptan :paptai/nw:ew_fut:ainw papta_n:paptai/nw:aor1:ainw:doric
 papthn :paptai/nw:aor1:ainw :paptai/nw:aor1:ainw:epic:unaugmented
 paq :pa/sxw:aor2 :pa/sxw:hs_es:reg_conj:comp_only :paqe/w:ew_pr:ew_denom:comp_only
+paqain :paqai/nw:w_stem:ainw
+paqhn :paqai/nw:aor1:ainw
 paqikeu :paqikeu/omai:w_stem:euw
 paqokrat :paqokrate/omai:ew_pr:ew_denom
 paqolog :paqologe/w:ew_pr:ew_denom
@@ -17539,6 +17699,7 @@ patriaz :patria/zw:w_stem:azw
 patrofon :patrofone/w:ew_pr:ew_denom
 patrokton :patroktone/w:ew_pr:ew_denom
 patronom :patronome/omai:ew_pr:ew_denom:mp :patronome/w:ew_pr:ew_denom
+patrotupt :patrotupte/w:ew_pr:ew_denom
 patrwneu :patrwneu/w:w_stem:euw
 patrwnum :patrwnume/omai:ew_pr:ew_denom
 patt :pate/omai:os_on:reg_conj
@@ -17571,6 +17732,7 @@ pefhs :fai/nw:fut_perf:pass :qei/nw:fut_perf:2nd:sg:epic
 pefid :fei/domai:aor2:mid:epic:redupl
 pefidh :fei/domai:perfp_vow
 pefidhs :fei/domai:reg_fut:mid:epic:redupl
+pefila :file/w:perfp_vow:doric
 pefla :fla/w:perfp_s:a_stem
 pefle :fle/gw:perfp_g:reg_conj
 pefn :qei/nw:aor2:epic:redupl :qei/nw:w_stem:part:epic:redupl
@@ -17813,7 +17975,7 @@ pett :pe/ssw:w_stem:attic
 petteu :pesseu/w:w_stem:euw:attic
 peukal :peukale/omai:ew_pr:ew_denom
 peuq :peu/qomai:w_stem:reg_conj:mp:poetic :punqa/nomai:hs_es:reg_conj:comp_only
-peus :punqa/nomai:reg_fut:reg_conj:mid
+peus :punqa/nomai:ew_fut:mid:doric :punqa/nomai:reg_fut:reg_conj:mid
 pexq :pe/kw:aor_pass:reg_conj
 pezarx :pezarxe/w:ew_pr:ew_denom
 pezeu :pezeu/w:w_stem:euw
@@ -17878,7 +18040,7 @@ piln :pilna/w:ami_pr:a_stem:mid:epic :pilna/w:aw_pr:a_stem:epic
 pilofor :pilofore/w:ew_pr:ew_denom
 pimpl :pi/mplhmi:ami_pr:a_stem:n_infix:pres_redupl :pi/mplhmi:ami_short:a_stem:subj:mp:n_infix:pres_redupl :pi/mplhmi:aw_pr:aw_denom:late :pi/mplhmi:emi_pr:e_stem:part:act:epic:n_infix:pres_redupl :pi/mplhmi:ew_pr:ew_denom:pres:part:ionic:poetic
 pimplan :pimpla/nomai:w_stem:anw
-pimpr :pi/mprhmi:ami_pr:a_stem:n_infix:pres_redupl :pi/mprhmi:aw_pr:a_stem:imperf:attic:n_infix:pres_redupl
+pimpr :pi/mprhmi:ami_pr:a_stem:n_infix:pres_redupl :pi/mprhmi:aw_pr:a_stem:imperf:attic:n_infix:pres_redupl :pi/mprhmi:aw_pr:late
 pin :pina/w:aw_pr:aw_denom :pino/omai:ow_pr:ow_denom:mp pi_n:pi/nw:w_stem:nw
 pinakograf :pinakografe/w:ew_pr:ew_denom
 pinar :pinaro/omai:ow_pr:ow_denom
@@ -17889,7 +18051,7 @@ pipisk :pipi/skw:w_stem:skw:pres_redupl
 pipl :pi/mplhmi:ami_pr:a_stem:pres_redupl :pi/mplhmi:ami_short:a_stem:imperat:epic:pres_redupl :pi/mplhmi:aw_pr:a_stem:pres_redupl :pi/mplhmi:ew_pr:a_stem:ionic:pres_redupl
 piplh :pi/mplhmi:ath_primary:a_stem:imperat:act:pres_redupl
 pippiz :pippi/zw:w_stem:izw
-pipr :pi/mprhmi:ami_pr:a_stem:pres_redupl :pi/mprhmi:aw_pr:a_stem:imperf:attic:late:pres_redupl
+pipr :pi/mprhmi:ami_pr:a_stem:pres_redupl :pi/mprhmi:aw_pr:a_stem:imperf:attic:late:pres_redupl :pi/mprhmi:aw_pr:late
 piprask pipra_sk:pipra/skw:w_stem:a_stem:attic:pres_redupl pipra_sk:pipra/skw:w_stem:a_stem:doric:pres_redupl
 piprhsk :pipra/skw:w_stem:a_stem:ionic:pres_redupl
 pipt :pi/ptw:w_stem:late:pres_redupl pi_pt:pi/ptw:w_stem:pres_redupl
@@ -17899,7 +18061,7 @@ piqaneu :piqaneu/omai:w_stem:euw
 piqanolog :piqanologe/w:ew_pr:ew_denom
 piqanopoi :piqanopoie/w:ew_pr:ew_denom
 piqes :pei/qw:aor1:e_stem:intrans :pei/qw:reg_fut:e_stem:intrans
-piqhkiz :piqhki/zw:w_stem:izw:comp_only
+piqhkiz :piqhki/zw:w_stem:izw
 piqhkofag :piqhkofage/w:ew_pr:ew_denom
 piqhs :pei/qw:aor1:e_stem:intrans
 pis pi_s:pipi/skw:aor1:reg_conj pi_s:pipi/skw:reg_fut:reg_conj
@@ -17924,7 +18086,7 @@ pituliz :pituli/zw:w_stem:izw
 pitur :pituro/omai:ow_pr:ow_denom
 pituriz :pituri/zw:w_stem:izw
 pituz :pitu/zw:w_stem:uzw:comp_only
-pl :pe/lw:w_stem:imperf:2nd:sg:epic:syncope :pe/lw:w_stem:imperf:3rd:pl:epic:unaugmented:syncope :pe/lw:w_stem:imperf:3rd:sg:epic:syncope :pe/lw:w_stem:imperf:ind:act:3rd:sg:epic:syncope :pe/lw:w_stem:part:mid:epic:syncope :pela/zw:ath_h_aor:a_stem:aor:ind:mid:3rd:pl :pela/zw:ath_h_aor:a_stem:aor:ind:mid:3rd:pl:epic:unaugmented :pela/zw:ath_h_aor:a_stem:aor:ind:mid:3rd:sg :pela/zw:ath_h_aor:a_stem:aor:ind:mid:3rd:sg:epic:unaugmented :ple/w:ath_w_aor:o_stem:aor:ind:act:epic:ionic :ple/w:evw_pr:ev_stem :ple/w:ew_pr:ev_stem:pres:imperat:act:2nd:sg:attic
+pl :pe/lw:w_stem:imperf:2nd:sg:epic:syncope :pe/lw:w_stem:imperf:3rd:pl:epic:late:syncope :pe/lw:w_stem:imperf:3rd:pl:epic:unaugmented:syncope :pe/lw:w_stem:imperf:3rd:sg:epic:syncope :pe/lw:w_stem:imperf:ind:act:3rd:sg:epic:syncope :pe/lw:w_stem:part:mid:epic:syncope :pela/zw:ath_h_aor:a_stem:aor:ind:mid:3rd:pl :pela/zw:ath_h_aor:a_stem:aor:ind:mid:3rd:pl:epic:unaugmented :pela/zw:ath_h_aor:a_stem:aor:ind:mid:3rd:sg :pela/zw:ath_h_aor:a_stem:aor:ind:mid:3rd:sg:epic:unaugmented :ple/w:ath_w_aor:o_stem:aor:ind:act:epic:ionic :ple/w:evw_pr:ev_stem :ple/w:ew_pr:ev_stem:pres:imperat:act:2nd:sg:attic
 plad :plada/w:aw_pr:aw_denom
 pladar :pladaro/omai:ow_pr:ow_denom
 pladdi :pladdia/w:aw_pr:iaw_denom
@@ -18200,14 +18362,15 @@ popanopoi :popanopoie/w:ew_pr:ew_denom
 poppuliaz :poppulia/zw:w_stem:azw
 poppuz :poppu/zw:w_stem:uzw
 poq :pi/nw:aor_pass:o_stem :pi/nw:aor_pass:o_stem:fut :poqe/w:ew_pr:e_stem
+poqerp :prose/rpw:w_stem:doric
 poqes :poqe/w:aor1:e_stem :poqe/w:reg_fut:e_stem:mid
 poqh :poqe/w:ath_primary:ind:act:epic :poqe/w:ath_primary:pres:inf:act:epic
 poqhs :poqe/w:aor1:e_stem :poqe/w:reg_fut:e_stem
 poqik :parh/kw:w_stem:doric
 poqiz :poqi/zw:w_stem:izw
-poqor :prosora/w:aw_pr:doric:aeolic :prosora/w:emi_pr:doric:aeolic
+poqor :prosora/w:aw_pr:doric:aeolic :prosora/w:emi_pr:doric:aeolic :prosora/w:ew_pr:part:doric:aeolic
 por :po/rw:aor2:3rd:sg:epic:unaugmented :po/rw:aor2:act :poro/w:ow_pr:ow_denom
-poreu :poreu/w:w_stem:euw
+poreus :poreu/w:ew_fut:mid:doric
 porfur :porfure/w:ew_pr:ew_denom
 porfureu :porfureu/w:w_stem:euw
 porfuriz :porfuri/zw:w_stem:izw
@@ -18244,7 +18407,7 @@ praiteu :praiteu/w:w_stem:euw
 praktikeu :praktikeu/omai:w_stem:euw
 praktoreu :praktoreu/w:w_stem:euw
 pran :prano/w:ow_pr:ow_denom
-praniz :prani/zw:w_stem:izw
+praniz pra_niz:prhni/zw:w_stem:izw
 praq :pe/rqw:aor2 pra_q:pipra/skw:aor_pass:a_stem:epic:doric:aeolic
 pras pra_s:pipra/skw:reg_fut:a_stem:epic:doric:aeolic
 prasi :prasio/w:ow_pr:ow_denom
@@ -18271,6 +18434,7 @@ prey :pre/pw:aor1:reg_conj :pre/pw:reg_fut:reg_conj
 prhgmateu :pragmateu/omai:w_stem:euw :prhgmateu/omai:w_stem:euw
 prhgoreu :prhgoreu/w:w_stem:euw
 prhmain :prhmai/nw:w_stem:ainw
+prhmhn :prhmai/nw:aor1:ainw
 prhmon :prhmona/w:aw_pr:aw_denom
 prhn :prhno/w:ow_pr:ow_denom:comp_only
 prhniz :prhni/zw:w_stem:izw
@@ -18554,7 +18718,7 @@ qaumatopoi :qaumatopoie/w:ew_pr:ew_denom
 qaumatourg :qaumasiourge/w:ew_pr:ew_denom :qaumatourge/w:ew_pr:ew_denom
 qaumaz :qauma/zw:w_stem:azw
 qaz :qa/zw:w_stem
-qe :qea/w:aw_pr:aw_denom :qeo/w:ow_pr:ow_denom:comp_only
+qe :qeo/w:ow_pr:ow_denom:comp_only
 qeagwg :qeagwge/w:ew_pr:ew_denom
 qeatriz qea_triz:qeatri/zw:w_stem:izw
 qeatroman :qeatromane/w:ew_pr:ew_denom
@@ -18633,7 +18797,7 @@ qet :qete/w:ew_pr:ew_denom:comp_only :ti/qhmi:os_on:e_stem
 qetoskuqrwp :qetoskuqrwpe/w:ew_pr:ew_denom
 qeukol :qeukole/w:ew_pr:ew_denom
 qeumoriaz :qeumoria/zw:w_stem:azw
-qeus :qe/w:reg_fut:ev_stem:mid
+qeus :qe/w:aor1:ev_stem:rare :qe/w:reg_fut:ev_stem:mid
 qewr :qewre/w:ew_pr:ew_denom
 qewrodok :qewrodoke/w:ew_pr:ew_denom
 qhc :qh/gw:aor1:reg_conj :qh/gw:reg_fut:reg_conj
@@ -18795,6 +18959,7 @@ qure :qureo/w:ow_pr:ow_denom
 qureofor :qureofore/w:ew_pr:ew_denom
 qurid :qurido/w:ow_pr:ow_denom
 qurokop :qurokope/w:ew_pr:ew_denom
+qurokroust :qurokrouste/w:ew_pr:ew_denom
 qurs :qurso/w:ow_pr:ow_denom
 qursaz :qursa/zw:w_stem:azw
 qursofor :qursofore/w:ew_pr:ew_denom
@@ -18822,12 +18987,14 @@ qwuss qwu+ss:qwu/+ssw:w_stem:ss
 r( :r(e/w:evw_pr:ev_stem
 r(abass :r(aba/ssw:w_stem:ss
 r(abd :r(abdo/omai:ow_pr:ow_denom
+r(abdeu :r(abdeu/omai:w_stem:euw
 r(abdiz :r(abdi/zw:w_stem:izw
 r(abdofor :r(abdofore/w:ew_pr:ew_denom
 r(abdonom :r(abdonome/w:ew_pr:ew_denom
 r(abdoux :r(abdouxe/w:ew_pr:ew_denom
 r(ac :r(a/ssw:aor1 :r(a/ssw:reg_fut r(a_c:r(a/ssw:aor1:comp_only:late
 r(adaniz :r(adani/zw:w_stem:izw
+r(adiourg :r(a|diourge/w:ew_pr:ew_denom:later
 r(af :r(a/ptw:aor2_pass :r(a/ptw:os_on:comp_only
 r(afanid r(afani_d:r(afanido/w:ow_pr:ow_denom
 r(ag :r(ago/w:ow_pr:ow_denom :r(h/gnumi:aor2_pass
@@ -18844,6 +19011,8 @@ r(a|stwneu :r(a|stwneu/w:w_stem:euw
 r(aiz r(a_iz:r(ai/zw:w_stem:izw
 r(ak :r(ako/w:ow_pr:ow_denom
 r(aketriz :r(aketri/zw:w_stem:izw
+r(akkiz :r(axi/zw:w_stem:izw:late
+r(akodut :r(akodute/w:ew_pr:ew_denom
 r(akofor :r(akofore/w:ew_pr:ew_denom
 r(an :r(ai/nw:ew_fut:ainw r(a_n:r(ai/nw:aor1:ainw:epic:doric:aeolic
 r(aniz :r(ani/zw:w_stem:izw
@@ -18927,15 +19096,17 @@ r(odaniz :r(odani/zw:w_stem:izw
 r(odiz :r(odi/zw:w_stem:izw
 r(of :r(ofe/w:aw_pr:aw_denom :r(ofe/w:ew_pr:ew_denom
 r(ofan :r(ofa/nw:w_stem:anw
+r(ogeu :r(ogeu/w:w_stem:euw
 r(ogki :r(ogkia/w:aw_pr:iaw_denom
 r(ogxaliz :r(ogxali/zw:w_stem:izw
 r(ogxaz :r(ogxa/zw:w_stem:azw
 r(oibd :r(oibde/w:ew_pr:ew_denom
 r(oibdw|d :r(oibdw|de/w:ew_pr:ew_denom
 r(oiz :r(oize/w:aw_pr:aw_denom :r(oize/w:ew_pr:ew_denom :r(oizo/w:ow_pr:ow_denom r(oi+z:r(oi/zw:w_stem:izw
-r(omb :r(ombe/w:ew_pr:ew_denom:comp_only :r(ombo/w:ow_pr:ow_denom
+r(omb :r(ombe/w:ew_pr:ew_denom :r(ombe/w:ew_pr:ew_denom:comp_only :r(ombo/w:ow_pr:ow_denom
 r(ombiz :r(ombi/zw:w_stem:izw
 r(omfaz :r(omfa/zw:w_stem:azw
+r(opaliz :r(opali/zw:w_stem:izw
 r(oq :r(oqe/w:ew_pr:ew_denom
 r(oqiaz :r(oqia/zw:w_stem:azw
 r(oqopugiz :r(oqopugi/zw:w_stem:izw
@@ -19004,6 +19175,7 @@ saghneu :saghneu/w:w_stem:euw
 sagmat :sagmato/w:ow_pr:ow_denom
 sagmatiz :sagmati/zw:w_stem:izw
 saikwn :saikwne/w:ew_pr:ew_denom
+saikwniz :saikwne/w:w_stem:izw
 sain :sai/nw:w_stem:ainw :sai/nw:w_stem:ainw:imperf:epic:unaugmented
 sair :sai/rw:w_stem:airw
 sakeliz :sakeli/zw:w_stem:izw
@@ -19038,7 +19210,6 @@ sapriz :sapri/zw:w_stem:izw
 saprofag :saprofage/w:ew_pr:ew_denom
 saprun sapru_n:sapru/nomai:w_stem:unw
 saqr :saqro/w:ow_pr:ow_denom
-saqriz :saqri/zw:w_stem:izw
 sar :saro/w:ow_pr:ow_denom
 sardan :sardano/w:ow_pr:ow_denom
 sardaz :sarda/zw:w_stem:azw
@@ -19057,7 +19228,7 @@ sass :sa/ssw:w_stem:ss :sa/ttw:w_stem:ss
 satrapeu :satrapeu/w:w_stem:euw
 saturi :saturia/w:aw_pr:iaw_denom
 saturiz :saturi/zw:w_stem:izw
-saul :saulo/omai:ow_pr:ow_denom:pass
+saul :saulo/omai:ow_pr:ow_denom
 sauloprwkti :sauloprwktia/w:aw_pr:iaw_denom
 sauniaz :saunia/zw:w_stem:azw
 sawq :sw/|zw:aor_pass:o_stem
@@ -19147,7 +19318,7 @@ sfatt :sfa/zw:w_stem
 sfedan :sfedana/w:aw_pr:aw_denom
 sfendikiz :sfendiki/zw:w_stem:izw
 sfendon :sfendona/w:aw_pr:aw_denom :sfendona/w:ew_pr:ew_denom:late
-sfendoniz :sfendoni/zw:w_stem:izw
+sfendoniz :sfendona/w:w_stem:izw:late
 sfeteriz :sfeteri/zomai:w_stem:izw :sfeteri/zw:w_stem:izw
 sfhk :sfhko/w:ow_pr:ow_denom
 sfhn :sfhno/w:ow_pr:ow_denom
@@ -19215,11 +19386,16 @@ sigaz si_gaz:siga/zw:w_stem:azw
 sigmatiz :sigmati/zw:w_stem:izw
 sikeliz :sikeli/zw:w_stem:izw :sikeli/zw:w_stem:izw:comp_only
 sikuaz :sikua/zw:w_stem:azw
+sikxain :sikxai/nw:w_stem:ainw
+sikxan sikxa_n:sikxai/nw:aor1:ainw:epic:doric:aeolic:late
+sikxanq :sikxai/nw:aor_pass:ainw
 sikxaz :sikxa/zomai:w_stem:azw
+sikxhn :sikxai/nw:aor1:ainw
 silfi :silfio/w:ow_pr:ow_denom
 silhpord :silhporde/w:ew_pr:ew_denom
 sill :sillai/nw:ow_pr:ow_denom :sillo/w:ow_pr:ow_denom
 sillain :sillai/nw:w_stem:ainw
+sillhn :sillai/nw:aor1:ainw
 sillograf :sillografe/w:ew_pr:ew_denom
 sillubi :sillubia/w:aw_pr:iaw_denom
 sim si_m:simo/w:ow_pr:ow_denom
@@ -19303,7 +19479,7 @@ skedaz :skeda/nnumi:w_stem:azw
 skelet :skeleto/w:ow_pr:ow_denom
 skeleteu :skeleteu/w:w_stem:euw
 skeletiz :skeleti/zw:w_stem:izw
-skeliz :skeli/zw:w_stem:izw:comp_only
+skeliz :skeli/zw:w_stem:izw
 skep :ske/pw:w_stem :skepa/w:aw_pr:aw_denom
 skeparniz :skeparni/zw:w_stem:izw
 skepaz :skepa/zw:w_stem:azw
@@ -19357,7 +19533,7 @@ skiopoi :skiopoie/w:ew_pr:ew_denom
 skioqhr :skioqhre/w:ew_pr:ew_denom
 skir :skiro/omai:ow_pr:ow_denom :skiro/w:ow_pr:ow_denom
 skirr :skiro/omai:ow_pr:ow_denom
-skirt :skirta/w:aw_pr:aw_denom
+skirtas skirta_s:skirta/w:ew_fut:doric
 skirtopoi :skirtopoie/w:ew_pr:ew_denom
 skitaliz :skitali/zw:w_stem:izw
 skl :ske/llw:ath_h_aor:a_stem
@@ -19891,6 +20067,7 @@ suriz :suri/zw:w_stem:izw su_riz:suri/zw:w_stem:izw
 surkiz :surki/zw:w_stem:izw
 surmaiz surmai+z:surmai/zw:w_stem:izw
 surrhss :surrh/ssw:w_stem:ss
+sussfigg :susfi/ggw:w_stem:rare
 suxnaz :suxna/zw:w_stem:azw
 sw :sw/|zw:w_stem
 swfron :swfrone/w:ew_pr:ew_denom
@@ -19951,6 +20128,7 @@ tabliz :tabli/zw:w_stem:izw
 tac ta_c:th/kw:reg_fut:reg_conj:doric
 taci :tacio/omai:ow_pr:ow_denom
 taciarx :taciarxe/w:ew_pr:ew_denom
+tadeu ta_deu:thdeu/w:w_stem:euw:comp_only
 taf :qa/ptw:aor2_pass :te/qhpa:aor2
 tafiaz :tafia/zw:w_stem:azw:comp_only
 tafreu :tafreu/w:w_stem:euw
@@ -20139,7 +20317,7 @@ teqna :qnh/|skw:perf_act:perf:part:act:doric
 teqnac teqna_c:qnh/|skw:fut_perf:a_stem:doric:syncope
 teqnak teqna_k:qnh/|skw:perf_act:a_stem:doric:syncope
 teqne :qnh/|skw:perf2_act:perf:part:act
-teqnei :qnh/|skw:perf_act:perf:part:act
+teqnei :qnh/|skw:perf2_act:perf:part:act :qnh/|skw:perf_act:perf:part:act
 teqnh :qnh/|skw:perf2_act:perf:part:act :qnh/|skw:perf_act:perf:part:act
 teqnhc :qnh/|skw:fut_perf :qnh/|skw:fut_perf:a_stem:syncope
 teqnhk :qnh/|skw:perf_act:a_stem:syncope
@@ -20384,7 +20562,7 @@ torun :toruna/w:aw_pr:aw_denom toru_n:toru/nw:w_stem:unw
 toss :to/ssais:aor1:comp_only :to/ssais:aor1:part
 tr :tre/w:ew_pr:e_stem :tre/w:ew_pr:e_stem:pres:inf:act
 traf :tre/fw:aor2 :tre/fw:aor2_pass :tre/fw:hs_es:reg_conj:comp_only :tre/fw:w_stem:reg_conj:doric
-trafq :tre/fw:aor_pass:reg_conj :tre/pw:aor_pass:aor:inf:pass:ionic
+trafq :tre/pw:aor_pass:ionic
 trag :tra/gw:w_stem :traga/w:aw_pr:aw_denom :trw/gw:aor2
 tragaliz :tragali/zw:w_stem:izw
 traghmatiz :traghmati/zw:w_stem:izw
@@ -20565,9 +20743,10 @@ tumpanofor :tumpanofore/omai:ew_pr:ew_denom
 tuntlaz :tuntla/zw:w_stem:azw
 tup :tu/ptw:aor2:poetic :tupe/w:ew_pr:ew_denom :tupo/w:ow_pr:ow_denom
 tupaz :tupa/zw:w_stem:azw
+tupthq :tu/ptw:aor_pass:late
 tupths :tu/ptw:aor1:e_suppl :tu/ptw:reg_fut:e_suppl
 tuq :qu/w:aor_pass
-tur :ture/w:ew_pr:ew_denom tu_r:turo/w:ow_pr:ow_denom:comp_only
+tur :ture/w:ew_pr:ew_denom tu_r:tureu/w:ew_pr:ew_denom tu_r:turo/w:ow_pr:ow_denom tu_r:turo/w:ow_pr:ow_denom:comp_only
 turann :turanneu/w:ew_pr:ew_denom
 turanneu :turanneu/w:w_stem:euw
 turanni :turannia/w:aw_pr:iaw_denom
@@ -20671,6 +20850,7 @@ u(lotrag :u(lotrage/w:ew_pr:ew_denom
 u(lourg u(_lourg:u(lourge/w:ew_pr:ew_denom
 u(loxar :u(loxare/w:ew_pr:ew_denom
 u(lwr :u(lwre/w:ew_pr:ew_denom
+u(mart :o(marte/w:ew_pr:ew_denom
 u(men :u(meno/w:ow_pr:ow_denom
 u(menai :u(menaio/w:ow_pr:ow_denom
 u(mnei :u(mne/w:w_stem:ew_denom:part:epic
@@ -20712,7 +20892,7 @@ u(popeliaz :u(popelia/zw:w_stem:azw
 u(posfuriz :u(posfuri/zomai:w_stem:izw
 u(pourg :u(pourge/w:ew_pr:ew_denom
 u(poyi :u(poyia/omai:aw_pr:aw_denom
-u(pti :u(ptia/w:aw_pr:pres:part:act:epic :u(ptio/w:ow_pr:ow_denom
+u(pti :u(ptia/w:aw_pr:comp_only :u(ptia/w:aw_pr:pres:part:act:epic :u(ptio/w:ow_pr:ow_denom
 u(ptiaz :u(ptia/zw:w_stem:azw
 u(ql :u(qle/w:ew_pr:ew_denom
 u(s u(_s:u(/w:aor1:reg_conj u(_s:u(/w:reg_fut:reg_conj
@@ -20731,7 +20911,9 @@ u(yhx :u(yhxe/w:ew_pr:ew_denom
 u(yikrat :u(yikrate/w:ew_pr:ew_denom
 u(yiten :u(yitene/w:ew_pr:ew_denom
 u)briz u)_briz:u(bri/zw:w_stem:izw:aeolic
+u)giain :u(giai/nw:w_stem:ionic:rare
 u)id u)i+d:o(ra/w:aor2:part:doric
+u)lakt :u(lakte/w:ew_pr:ionic:rare
 u)mn :u(mne/w:ew_pr:ew_denom:aeolic
 u)uz :u)u/zw:w_stem:uzw
 ui( :ui(o/w:ow_pr:ow_denom
@@ -20759,6 +20941,7 @@ w(ronomeu :w(ronomeu/w:w_stem:euw
 w(roqet :w(roqete/w:ew_pr:ew_denom
 w(roskop :w(roskope/w:ew_pr:ew_denom
 w) :o(ra/w:perfp_p:reg_conj :w)qe/w:perfp_d:reg_conj:epic:ionic
+w)atwqhs :w)atwqh/sw:reg_fut:doric
 w)baz :w)ba/zw:w_stem:azw
 w)d :o)/zw:hs_es:reg_conj:comp_only
 w)din :w)di/nw:aor1:aor :w)di/nw:w_stem
@@ -20778,11 +20961,11 @@ w)|ofor :w)|ofore/w:ew_pr:ew_denom
 w)|ofulak :w)|ofulake/w:ew_pr:ew_denom
 w)|ogon :w)|ogone/w:ew_pr:ew_denom
 w)|otok :w)|otoke/w:ew_pr:ew_denom
-w)|s :w)/|zw:aor1:reg_conj :w)/|zw:reg_fut:reg_conj
+w)is w)i+s:oi)/omai:aor1:poetic:late
 w)|xh :oi)/xomai:perfp_vow:e_stem
 w)|xhk :oi)/xomai:perf_act:e_stem
 w)|xwk :oi)/xomai:perf_act:o_stem
-w)iz :w)/|zw:w_stem:izw :w)/|zw:w_stem:reg_conj
+w)|z :w)/|zw:w_stem
 w)keaniz :w)keani/zw:w_stem:izw:comp_only
 w)kudrom :w)kudrome/w:ew_pr:ew_denom
 w)kun w)ku_n:w)ku/nw:w_stem:unw
@@ -20819,6 +21002,7 @@ w)qiz :w)qi/zw:w_stem:izw
 w)r :w)re/w:ew_pr:ew_denom
 w)re :o)re/gw:perfp_g
 w)reu :w)reu/w:w_stem:euw
+w)rhk :o(ra/w:perf_act:ionic:rare
 w)riz :o)ari/zw:w_stem:imperf:ind:epic:iterative :w)ri/zw:w_stem:izw
 w)ru w)ru_:w)ru/omai:w_stem:reg_conj w)ru_:w)ru/omai:w_stem:reg_conj:act:comp_only
 w)rus w)ru_s:w)ru/omai:aor1:reg_conj w)ru_s:w)ru/omai:aor1:reg_conj:act:comp_only w)ru_s:w)ru/omai:reg_fut:reg_conj w)ru_s:w)ru/omai:reg_fut:reg_conj:act:comp_only
@@ -20837,7 +21021,7 @@ w)tokwf :w)tokwfe/w:ew_pr:ew_denom
 w)xr :w)xra/w:aw_pr:aw_denom
 w)xrain :w)xrai/nw:w_stem:ainw
 w)xri :w)xria/w:aw_pr:iaw_denom
-w)z :w)/zw:w_stem:reg_conj
+w)z :w)/zw:w_stem
 x :xe/w:ath_u_aor:ind:mid:epic :xe/w:ath_u_aor:part:mid:epic :xe/w:evw_pr:ev_stem
 xa :xao/w:ow_pr:ow_denom
 xad :xanda/nw:aor2:anw :xanda/nw:aor2:anw:epic:unaugmented :xanda/nw:aor2:anw:inf:epic
@@ -20988,6 +21172,7 @@ xhniaz :xhnia/zw:w_stem:azw
 xhniz :xhni/zw:w_stem:izw
 xhnustr :xhnustra/omai:aw_pr:aw_denom
 xhr :xai/rw:aor1:airw:aor:ind:mid:3rd:sg:epic:unaugmented :xhro/w:ow_pr:ow_denom
+xhrain :xhrai/nw:w_stem:ainw
 xhreu :xhreu/w:w_stem:euw
 xhtiz :xhti/zw:w_stem:izw
 xi :xio/w:ow_pr:ow_denom
@@ -21097,10 +21282,10 @@ xrhiiz :xrh/|zw:w_stem:izw
 xrh|s :xrh/|zw:reg_fut:reg_conj
 xrh|sd :xrh/|zw:w_stem:doric
 xrhisk :xrhi/skomai:w_stem:skw:mp:frequentat
-xrhiz :xrh/|zw:w_stem:izw:ionic :xrh/|zw:w_stem:reg_conj
+xrhiz :xrh/|zw:w_stem:izw:ionic :xrh/|zw:w_stem:reg_conj xrh/iz:xrh/|zw:w_stem:reg_conj
 xrhmatiz :xrhmati/zw:w_stem:izw
 xrhn :xrai/nw:aor1:ainw:ionic
-xrhs :xra/omai:aor1:a_stem:mid :xra/omai:reg_fut:a_stem:mid :xra/w2:aor1:a_stem :xra/w2:reg_fut:a_stem
+xrhs :xra/omai:aor1:a_stem:mid :xra/omai:ew_fut:mid:doric :xra/omai:reg_fut:a_stem:mid :xra/w2:aor1:a_stem :xra/w2:reg_fut:a_stem
 xrhsimeu :xrhsimeu/w:w_stem:euw
 xrhsimolog :xrhsimologe/w:ew_pr:ew_denom
 xrhsmhgor :xrhsmhgore/w:ew_pr:ew_denom
@@ -21122,7 +21307,8 @@ xris :xri/w:aor1:reg_conj:late xri_s:xri/w:aor1:reg_conj xri_s:xri/w:aor1:reg_co
 xrisq xri_sq:xri/w:aor_pass:reg_conj
 xristianiz :xristiani/zw:w_stem:izw
 xroaz :xroa/zw:w_stem:azw
-xroiz xroi+z:xroi/zw:w_stem:izw
+xroic :xroi/zw:ew_fut:mid:doric
+xroiiz :xroi/zw:w_stem:izw:epic:late
 xron :xrone/w:ew_pr:ew_denom:comp_only :xrono/w:ow_pr:ow_denom
 xroni :xronio/omai:ow_pr:ow_denom
 xroniz :xroni/zw:w_stem:izw
@@ -21311,7 +21497,7 @@ ywragri :ywragria/w:aw_pr:iaw_denom
 ywri :ywra/w:aw_pr:iaw_denom :ywria/w:aw_pr:iaw_denom
 ywrofqalmi :ywrofqalmia/w:aw_pr:iaw_denom
 ywx :yw/xw:w_stem:reg_conj
-z :ze/w:ew_pr:e_stem :zw=:ajw_pr:a_stem
+z :ze/w:ew_pr:e_stem :zw=:ajw_pr:a_stem :zw=:aw_pr:pres:opt:act
 za :dia/hmi:emi_pr
 zafoit :diafoita/w:ami_pr
 zafor :zafore/w:ew_pr:ew_denom
@@ -21371,9 +21557,10 @@ zwgreu :zwgreu/w:w_stem:euw
 zw| :zw|o/w:ow_pr:ow_denom
 zw|graf :zwgrafe/w:ew_pr:ew_denom
 zw|ofag :zw|ofage/w:ew_pr:ew_denom
-zw|ogon :zw|ogone/w:ew_pr:ew_denom
+zw|ogon :zwogone/w:ew_pr:ew_denom
 zw|oplast :zw|oplaste/w:ew_pr:ew_denom
-zw|opoi :zw|opoie/w:ew_pr:ew_denom
+zw|opoi :zwopoie/w:ew_pr:ew_denom
+zw|oqut :zwoqute/w:ew_pr:ew_denom
 zw|otok :zwotoke/w:ew_pr:ew_denom
 zw|otrof :zw|otrofe/w:ew_pr:ew_denom
 zwmeu :zwmeu/w:w_stem:euw
@@ -21383,7 +21570,8 @@ zwnnu zwnnu_:zw/nnumi:w_stem:reg_conj
 zwofor :zwofore/w:ew_pr:ew_denom
 zwofut :zwofute/w:ew_pr:ew_denom
 zwogon :zwogone/w:ew_pr:ew_denom
-zwopoi :zwopoie/w2:ew_pr:ew_denom :zwopoie/w:ew_pr:ew_denom
+zwoplast :zw|oplaste/w:ew_pr:ew_denom
+zwopoi :zwopoie/w:ew_pr:ew_denom
 zwoqet :zwoqete/w:ew_pr:ew_denom
 zwoqut :zwoqute/w:ew_pr:ew_denom
 zwotok :zwotoke/w:ew_pr:ew_denom

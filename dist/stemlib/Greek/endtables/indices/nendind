@@ -212,18 +212,18 @@ ea|si ah_ahs eh_ehs ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
 ea|sin ah_ahs eh_ehs ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
 ean ah_ahs eos_eh_eon oos_oh_oon us_eia_u verb_adj2
 eas ah_ahs eh_ehs ehs_eou eos_eh_eon eus_ews hs_eos hs_es oos_oh_oon us_eia_u us_ews us_u verb_adj2
-eawn ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
+eawn eh_ehs ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
 eci hc_ekos
 ecin hc_ekos
-ee as_atos eos_eh_eon eos_eou hs_eos hs_es is_ews us_ews verb_adj1 verb_adj2
+ee as_atos eos_eh_eon eos_eou eus_ews hs_eos hs_es is_ews us_eia_u us_ews verb_adj1 verb_adj2
 ees ah_ahs eh_ehs ehs_eou eos_eh_eon eus_ews hs_eos hs_es is_ews oos_oh_oon us_eia_u us_ews us_u verb_adj2
-eesfi hs_eos hs_es is_ews us_eia_u us_ews us_u
-eesfin hs_eos hs_es is_ews us_eia_u us_ews us_u
+eesfi eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
+eesfin eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
 eesi as_atos hs_eos hs_es is_ews us_eia_u us_ews us_u
 eesin as_atos hs_eos hs_es is_ews us_eia_u us_ews us_u
-eessi hs_eos hs_es is_ews us_eia_u us_ews us_u
-eessin hs_eos hs_es is_ews us_eia_u us_ews us_u
-eewn ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
+eessi eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
+eessin eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
+eewn eh_ehs ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
 eh ah_ahs eh_ehs ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
 ehfi eh_ehs ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
 ehfin eh_ehs ehs_eou eos_eh_eon oos_oh_oon us_eia_u verb_adj2
@@ -280,13 +280,13 @@ einh|sin hn_eina_en
 einhs hn_eina_en
 einwn hn_eina_en
 eis eh_ehs ehs_eou eis_enos eis_essa eos_eh_eon eus_ews hs_eos hs_es is_ews oos_oh_oon us_eia_u us_ews us_u
-eisfi hs_eos hs_es is_ews us_eia_u us_ews us_u
-eisfin hs_eos hs_es is_ews us_eia_u us_ews us_u
+eisfi eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
+eisfin eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
 eisi eis_essa hs_eos hs_es is_ews us_eia_u us_ews us_u
 eisin eis_essa hs_eos hs_es is_ews us_eia_u us_ews us_u
-eissi eis_essa hs_eos hs_es is_ews us_eia_u us_ews us_u
-eissin eis_essa hs_eos hs_es is_ews us_eia_u us_ews us_u
-eiwn ehs_eou eos_eh_eon oos_oh_oon us_eia_u
+eissi eis_essa eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
+eissin eis_essa eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
+eiwn eh_ehs ehs_eou eos_eh_eon oos_oh_oon us_eia_u
 eka hc_ekos
 ekas hc_ekos
 eke hc_ekos
@@ -336,7 +336,7 @@ enwn eis_enos hn_eina_en hn_enos
 eofi eos_eh_eon eos_eou verb_adj1 verb_adj2
 eofin eos_eh_eon eos_eou verb_adj1 verb_adj2
 eoi eos_eh_eon eos_eou verb_adj1 verb_adj2
-eoiin eos_eh_eon eos_eou hs_eos hs_es is_ews us_eia_u us_ews us_u verb_adj1 verb_adj2
+eoiin eos_eh_eon eos_eou eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u verb_adj1 verb_adj2
 eoin as_atos eos_eh_eon eos_eou eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u verb_adj1 verb_adj2
 eoio eos_eh_eon eos_eou verb_adj1 verb_adj2
 eois eos_eh_eon eos_eou verb_adj1 verb_adj2
@@ -677,7 +677,7 @@ hsin as_aos eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
 hssi eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
 hssin eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
 hwn eus_ews is_ews us_eia_u
-i i_iou is_ews is_idos is_idos_adj is_itos is_itos_adj s_os
+i i_iou is_ews is_idos is_idos_adj is_itos is_itos_adj s_os w_oos
 ia i_iou is_ews
 ias is_ews
 ida is_iCdos is_idos is_idos_adj
@@ -710,7 +710,7 @@ ioiin is_ews
 ioin eos_eou eus_ews hs_eos hs_es is_ews us_eia_u us_ews us_u
 iois eos_eou
 ion eos_eou
-ios eos_eou hs_eos hs_es is_ews us_eia_u us_u
+ios eos_eou eus_ews hs_eos hs_es is_ews us_eia_u us_u
 iou i_iou
 is is_ews is_iCdos is_idos is_idos_adj is_itos is_itos_adj
 isi is_ews is_iCdos is_idos is_idos_adj is_itos is_itos_adj
@@ -736,7 +736,7 @@ itos is_itos is_itos_adj
 itwn is_itos is_itos_adj
 iw eos_eou
 iw| eos_eou
-iwn ehs_eou eos_eou hs_eos i_iou is_ews us_eia_u us_ews us_u
+iwn eh_ehs ehs_eou eos_eou hs_eos i_iou is_ews us_eia_u us_ews us_u
 iws eos_eh_eon eos_eou eus_ews hs_es
 ka c_kos
 kas c_kos
@@ -1000,7 +1000,7 @@ oh|sin oos_oh_oon
 ohn oos_oh_oon
 ohs oos_oh_oon
 oi art_adj eos_eh_eon eos_eou oos_oh_oon oos_oon oos_oou os_h_on os_on os_ou w_oos ws_oos
-oiin art_adj eos_eh_eon eos_eou hs_eos hs_es is_ews os_h_on os_on os_ou s_os us_eia_u us_ews us_u w_oos ws_oos
+oiin art_adj eos_eh_eon eos_eou eus_ews hs_eos hs_es is_ews os_h_on os_on os_ou s_os us_eia_u us_ews us_u w_oos ws_oos
 oin art_adj eos_eh_eon eos_eou eus_ews hs_eos hs_es is_ews oos_oh_oon oos_oon oos_oou os_h_on os_on os_ou s_os us_eia_u us_ews us_u w_oos ws_oos
 oio art_adj eos_eh_eon eos_eou os_h_on os_on os_ou
 ois art_adj eos_eh_eon eos_eou oos_oh_oon oos_oon oos_oou os_h_on os_on os_ou
@@ -1558,7 +1558,7 @@ w|n as_aos ws_wn ws_wn_long
 w|s aos_aou ws_w ws_wn ws_wn_long
 w|si ws_wn ws_wn_long
 w|sin ws_wn ws_wn_long
-wn a_hs ah_ahs aos_aou art_adj as_aos ehs_eou eos_eh_eon eos_eou h_hs hs_eos hs_es hs_ou oos_oh_oon oos_oon oos_oou os_h_on os_on os_ou s_os us_eia_u us_ews us_u wCn_wCntos wCs_w w_oos wn_nos wn_nos_irr wn_on wn_on_comp wn_onos wn_ontos wn_ousa_on ws_oos ws_w ws_w_long ws_wn ws_wn_long ws_wos
+wn a_hs ah_ahs aos_aou art_adj as_aos eh_ehs ehs_eou eos_eh_eon eos_eou h_hs hs_eos hs_es hs_ou oos_oh_oon oos_oon oos_oou os_h_on os_on os_ou s_os us_eia_u us_ews us_u wCn_wCntos wCs_w w_oos wn_nos wn_nos_irr wn_on wn_on_comp wn_onos wn_ontos wn_ousa_on ws_oos ws_w ws_w_long ws_wn ws_wn_long ws_wos
 wna wn_nos_irr
 wnas wn_nos_irr
 wne wn_nos_irr

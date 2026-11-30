@@ -87,13 +87,6 @@ stemacc:*(ippolai/tis
 :le:*)andri/skos
 :no:*)andrisk os_ou masc pers_name
 
-:le:*)andro/sqenhs
-:no:*)androsqen hs_ou masc pers_name
-
-:le:*)androni/kos
-:no:*)andronik os_ou masc stem_acc pers_name
-stemacc:*)androni/kos
-
 :le:*)annai=os
 :no:*)annai_ os_ou masc pers_name stem_acc
 :no:*)anai_ os_ou masc pers_name sg stem_acc
@@ -132,13 +125,13 @@ stemacc:*)androni/kos
 #noanalysis:*)ararw/s
 
 :le:*)arei=os
-:no:*)arei_ os_ou masc pers_name stem_acc
+:no:*)arei os_ou masc pers_name stem_acc
 
 :le:*)aretai=os
-:no:*)aretai_ os_ou masc pers_name  stem_acc
+:no:*)aretai os_ou masc pers_name  stem_acc
 
 :le:*)ariai=os
-:no:*)ariai_ os_ou masc pers_name  stem_acc
+:no:*)ariai os_ou masc pers_name  stem_acc
 
 :le:*)aristhno/s
 :no:*)aristhn os_ou masc suff_acc suff_acc pers_name
@@ -146,12 +139,14 @@ stemacc:*)androni/kos
 :le:*)aristw/
 :no:*)arist ws_wos fem suff_acc suff_acc pers_name
 
-:le:*)arribai=os
+:le:*)arra/baios
 :no:*)arribai os_ou masc stem_acc pers_name
 :no:*)arrabai os_ou masc stem_acc pers_name
+:no:*)arrabai os_ou masc pers_name
+#following Montanari
 
 :le:*)arridai=os
-:no:*)arridai_ os_ou masc pers_name  stem_acc
+:no:*)arridai os_ou masc pers_name  stem_acc
 
 :le:*)arta/basdos
 :no:*)artabasd os_ou masc pers_name
@@ -160,10 +155,13 @@ stemacc:*)androni/kos
 :no:*)artac hs_ou masc pers_name
 
 :le:*)asbamai=os
-:no:*)asbamai_ os_ou masc pers_name  stem_acc
+:no:*)asbamai os_ou masc pers_name  stem_acc
 
-:le:*)astrai=a
-:no:*)astrai_ h_hs fem pers_name stem_acc
+:le:*)/astraia
+:no:*)astrai a_hs fem geog_name
+
+:le:*)astrai/a
+:no:*)astrai h_hs fem pers_name stem_acc
 
 :le:*)axai/+os
 :no:*)axai+ os_ou masc pers_name
@@ -383,7 +381,7 @@ stemacc:*ai)gobo/los
 :no:*faw n_nos masc stem_acc pl pers_name
 
 :le:*filalh/qhs
-:no:*filalhq hs_ou masc pers_name
+:no:*filalhq hs_eos masc pers_name
 
 :le:*fla/bios
 :no:*flabi os_ou masc pers_name
@@ -391,9 +389,6 @@ stemacc:*ai)gobo/los
 :le:*fla/kkos
 :no:*flakk os_ou masc pers_name
 
-:le:*fournou/tos
-:no:*fournout os_ou masc stem_acc pers_name
-stemacc:*fournou/tos
 
 :le:*fruni/skos
 :no:*frunisk os_ou masc pers_name
@@ -574,8 +569,8 @@ stemacc:*kamenia/ta
 :le:*limnh/ths
 :no:*limnht hs_ou masc pers_name  stem_acc
 
-:le:*limnhgenh/s
-:no:*limnhgen hs_ou masc suff_acc suff_acc pers_name
+:le:*limnagenh/s
+:no:*limnagen hs_eos masc suff_acc suff_acc pers_name
 
 #noanalysis:*litai/
 
@@ -599,8 +594,8 @@ stemacc:*kamenia/ta
 :le:*mai/kios
 :no:*maiki os_ou masc pers_name
 
-:le:*maio/nidhs
-:no:*maionid hs_ou masc pers_name
+:le:*maioni/dhs
+:no:*maionid hs_ou masc stem_acc pers_name
 
 :le:*makkabai=oi
 :no:*makkabai_ os_ou masc pl pers_name
@@ -685,9 +680,6 @@ stemacc:*monoma/xos
 
 #noanalysis:*nikole/ws
 
-:le:*nitw=kris
-:no:*nitwkr is_idos fem pers_name
-
 :le:*nou/kios
 :no:*nouki os_ou masc pers_name
 
@@ -744,8 +736,8 @@ stemacc:*panqoi/dos
 :le:*pleistoa/nac
 :no:*pleistoana c_ktos masc ant_acc pers_name
 
-:le:*pleistw/nac
-:no:*pleistwna c_kos masc ant_acc pers_name
+:le:*pleistw=nac
+:no:*pleistwna c_ktos masc ant_acc pers_name
 
 :le:*plou=twn
 :no:*plou_t wn_onos masc pers_name
@@ -756,7 +748,7 @@ stemacc:*panqoi/dos
 :le:*polu/eidos
 :no:*polueid os_ou masc pers_name
 
-:le:*polu/fantas
+:le:*polufa/ntas
 :no:*polufant hs_ou masc doric aeolic pers_name
 
 :le:*polui/+das
@@ -872,14 +864,8 @@ stemacc:*tegurh/ios
 :le:*telfou=ssa
 :no:*telfou_ss a_hs fem pers_name
 
-:le:*timw/nac
-:no:*timwna c_kos masc ant_acc pers_name
-
-:le:*tolo/sshs
-:no:*toloss hs_ou masc pers_name
-
-:le:*tolossh=s
-:no:*toloss ehs_eou masc suff_acc suff_acc pers_name
+:le:*timw=nac
+:no:*timwna c_ktos masc ant_acc pers_name
 
 :le:*tou/llios
 :no:*toulli os_ou masc pers_name
@@ -894,12 +880,6 @@ stemacc:*tegurh/ios
 :no:*tzimisk ehs_eou masc suff_acc suff_acc pers_name
 
 #noanalysis:*x*a*i*p*e*d*e*m*o*s*e*t*a*l*l*e*v*o
-
-:le:*xio/nis
-:no:*xion is_idos fem pers_name
-
-:le:*xrusi/ppos
-:no:*xrusipp os_ou masc pers_name
 
 :le:*xrusobe/rghs
 :no:*xrusoberg hs_ou masc pers_name

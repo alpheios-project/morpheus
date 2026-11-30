@@ -1,7 +1,7 @@
-_s masc nom voc sg
-is masc nom sg aeolic
+_s masc nom voc sg attic ionic doric
+is masc nom voc sg aeolic
 n neut nom voc acc sg
-_s@decl1_sh fem
+_s@decl1_sh fem attic ionic doric
 is@decl1_sh fem aeolic
 
 nt@decl3 masc neut

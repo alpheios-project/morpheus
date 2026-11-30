@@ -110,7 +110,6 @@
 *boio/s	ethnic
 *)ape/nnina	place
 *)alpeina/	place
-*)apenni=nos	place
 *)/asanos	person
 *)asamwnai=os	person
 *)asfalti=tis	place
@@ -393,15 +392,14 @@
 *(ora/tios	person
 *(orth/sios	person
 *(osti/lios	person
-*(ramno/eis	person
 *(re/mos	person
 *(rh=glos	person
-*(rhnei/a	person
+*(rh/neia	place
 *(rhta=na	person
 *(rodiako/s	ethnic
 *(roisa/khs	person
 *(rou/brios	person
-*(roubi/kwn	person
+*(roubi/kwn	place
 *(roumi=na	person
 *(roumina=lis	person
 *(routi/lios	person
@@ -785,7 +783,7 @@
 *deiradiw/ths	person
 *deke/mbrios	ethnic
 *deke/mbrios	month
-*dhidamei/a	person
+*dhi+da/meia	person
 *dhio/khs	person
 *dhma/retos	person
 *dhma/rhtos	person
@@ -1998,7 +1996,6 @@ Xenares	person
 *lhtw=|os	persName
 *libusti/s	persName
 *ma/leia	persName
-*make/tis	persName
 *makhdoni/h	placeName
 *makhdoni/h	persName
 *makhdoni/h	placeName

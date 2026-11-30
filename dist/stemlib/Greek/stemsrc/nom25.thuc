@@ -60,10 +60,7 @@
 :no:*(ippagret os_ou masc pers_name
 
 :le:*(ippoloxi/das
-:no:*(ippoloxid hs_ou masc doric aeolic pers_name
-
-:le:*(ippwnia/s
-:no:*(ippwni hs_ou masc suff_acc suff_acc pers_name
+:no:*(ippoloxid hs_ou masc doric aeolic pers_name stem_acc
 
 :le:*)/antippos
 :no:*)antipp os_ou masc pers_name
@@ -75,19 +72,13 @@
 :no:*)entim os_ou masc pers_name
 
 :le:*)aghsippi/das
-:no:*)aghsippid hs_ou masc doric aeolic pers_name
+:no:*)aghsippid hs_ou masc doric aeolic pers_name stem_acc
 
 :le:*)alkina/das
-:no:*)alkinad hs_ou masc doric aeolic pers_name
-
-:le:*dama/ghtos
-:no:*damaght os_ou masc pers_name
-
-:le:*xi/onis
-:no:*xion is_idos fem pers_name
+:no:*)alkinad hs_ou masc doric aeolic pers_name stem_acc
 
 :le:*metage/nhs
-:no:*metagen hs_ou masc pers_name
+:no:*metagen hs_eos masc pers_name
 
 :le:*)/akanqos
 :no:*)akanq os_ou masc pers_name
@@ -96,22 +87,22 @@
 :no:*daiq os_ou masc pers_name
 
 :le:*)isxago/ras
-:no:*)isxagor hs_ou masc pers_name
+:no:*)isxagor hs_ou masc stem_acc pers_name
 
 :le:*filoxari/das
-:no:*filoxarid hs_ou masc doric aeolic pers_name
+:no:*filoxarid hs_ou masc doric aeolic pers_name stem_acc
 
 :le:*zeuci/das
-:no:*zeucid hs_ou masc doric aeolic pers_name
+:no:*zeucid hs_ou masc doric aeolic pers_name stem_acc
 
 :le:*)/antippos
 :no:*)antipp os_ou masc pers_name
 
 :le:*)alkina/das
-:no:*)alkinad hs_ou masc doric aeolic pers_name
+:no:*)alkinad hs_ou masc doric aeolic pers_name stem_acc
 
 :le:*)empedi/as
-:no:*)empedi hs_ou masc pers_name
+:no:*)empedi hs_ou masc pers_name stem_acc
 
 :le:*mhna=s
 :no:*mhn ehs_eou masc suff_acc suff_acc pers_name
@@ -126,71 +117,53 @@
 :no:*)amfidwr os_ou masc pers_name
 
 :le:*)amme/as
-:no:*)amme hs_ou masc pers_name
+:no:*)amme hs_ou masc stem_acc pers_name
 
 :le:*)ampeli/dhs
-:no:*)ampelid hs_ous masc pers_name
+:no:*)ampelid hs_ou masc stem_acc pers_name
 
 :le:*)antimeni/das
-:no:*)antimenid hs_ou masc doric aeolic pers_name
+:no:*)antimenid hs_ou stem_acc masc doric aeolic pers_name
 
-#noanalysis:*)arianqi/dou
-
-:le:*)arrabai=os
-:no:*)arrabai_ os_ou masc pers_name
-
-#noanalysis:*)arxwni/dou
 :le:*)arxwni/dhs
 :no:*)arxwnid hs_ou masc stem_acc pers_name
 
-#noanalysis:*)echke/stou
 :le:*)ech/kestos
 :no:*)echkest os_ou masc pers_name
 
 :le:*)epikudi/das
-:no:*)epikudid hs_ou masc doric aeolic pers_name
+:no:*)epikudid hs_ou masc stem_acc doric aeolic pers_name
 
-:le:*)erucilai/+da
-:no:*)erucilai+d a_hs fem pers_name
-
-:le:*)ie/tas
-:no:*)iet hs_ou masc doric aeolic pers_name
+:le:*)ie/tai
+:no:*)iet hs_ou masc stem_acc doric aeolic place
 
 :le:*)ipne/as
-:no:*)ipne hs_ou masc pers_name
+:no:*)ipne hs_ou masc pers_name stem_acc
 
 :le:*)isqmio/nikos
 :no:*)isqmionik os_ou masc pers_name
 
-:le:*)itama/nous
-:no:*)itamano us_uos masc pers_name
+:le:*)itama/nhs
+:no:*)itaman hs_eos masc pers_name
 
 :le:*)iw/lkios
 :no:*)iwlki os_ou masc pers_name
 
-:le:*ai)/swna
-:no:*ai)swn a_hs fem pers_name
-
-#noanalysis:*ai)ola/dou
-
 :le:*ai)ola/dhs
-:no:*ai)olad hs_ou masc pers_name
+:no:*ai)olad hs_ou masc stem_acc pers_name
 
 :le:*au)toxari/das
-:no:*au)toxarid hs_ou masc doric aeolic pers_name
-
-#noanalysis:*bromerou=
+:no:*au)toxarid hs_ou masc stem_acc doric aeolic pers_name
 
 :le:*bromero/s
 :no:*bromer os_ou masc suff_acc pers_name
 
 :le:*cenofanti/das
-:no:*cenofantid hs_ou masc doric aeolic pers_name
+:no:*cenofantid hs_ou masc stem_acc doric aeolic pers_name
 
 :le:*damo/timos
 :no:*damotim os_ou masc pers_name
 
-#noanalysis:*deili/a|
 :le:*deili/as
 :no:*deili hs_ou masc  pers_name
 
@@ -198,13 +171,10 @@
 :no:*deiniad hs_ou masc doric aeolic pers_name
 
 :le:*derkuli/das
-:no:*derkulid hs_ou masc doric aeolic pers_name
+:no:*derkulid hs_ou masc stem_acc doric aeolic pers_name
 
 :le:*dhme/as
-:no:*dhme hs_ou masc pers_name
-
-:le:*dhmote/lhs
-:no:*dhmotel hs_ou masc pers_name
+:no:*dhme hs_ou masc pers_name stem_acc
 
 :le:*dio/milos
 :no:*diomil os_ou masc pers_name
@@ -228,9 +198,6 @@
 :le:*klei+ppi/dhs
 :no:*klei+ppid hs_ou masc pers_name
 
-:le:*krathsikle/hs
-:no:*krathsikle hs_ou masc pers_name
-
 :le:*kunouri/as
 :no:*kunouri hs_ou masc pers_name
 
@@ -238,7 +205,7 @@
 :no:*laof wCn_wCntos masc suff_acc pers_name
 
 :le:*melagxri/dhs
-:no:*melagxrid hs_ou masc pers_name
+:no:*melagxrid hs_ou masc stem_acc pers_name
 
 :le:*meneda/i+os
 :no:*menedai+ os_ou masc pers_name
@@ -247,7 +214,7 @@
 :no:*nikas os_ou masc pers_name
 
 :le:*nikoni/das
-:no:*nikonid hs_ou masc doric aeolic pers_name
+:no:*nikonid hs_ou masc stem_acc doric aeolic pers_name
 
 :le:*pa/millon
 :no:*pamill os_ou neut pers_name
@@ -256,40 +223,39 @@
 :no:*pedarit os_ou masc pers_name
 
 :le:*peiqi/as
-:no:*peiqi hs_ou masc pers_name
+:no:*peiqi hs_ou masc pers_name stem_acc
 
 :le:*periklei/dhs
-:no:*perikleid hs_ou masc pers_name
+:no:*perikleid hs_ou masc pers_name stem_acc
 
 :le:*pleistoa/nac
 :no:*pleistoana c_ktos masc ant_acc pers_name
 
 :le:*poludami/das
-:no:*poludamid hs_ou masc doric aeolic pers_name
+:no:*poludamid hs_ou masc stem_acc doric aeolic pers_name
 
 :le:*ptoio/dwros
 :no:*ptoiodwr os_ou masc pers_name
 
 :le:*ptuxi/as
-:no:*ptuxi hs_ou masc pers_name
+:no:*ptuxi hs_ou masc stem_acc pers_name
 
 :le:*pusti/los
 :no:*pustil os_ou masc stem_acc pers_name
 stemacc:*pusti/los
 
 :le:*qhrime/nhs
-:no:*qhrimen hs_ou masc pers_name
+:no:*qhrimen hs_eos masc pers_name
 
 :le:*qouklh=s
-:no:*qou klehs_kleous masc suff_acc suff_acc pers_name
+:no:*qou klehs_kleous masc pers_name
 
-:le:*qrasukle/hs
-:no:*qrasukle hs_ou masc pers_name
+:le:*qrasuklh=s
+:no:*qrasu  klehs_kleous  masc pers_name
 
 :le:*qrasumhli/das
-:no:*qrasumhlid hs_ou masc doric aeolic pers_name
+:no:*qrasumhlid hs_ou masc stem_acc doric aeolic pers_name
 
-#noanalysis:*sargeu\s
 :le:*sargeu/s
 :no:*sarg eus_ews masc suff_acc pers_name
 
@@ -300,7 +266,7 @@ stemacc:*pusti/los
 :no:*tantal os_ou masc pers_name
 
 :le:*teisi/as
-:no:*teisi hs_ou masc pers_name
+:no:*teisi hs_ou masc stem_acc pers_name
 
 :le:*teisi/maxos
 :no:*teisimax os_ou masc pers_name
@@ -314,38 +280,35 @@ stemacc:*pusti/los
 :le:*trw/tilos
 :no:*trwtil os_ou masc pers_name
 
-:le:*xarikle/hs
-:no:*xarikle hs_ou masc pers_name
-
 :le:*zeuci/das
-:no:*zeucid hs_ou masc doric aeolic pers_name
+:no:*zeucid hs_ou masc stem_acc doric aeolic pers_name
 
-:le:Hyblon
+:le:*(/ublwn
 :no:*(ublw n_nos masc
 
-:le:*(/agnwn
+:le:*(agnw/neios
 :aj:*(agnwnei os_h_on
 
 :le:*(arpa/gion
 :no:*(arpagi os_ou neut
 
-:le:*(hrakle/wtis
-:aj:*(hraklewt is_idos_adj
+:le:*(hraklew=tis
+:aj:*(hraklewt is_idos stem_acc
 
 :le:*(uperoxi/dhs
-:no:*(uperoxid hs_ou masc
+:no:*(uperoxid hs_ou masc stem_acc
 
 :le:*)erucilai/+das
-:no:*)erucilai+d hs_ou masc
+:no:*)erucilai+d hs_ou masc stem_acc
 
 :le:*)exetimi/das
-:no:*)exetimid hs_ou masc
+:no:*)exetimid hs_ou masc stem_acc
 
-:le:*brasi/dhs
+:le:*brasi/deios
 :aj:*brasidei os_h_on
 
 :le:*eu)paii/+dhs
-:no:*eu)paii+d hs_ou masc
+:no:*eu)paii+d hs_ou masc stem_acc
 
 :le:*gelea=tis
 :aj:*gelea_t is_idos_adj stem_acc
@@ -370,8 +333,8 @@ stemacc:*pusti/los
 :aj:*kentorip os_h_on
 :aj:*kentori	y_pos masc
 
-:le:*krathsikle/hs
-:no:*krathsi klehs_kleous masc suff_acc
+:le:*krathsiklh=s
+:no:*krathsi klehs_kleous masc
 
 :le:*kro/twn
 :no:*krotw n_nos fem
@@ -428,14 +391,13 @@ stemacc:*pusti/los
 :le:*parrasiko/s
 :aj:*parrasik os_h_on suff_acc
 
-:le:*pellh/nh
+:le:*pellhneu/s
 :no:*pellhn eus_ews masc suff_acc
+:no:*pella_n eus_ews masc suff_acc
 
 :le:*qespiko/s
 :no:*qespik os_h_on suff_acc
 
-:le:*qrasukle/hs
-:no:*qrasu klehs_kleous masc suff_acc
 
 :le:*qri=a
 :wd:*qriw=ze adverb
@@ -458,12 +420,12 @@ stemacc:*pusti/los
 :no:*skeli hs_ou masc stem_acc
 
 :le:*skirfw/ndas
-:no:*skirfwnd hs_ou masc
+:no:*skirfwnd hs_ou masc stem_acc
 
 :le:*spei/raion
 :no:*speirai os_ou neut
 
-:le:*su/kh
+:le:*sukh=
 :no:*suk eh_ehs fem suff_acc
 
 :le:*teixiou=ssa
@@ -476,7 +438,8 @@ stemacc:*pusti/los
 :no:*teutlou_ss a_hs fem stem_acc
 
 :le:*tripodi/skos
-:no:*tripodisk os_ou fem stem_acc
+:no:*tripodisk os_ou masc stem_acc
+:no:*tripodisk h_hs fem stem_acc
 
 :le:*trwgi/los
 :no:*trwgi+l os_ou fem stem_acc

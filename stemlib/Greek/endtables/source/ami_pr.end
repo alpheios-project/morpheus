@@ -14,6 +14,9 @@ a@iterat_act ami_pr imperf ind act
 a@iterat_mp ami_pr imperf ind act
 e@pr_sub_act ami_pr pres subj act
 a_tai ami_pr 3rd sg pres subj mp doric needs_acc
+aimi ami_pr 2nd sg pres ind act aeolic poetic
+ais ami_pr 2nd sg pres ind act aeolic poetic
+ai ami_pr 3rd sg pres ind act aeolic poetic
 a@ihn_opt ami_pr pres act opt needs_acc
 @a1_opt_mid ami_pr pres mp opt 3rd
 @a1_opt_mid ami_pr pres mp opt 2nd
@@ -26,6 +29,7 @@ a@ath_mp_pr ami_pr pres mp ind
 e/-atai ami_pr 3rd pl pres ind mp ionic
 e/-ato ami_pr 3rd pl imperf ind mp ionic
 @pr_sub_mp ami_pr pres subj mp needs_acc
+@pr_sub_mp ami_pr pres subj mp rare
 a@ath_mp_2 ami_pr imperf mp ind
 a-o ami_pr 2nd sg imperf ind mp epic
 a@imhn_opt ami_pr pres mp opt needs_acc

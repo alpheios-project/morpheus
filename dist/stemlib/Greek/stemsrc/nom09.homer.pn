@@ -89,9 +89,6 @@
 :le:*ai)gai/
 :wd:*ai)/gais h_hs fem acc pl geog_name lesbian
 
-:le:*ai)gei/+dhs
-:no:*ai)gei+d	hs_ou masc stem_acc sg pers_name
-
 :le:*ai)gia/leia
 :no:*ai)gialei	a_hs fem sg pers_name
 
@@ -157,7 +154,8 @@
 :no:*ai)shp	os_ou masc sg pers_name
 
 :le:*ai)/swn
-:no:*ai)s	wn_onos masc stem_acc sg pers_name
+:no:*ai)s	wn_onos masc pers_name
+:no:*ai)sw n_nos masc pers_name
 
 :le:*ai)suh/ths
 :no:*ai)suht	hs_ou masc stem_acc sg pers_name
@@ -634,6 +632,8 @@
 
 :le:*au)tono/h
 :no:*au)tono	h_hs fem stem_acc sg pers_name
+:wd:kau)tono/a h_hs fem nom sg pers_name
+#crasis
 
 :le:*au)to/noos
 :no:*au)tono	os_ou masc sg pers_name
@@ -646,10 +646,13 @@
 :no:*)afarh s_tos masc sg pers_name
 
 :le:*)ayeudh/s
-:no:*)ayeud	hs_ou masc suff_acc sg pers_name
+:no:*)ayeud	hs_eos fem suff_acc sg pers_name
 
-:le:*baqukleu/s
-:no:*baqukl	eus_ews masc suff_acc sg pers_name
+:le:*)ayeudh/s2
+:no:*)ayeud     hs_eos masc suff_acc sg pers_name
+
+:le:*baqukle/hs
+:no:*baqu klehs_kleous masc  sg pers_name
 
 :le:*bali/os
 :no:*bali os_ou masc stem_acc sg pers_name
@@ -659,6 +662,7 @@
 
 :le:*bellerofo/nths
 :no:*bellerofont	hs_ou masc stem_acc sg pers_name
+:no:*bellerof wCn_wCntos masc suff_acc
 
 :le:*bh=ssa
 :no:*bhss	a_hs fem stem_acc sg pers_name
@@ -1049,7 +1053,7 @@
 :no:*)efur	os_ou masc pl stem_acc 
 
 :le:*)exekle/hs
-:no:*)exe	klehs_kleous masc suff_acc sg pers_name
+:no:*)exe	klehs_kleous masc sg pers_name
 
 :le:*)/exeklos
 :no:*)exekl	os_ou masc sg pers_name
@@ -1340,6 +1344,7 @@
 
 :le:*)=ifis
 :no:*)i_f	is_idos fem sg pers_name
+:no:*)if	is_idos fem sg late
 
 :le:*)ifiti/dhs
 :no:*)ifitid	hs_ou masc stem_acc sg pers_name
@@ -1564,6 +1569,7 @@
 
 :le:*lukomh/dhs
 :no:*lukomhd	hs_eos masc stem_acc sg pers_name
+:no:*lukomhd    hs_ou masc stem_acc gen sg pers_name late
 
 :le:*lukofo/nths
 :no:*lukofont	hs_ou masc stem_acc sg pers_name
@@ -1763,9 +1769,6 @@
 :le:*ca/nqos
 :no:*canq	os_ou masc stem_acc sg pers_name
 
-:le:*)ogxhsto/n
-:no:*)ogxhst	os_ou neut geog_name suff_acc sg
-
 :le:*)odi/os
 :no:*)odi	os_ou masc stem_acc sg pers_name
 
@@ -1773,7 +1776,7 @@
 :no:*)oqruon	eus_ews masc suff_acc sg pers_name
 
 :le:*)oi+kle/hs
-:no:*)oi+	klehs_kleous masc suff_acc sg pers_name
+:no:*)oi+	klehs_kleous masc  sg pers_name
 
 :le:*)oi+leu/s
 :no:*)oi+l eus_ews masc suff_acc sg pers_name
@@ -1812,7 +1815,7 @@
 :no:*)oresbi	os_ou masc sg pers_name
 
 :le:*)ore/sths
-:no:*)orest	hs_ou masc stem_acc sg pers_name
+:no:*)orest	hs_ou masc stem_acc pers_name
 
 :le:*)orqai=os
 :no:*)orqai_	os_ou masc stem_acc sg pers_name
@@ -1906,9 +1909,10 @@
 
 :le:*peiri/qoos
 :no:*peiriqo	os_ou masc sg pers_name
-
-:le:*pei/roos
-:no:*peiro	os_ou masc sg pers_name
+:no:*peiriq oos_oou masc sg pers_name
+:no:*periqo    os_ou masc sg pers_name
+:no:*periq oos_oou masc sg pers_name
+#soph OC
 
 :le:*pei/sandros
 :no:*peisandr	os_ou masc sg pers_name
@@ -1992,7 +1996,7 @@
 :no:*pitq	eus_ews masc suff_acc sg pers_name
 
 :le:*plagktai/
-:no:*plagkt	hs_ou fem pl suff_acc 
+:no:*plagkt	os_h_on fem pl suff_acc 
 
 :le:*pla/kos
 :no:*plak	os_ou masc stem_acc sg pers_name
@@ -2076,7 +2080,7 @@
 :no:*pontono	os_ou masc sg pers_name
 
 :le:*pouluda/mas
-:no:*pouludam	as_antos masc stem_acc sg
+:no:*pouludam	as_antos masc stem_acc
 
 :le:*proqoh/nwr
 :no:*proqohn	wr_oros masc stem_acc sg pers_name
@@ -2098,9 +2102,6 @@
 
 :le:*protia/wn
 :no:*protia	wn_onos masc stem_acc sg pers_name
-
-:le:*pru/tanis
-:no:*prutan	is_idos fem sg pers_name
 
 :le:*prwreu/s
 :no:*prwr	eus_ews masc suff_acc sg pers_name
@@ -2140,7 +2141,9 @@
 :no:*puras	os_ou masc sg pers_name
 
 :le:*(rada/manqus
-:no:*(radamanq	us_uos masc sg pers_name
+:no:*(radamanq	us_uos masc pers_name
+:no:*(raqamanq  us_uos masc pers_name late
+:no:*(radamanq  os_ou masc pers_name late
 
 :le:*(ri/gmos
 :no:*(rigm	os_ou masc stem_acc sg pers_name
@@ -2176,7 +2179,7 @@
 :no:*sqenela	os_ou masc sg pers_name
 
 :le:*skaiai/
-:no:*skai	hs_ou fem pl suff_acc 
+:no:*skai os_h_on fem pl suff_acc 
 
 :le:*ska/ndeia
 :no:*skandei	a_hs fem sg pers_name
@@ -2306,6 +2309,7 @@
 
 :le:*(uyipu/lh
 :no:*(uyipul	h_hs fem stem_acc sg pers_name
+:no:*(uyipulei    a_hs fem sg pers_name
 
 :le:*fae/qousa
 :no:*faeqous	a_hs fem sg pers_name
@@ -2423,7 +2427,7 @@
 :no:*ximair	a_hs fem sg pers_name
 
 :le:*xlw=ris
-:no:*xlw_r	is_idos fem stem_acc sg pers_name
+:no:*xlwr	is_idos fem stem_acc sg pers_name
 
 :le:*xromi/os
 :no:*xromi	os_ou masc stem_acc sg pers_name

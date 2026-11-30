@@ -7,6 +7,7 @@
 :le:e(sti/a
 :no:e(sti h_hs fem stem_acc
 :no:i(sti h_hs stem_acc fem ionic epic
+:no:e)sti h_hs stem_acc fem ionic poetic
 
 :le:*(esti/a
 :no:*(esti h_hs fem pers_name stem_acc
@@ -17,15 +18,19 @@
 
 :le:*(estia/s
 :no:*(estia s_dos stem_acc   fem
+:no:e(stia s_dos stem_acc   fem
+:no:*(estiak os_h_on suff_acc late
 
 :le:e(sti/asis
 :no:e(stia_s is_ews fem
 
 :le:e(stia/twr
 :no:e(stia_t wr_oros stem_acc   masc
+:no:i(stia_t wr_oros stem_acc   masc ionic
 
 :le:e(stiou=xos
-:aj:e(sti-ou_x os_on stem_acc
+:aj:e(sti-oux os_on stem_acc
+:aj:i(sti-oux os_on stem_acc
 
 :le:e(/stwr
 :no:e(st wr_oros masc
@@ -96,6 +101,8 @@
 :no:e(ta^r os_ou masc epic ionic
 :no:e(tairotat os_h_on irreg_superl
 :no:e)tair os_ou masc aeolic
+:wd:w)=tai=re os_ou masc voc sg
+:wd:w)tai=re os_ou masc voc sg
 
 :le:e(tai/ra
 :no:e(tair h_hs,fem,stem_acc
@@ -161,6 +168,8 @@
 :aj:a(ter os_h_on doric
 :aj:a)ter os_h_on aeolic 
 #:wd:e(te/rh|fi os_h_on dat pl epic fem
+:wd:qw/teron os_h_on nom acc neut sg
+:aj:e)ter os_h_on ionic rare
 
 :le:e(te/rws
 :wd:e(te/rws adverb
@@ -189,7 +198,6 @@
 
 :le:e)/ths
 :no:e)t hs_ou,stem_acc,masc
-@ pl
 
 :le:e)thsi/ai
 :no:e)thsi hs_ou stem_acc masc pl
@@ -216,10 +224,11 @@
 :no:e)tn hs_eos   neut
 
 :le:e(toi=mos
-:aj:e(toi_m os_on stem_acc
-:aj:e(toi_m os_h_on stem_acc
-:aj:e(toi_m os_on attic
-:aj:e(toi_m os_h_on attic
+:aj:e(toim os_on stem_acc
+:aj:e(toim os_h_on stem_acc fem
+:aj:e(toim os_on attic
+:aj:e(toim os_h_on attic fem
+:aj:e)toim os_h_on ionic rare
 
 :le:e(toimo/ths
 :no:e(toimoth s_tos   fem 	ant_acc
@@ -444,6 +453,7 @@
 :aj:*eu)boeik os_h_on	suff_acc
 :aj:*eu)bo is_idos suff_acc fem
 :aj:*eu)boi is_idos suff_acc fem
+:aj:*eu)boi s_dos stem_acc fem
 
 :le:eu)/bolos
 :aj:eu)-bol os_on
@@ -492,15 +502,21 @@
 :aj:eu)-ga_qht os_on doric
 
 :le:eu)/ghrus
-:aj:eu)-ghr us_eia_u
+:aj:eu)-ghr us_u
+:aj:e)u-ghr us_u
 
 :le:eu)glagh/s
 :aj:eu)-gla^g hs_es suff_acc
-:aj:eu)-gla c_kos dat sg
+:aj:e)u-gla^g hs_es suff_acc poetic
+:aj:eu)-gla c_gos dat sg
+:aj:eu)glag os_on
 
 :le:eu)/gluptos
 :aj:eu)-glupt os_on
 :aj:eu)-gluf hs_es suff_acc
+:aj:e)u-glupt os_on
+:aj:e)u-glufan os_on
+:aj:eu)-gluf os_on late
 
 :le:eu)glwssi/a
 :no:eu)-glwssi h_hs fem	stem_acc
@@ -508,6 +524,7 @@
 
 :le:eu)/glwssos
 :aj:eu)-glwss os_on
+:aj:e)u-glwss os_on
 :aj:eu)-glwtt os_on attic
 
 :le:eu)=gma
@@ -516,6 +533,9 @@
 :le:eu)/gnamptos
 :aj:eu)-gnampt os_on
 :aj:e)u-gnampt os_on epic
+:aj:eu)-gnapt os_on
+:aj:e)u-gnapt os_on epic
+:aj:e)u-gnampt os_h_on epic late
 
 :le:eu)gnwmosu/nh
 :no:eu)-gnwmosun h_hs stem_acc fem
@@ -568,6 +588,9 @@
 
 :le:eu)da/panos
 :aj:eu)-dapa^n os_on
+
+:le:eu)dapa/nhtos
+:aj:eu)dapanht os_on
 
 :le:eu)dei/elos
 :aj:eu)-deiel os_on
@@ -731,6 +754,7 @@
 :le:eu)ergo/s
 :aj:eu)-erg os_on suff_acc
 :aj:e)u-erg os_on suff_acc
+:aj:eu)-erg os_on
 
 :le:eu)erkh/s
 :aj:eu)-erk hs_es suff_acc
@@ -995,7 +1019,7 @@
 :le:eu)/qursos
 :aj:eu)-qurs os_on
 
-:le:eu)qu/s1
+:le:eu)qu/s
 :aj:eu)q us_eia_u suff_acc
 :aj:i)q us_eia_u suff_acc
 :aj:eu)quter os_h_on irreg_comp
@@ -1003,6 +1027,7 @@
 :le:eu)qu/s2
 :wd:eu)qu/s adverb
 :wd:eu)qu/ adverb
+:wd:eu)=qus adverb aeolic
 
 :le:eu)qu/sanos
 :aj:eu)^-qusa^n os_on
@@ -1084,6 +1109,9 @@
 :le:eu)ke/raos
 :aj:eu)-kera os_on
 :aj:eu)-ker ws_wn attic
+:aj:h)u-ker ws_wn poetic
+:aj:h)u-ker os_on poetic
+:aj:h)u-kerw s_tos late
 
 :le:eu)khlh/teira
 :no:eu)-khlhteir a_hs fem
@@ -1565,7 +1593,7 @@
 :aj:eu)-noustat os_h_on irreg_superl
 
 :le:eu)nou=xos
-:no:eu)n-ou_x os_ou stem_acc masc
+:no:eu)n-oux os_ou stem_acc masc
 :aj:eu)noux os_on stem_acc
 
 :le:eu)nw/mas
@@ -1989,6 +2017,7 @@
 
 :le:eu(/rhma
 :no:eu(rh ma_matos neut
+:no:eu)rh ma_matos neut ionic rare
 
 :le:eu(rhsieph/s
 :aj:eu(rhsi-ep hs_es suff_acc
@@ -2036,6 +2065,7 @@
 
 :le:*eu)=ros
 :no:*eu)_r os_ou masc
+:no:eu)_r os_ou masc
 
 :le:eu)=ros
 :no:eu)r hs_eos neut
@@ -2708,14 +2738,18 @@
 :le:eu)/xroos
 :no:eu)-xr oos_oon
 :aj:eu)-xroi os_on  ionic
+:aj:e)u-xr oos_oon poetic
+:no:eu)xro s_os ant_acc masc fem neut
 :aj:e)u-xrowter os_h_on irreg_comp
 :aj:eu)-xrowter os_h_on irreg_comp
+:aj:eu)-xrouster os_h_on irreg_comp
+:aj:eu)xroustat os_h_on irreg_superl
 
 :le:eu)/xrusos
 :aj:eu)-xru_s os_on
 
 :le:eu)/xrws
-:aj:eu)-xr ws_wn
+:aj:eu)-xr ws_wn_long nom acc
 
 :le:eu)xwlh/
 :no:eu)xwl h_hs suff_acc fem
@@ -2992,7 +3026,7 @@
 :aj:e)xe-ston os_on
 
 :le:e)xe/ths
-:no:e)xet hs_ou stem_acc   masc
+:no:e)xet as_a stem_acc doric
 
 :le:e)xe/tlh
 :no:e)xetl h_hs stem_acc fem
@@ -3008,9 +3042,6 @@
 
 :le:e)xqarte/os
 :aj:e)xqart verb_adj2 suff_acc
-
-:le:e)xqe/s
-:wd:e)xqe/s	adverb
 
 :le:e)xqesino/s
 :aj:e)xqesi^n os_h_on suff_acc
@@ -3212,10 +3243,10 @@
 :no:zeugl a_hs poetic
 
 :le:zeu=gma
-:no:zeu_g ma_matos neut
+:no:zeug ma_matos neut
 
 :le:zeu=gos
-:no:zeu_g hs_eos   neut
+:no:zeug hs_eos   neut
 
 :le:zeugotro/fos
 :aj:zeugo-trof os_on stem_acc
@@ -3224,7 +3255,7 @@
 :aj:zeukthri os_h_on
 
 :le:zeu=cis
-:no:zeu_c is_ews fem
+:no:zeuc is_ews fem
 
 :le:*zefuri/h
 :no:zefu^ri h_hs,fem,stem_acc
@@ -3412,8 +3443,8 @@
 :le:zw/nh
 :no:zwn h_hs fem
 
-:le:zw|oglu/fos
-:no:zw|o-glu^f os_ou stem_acc masc
+:le:zwoglu/fos
+:no:zwo-glu^f os_ou stem_acc masc
 
 :le:zwogo/nos
 :aj:zwo-gon os_on stem_acc
@@ -3421,6 +3452,7 @@
 
 :le:zwogra/fos
 :aj:zwo-graf os_on stem_acc
+:aj:zw|o-graf os_on stem_acc late
 
 :le:zw|o/morfos
 :aj:zw|o-morf os_on
@@ -3483,7 +3515,7 @@
 :le:zw/futos
 :aj:zw-fu^t os_on
 
-:le:h)/1
+:le:h)/
 :wd:h)/ conj
 :wd:h)e/ conj epic
 :wd:h)=e conj epic
@@ -3588,6 +3620,7 @@
 :le:h(donh/
 :no:h(don h_hs,fem,suff_acc
 :no:a_(don h_hs,fem,suff_acc doric
+:no:h)don h_hs,fem,suff_acc ionic rare
 
 :le:h)=dos
 :no:h)_d hs_eos   neut
@@ -3673,13 +3706,16 @@
 :aj:h(d us_u suff_acc no_comp
 :aj:a(_d us_eia_u,suff_acc,doric,no_comp
 @ end:ea fem sg
+:aj:h)d us_eia_u,suff_acc,no_comp ionic rare
 :aj:vad us_eia_u suff_acc aeolic
 :aj:a)_d us_eia_u  aeolic
 :wd:a(_de/a irreg_adj3 acc sg doric masc fem
 :wd:h(de/a irreg_adj3 acc sg ionic masc fem
 :aj:h(di_ wn_on_comp
+:aj:h)di_ wn_on_comp ionic rare
 :aj:a)di_ wn_on_comp aeolic
 :aj:h(dist os_h_on irreg_superl
+:aj:h)dist os_h_on irreg_superl ionic rare
 :aj:h(duter os_h_on irreg_comp late
 :aj:h(dutat os_h_on irreg_superl late
 :aj:a_(di_ wn_on_comp doric
@@ -3710,8 +3746,8 @@
 :le:h(du/xroos
 :no:h(du-xr oos_oon stem_acc
 
-:le:h)e/1
-:wd:h)e/ conj poetic
+:le:h)e/2
+:wd:h)e/ exclam
 
 :le:h)e/rios
 :aj:h)eri os_h_on
@@ -3860,6 +3896,8 @@
 
 :le:h(li/kos
 :aj:h(li^k os_h_on stem_acc
+:aj:a(li^k os_h_on stem_acc
+:wd:h(likhndh/pote relative fem acc sg
 
 :le:h(=lic
 :no:h(li c_kos masc fem
@@ -3874,6 +3912,7 @@
 
 :le:h(lio/kaustos
 :aj:h(lio-kaust os_on
+:aj:a(_lio-kaust os_on
 
 :le:h(liomanh/s
 :aj:h(lio-ma^n hs_es suff_acc
@@ -3884,6 +3923,7 @@
 :no:a_)eli os_ou masc doric aeolic
 :no:h)eli os_ou masc epic
 :no:a_)li os_ou masc aeolic
+:no:h)li os_ou masc ionic rare
 
 :le:h(liosterh/s
 :aj:h(lio-ster hs_es suff_acc
@@ -3948,6 +3988,7 @@
 @ ionic
 :no:a(_mer h_hs,stem_acc,fem,doric
 :no:a)_mer h_hs fem aeolic
+:no:h)mer h_hs fem poetic late
 
 :le:h(merh/sios
 :aj:h(merhsi os_h_on
@@ -4147,6 +4188,8 @@
 :le:h(mi/seia
 :no:h(misei a_hs fem
 :no:h(mise os_ou neut
+:no:a(misei a_hs fem
+:no:a(mise os_ou neut
 
 :le:h(mi/spastos
 :aj:h(mi-spast os_on
@@ -4172,6 +4215,8 @@
 @ end:eas ionic fem acc pl
 @ end:ea| ionic fem dat sg
 :wd:h(mi/sews masc neut gen sg us_eia_u
+:aj:ai)mis us_eia_u aeolic
+:aj:a(mis us_eia_u doric
 
 :le:h(mita/lanton
 :no:h(mi-talant os_ou neut
@@ -4305,6 +4350,7 @@
 
 :le:h(=par
 :no:h(p ar_atos neut
+:no:h)p ar_atos neut aeolic
 
 :le:h)pedano/s
 :aj:h)peda^n os_h_on suff_acc
@@ -4386,7 +4432,8 @@
 :aj:*(hrai_ os_h_on stem_acc
 
 :le:*(hraklh=s
-:no:*(hra klehs_kleous masc suff_acc
+:no:*(hra klehs_kleous masc
+:wd:kh)raklh=s klehs_kleous masc nom sg ionic 
 
 :le:*(hraklh=s
 :wd:*(hrakle/hn irreg_decl3 acc sg masc
@@ -4420,6 +4467,8 @@
 
 :le:*(hrakli/skos
 :no:*(hraklisk os_ou stem_acc masc diminutive
+:no:*(hraklei+sk os_ou masc stem_acc diminutive
+:no:*(hrakleisk os_ou masc stem_acc diminutive
 
 :le:h)re/ma
 :wd:h)re/ma^	adverb
@@ -4513,6 +4562,7 @@
 :aj:h(ss wn_on_comp
 :aj:h(tt wn_on_comp attic
 :aj:e(ss wn_on_comp ionic
+:aj:h)ss wn_on_comp ionic rare
 
 :le:h(/suxa
 :wd:h(/su^xa adverb
@@ -4524,6 +4574,7 @@
 :le:h(suxh=|
 :wd:h(su^xh=|	adverb
 :wd:h(su^xh=   adverb
+:wd:h)su^xh=   adverb ionic
 :wd:a_(suxa=	adverb doric
 :wd:a_(suxa=|    adverb doric
 :wd:h_(suxa=|    adverb doric
@@ -4780,6 +4831,7 @@
 
 :le:qama/
 :wd:qa^ma/	adverb
+:wd:qa/^ma      adverb aeolic
 
 :le:qama/kis
 :wd:qa^ma/^ki^s	adverb
@@ -4794,6 +4846,9 @@
 :aj:qa^mei os_h_on,pl,suff_acc,fem
 @ fem nom
 @  fem acc
+:wd:qame/ws adverb
+:no:qameioter os_h_on irreg_comp
+:no:qamunter os_h_on irreg_comp
 
 :le:qamino/s
 :aj:qa^mi^n os_h_on suff_acc
@@ -4801,8 +4856,12 @@
 :le:qa/mnos
 :no:qamn os_ou masc
 
+:le:qamni/on
+:no:qamni os_ou neut stem_acc
+
 :le:qana/simos
 :aj:qa^n^asi^m os_on
+:aj:qa^n^asi^m os_h_on ionic
 
 :le:qanathfo/ros
 :aj:qa^na^th-for os_on stem_acc
@@ -4857,7 +4916,7 @@
 :aj:*qa^si os_h_on
 
 :le:qau=ma
-:no:qau_ ma_matos neut
+:no:qau ma_matos neut
 :no:qwu+ ma_matos neut ionic
 :no:qw ma_matos neut ionic
 
@@ -5234,6 +5293,8 @@
 :no:si os_ou suff_acc masc fem laconian boeotian
 :wd:qeo/fin os_ou masc  fem epic gen dat pl
 :no:qe os_ou masc fem aeolic
+:wd:qeu/s os_ou masc fem nom sg doric
+:wd:qeu=n os_ou masc fem acc sg doric
 
 :le:qeo/sdotos
 :aj:qeos-dot os_on
@@ -5895,6 +5956,7 @@
 
 :le:qoo/s
 :aj:qo os_h_on suff_acc
+:aj:qo os_h_on aeolic
 
 :le:qorh/
 :no:qor h_hs suff_acc fem
@@ -5924,10 +5986,10 @@
 :aj:qouri os_h_on
 
 :le:qou=ris
-:no:qou_r is_idos  	fem
+:no:qour is_idos  	fem
 
 :le:qou=ros
-:no:qou_r os_ou masc
+:no:qour os_ou masc
 
 :le:*qo/wsa
 :no:*qows a_hs fem
@@ -6038,7 +6100,7 @@
 
 :le:qrau=sma
 :no:qraus ma_matos neut
-:no:qrau_ ma_matos neut
+:no:qrau ma_matos neut
 
 :le:qre/mma
 :no:qrem ma_matos neut
@@ -6433,6 +6495,7 @@
 :le:qu/rsos
 :no:qurs os_ou masc
 :no:qurs os_ou neut pl
+:no:qurs os_ou masc suff_acc late
 
 :le:qursofo/ros
 :aj:qurso-for os_on stem_acc
@@ -6649,8 +6712,9 @@
 
 :le:*)iasw/
 :no:*)i_as w_oos,suff_acc,fem
-@ end:oos
-@ end:oi voc sg
+:no:*)ihs w_oos suff_acc fem ionic
+:wd:ki)hsw/ w_oos suff_acc fem nom acc sg ionic
+#crasiswcaps
 
 :le:i)a/tos
 :aj:i)at os_h_on stem_acc
@@ -6929,6 +6993,7 @@
 :aj:i(er os_on suff_acc
 :aj:i(r os_h_on suff_acc  ionic poetic epic
 :aj:i)_r os_h_on aeolic
+:aj:i)_r os_h_on ionic rare suff_acc
 :aj:i)ar os_h_on aeolic
 :aj:i)er os_h_on poetic
 
@@ -7034,10 +7099,13 @@
 :le:i)qupti/wn
 :no:i)qu-ptiw n_nos   masc  fem
 
-:le:i)qu/s1
+:le:i)qu/s
 :aj:i)q us_eia_u,suff_acc
 @ end:ea
 :aj:i)quter os_h_on irreg_comp
+:aj:i)qunter os_h_on irreg_comp
+:aj:i)qutat os_h_on irreg_superl
+:aj:i)quntat os_h_on irreg_superl
 :wd:i)qu/s adverb
 :wd:i)qu/ adverb
 
@@ -7055,6 +7123,8 @@
 
 :le:i(kano/s
 :aj:i(^ka^n os_h_on suff_acc
+:aj:i)^ka^n os_h_on aeolic
+:aj:i)^ka^n os_h_on suff_acc ionic rare 
 
 :le:i(kano/ths
 :no:i(ka^noth s_tos   fem 	ant_acc
@@ -7135,9 +7205,11 @@
 @ dual end:w
 @ nom pl end:w|
 :aj:i(le os_on ionic
+:aj:i)le ws_wn ionic rare
 
 :le:i(laro/s
 :aj:i(^la^r os_h_on suff_acc
+:aj:i)^la^r os_h_on suff_acc ionic
 
 :le:i(laro/ths
 :no:i(la^roth s_tos   fem 	ant_acc
@@ -7204,6 +7276,7 @@
 :no:i(m heis_hessa masc contr doric suff_acc late
 #:wd:i(ma=nta as_antos masc acc sg
 #:wd:i(ma=ntos as_antos masc gen sg
+:no:i)^_m as_antos,masc,suff_acc ionic rare
 
 :le:i(ma/sqlh
 :no:i(^masql h_hs stem_acc fem
@@ -8037,6 +8110,7 @@
 
 :le:i)/ugc
 :no:i)ug c_gos fem
+:no:i)_ug c_gos fem epic poetic
 
 :le:i)ukth/s
 :no:i)_ukt hs_ou suff_acc    masc
@@ -8418,6 +8492,7 @@
 
 :le:kaino/s
 :no:kain os_h_on suff_acc
+:no:kain os_h_on stem_acc
 
 :le:kaino/tafos
 :aj:kaino-ta^f os_on
@@ -8857,7 +8932,7 @@
 :no:kalasi_r is_ews fem
 
 :le:kalau=roy
-:no:ka^lau_ro y_pos ant_acc fem
+:no:ka^lauro y_pos ant_acc fem
 
 :le:kalh/meros
 :aj:ka^l-hmer os_on
@@ -8868,6 +8943,7 @@
 :le:kalia/
 :no:ka^li h_hs,fem,suff_acc
 @ ionic
+:no:ka^li h_hs,fem,aeolic
 
 :le:kalia/s
 :no:kalia s_dos stem_acc    fem
@@ -9276,6 +9352,7 @@
 
 :le:ka/nqaros
 :no:kanqa^r os_ou masc
+:wd:kanqa/ros os_ou masc acc pl doric
 
 :le:kanqh/lia
 :no:kanqhli os_ou neut   pl
@@ -9833,6 +9910,8 @@
 
 :le:kataklei/s
 :no:kata-klei s_dos stem_acc  fem
+:no:kata-klei s_dos fem
+:no:kataklhi_+ s_dos fem stem_acc
 
 :le:kataklinh/s
 :aj:katakli^n hs_es suff_acc
@@ -10020,6 +10099,8 @@
 
 :le:kataplasto/s
 :aj:kataplast os_on suff_acc
+:aj:kataplast os_on
+#accent varies
 
 :le:kataplastu/s
 :no:kataplast us_uos suff_acc fem
@@ -10027,6 +10108,7 @@
 :le:kata/pleos
 :aj:kata-ple os_on
 :aj:kata-ple ws_wn
+:aj:kata-ple os_h_on fem
 
 :le:kataplh/c
 :no:kata-plh c_gos stem_acc masc fem
@@ -10035,7 +10117,7 @@
 :no:kataplhc is_ews fem
 
 :le:kata/ploos
-:no:kata-pl oos_oou masc
+:no:kata-pl oos_oou masc stem_acc
 
 :le:kata/plusis
 :no:kataplu^s is_ews fem
@@ -10083,6 +10165,7 @@
 
 :le:kata/ratos
 :aj:katara_t os_on
+:aj:kathrht os_on ionic
 
 :le:ka/targma
 :no:katarg ma_matos neut
@@ -10187,6 +10270,8 @@
 
 :le:kata/sthma
 :no:katasth ma_matos neut
+:no:kataste ma_matos neut late
+:no:katastem ma_matos neut late
 
 :le:katasthmatiko/s
 :aj:katasthmatik os_h_on suff_acc
@@ -10451,6 +10536,7 @@
 
 :le:ka/twqen
 :wd:ka/twqen adverb
+:wd:ka/twqe adverb
 
 :le:katwka/ra
 :wd:k^a^tw-ka/ra	adverb
@@ -10494,19 +10580,19 @@
 :no:kaul os_ou suff_acc    masc
 
 :le:kau=ma
-:no:kau_ ma_matos neut
+:no:kau ma_matos neut
 
 :le:kauna/khs
-:no:ka^unak hs_ou stem_acc    masc
+:no:kauna^k hs_ou stem_acc    masc
 
 :le:kau/simos
 :aj:kausi^m os_on
 
 :le:kau=sis
-:no:kau_s is_ews fem
+:no:kaus is_ews fem
 
 :le:kau=sos
-:no:kau_s os_ou masc
+:no:kaus os_ou masc
 
 :le:kau/steira
 :no:kausteir a_hs fem
@@ -10886,7 +10972,7 @@
 :aj:kera os_h_on suff_acc
 
 :le:keraou=xos
-:aj:kera-ou_x os_on stem_acc
+:aj:kera-oux os_on stem_acc
 
 :le:kera/sths
 :no:kerast hs_ou,stem_acc,masc
@@ -10979,8 +11065,8 @@
 :no:kerk os_ou fem
 
 :le:ke/rkouros
-:no:kerkou_r os_ou masc
-:no:kerkou_r os_ou stem_acc masc
+:no:kerkour os_ou masc
+:no:kerkour os_ou stem_acc masc
 
 :le:*ke/rkura
 :no:*kerku_r a_hs fem
@@ -11027,7 +11113,7 @@
 :no:keroux is_idos suff_acc fem
 
 :le:kerou=xos
-:aj:ker-ou_x os_on stem_acc
+:aj:ker-oux os_on stem_acc
 
 :le:kerofo/ros
 :aj:kero-for os_on stem_acc
@@ -11060,7 +11146,7 @@
 :no:keuqmw n_nos stem_acc    masc
 
 :le:keu=qos
-:no:keu_q hs_eos    neut
+:no:keuq hs_eos    neut
 
 :le:kefala/dion
 :no:kefaladi os_ou neut   diminutive
@@ -11635,7 +11721,7 @@
 :no:klauqmu^rism os_ou suff_acc    masc
 
 :le:klau=ma
-:no:klau_ ma_matos neut
+:no:klau ma_matos neut
 
 :le:klausi/gelws
 :no:klausi^-gel ws_w masc
@@ -11785,7 +11871,7 @@
 :aj:klhrouxik os_h_on suff_acc
 
 :le:klhrou=xos
-:no:klhr-ou_x os_ou stem_acc masc
+:no:klhr-oux os_ou stem_acc masc
 
 :le:klhrwto/s
 :aj:klhrwt os_h_on suff_acc
@@ -12029,6 +12115,7 @@
 
 :le:knh/mh
 :no:knhm h_hs fem
+:no:kna_m h_hs doric
 
 :le:knhmidofo/ros
 :aj:knhmi_do-for os_on stem_acc
@@ -12036,9 +12123,11 @@
 :le:knhmi/s
 :no:knhm is_iCdos fem  	suff_acc
 :no:kna_m is_idos fem  aeolic
+:no:kna_m is_idos fem  doric suff_acc
 
 :le:knhmo/s
 :no:knhm os_ou suff_acc    masc
+:no:kna_m os_ou suff_acc    masc doric
 
 :le:knhsi/xrusos
 :aj:knhsi-xru_s os_on

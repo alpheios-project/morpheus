@@ -22,6 +22,7 @@
 :wd:a)/nhr irreg_decl3 masc nom sg aeolic
 :wd:a)/ner irreg_decl3 masc voc sg
 :wd:a)ne/ros irreg_decl3 masc gen sg
+:wd:a)/neros irreg_decl3 masc gen sg aeolic
 :wd:a)ne/ri irreg_decl3 masc dat sg
 :wd:a)ne/ra irreg_decl3 masc acc sg
 :wd:a)=ner irreg_decl3 masc voc sg
@@ -56,6 +57,7 @@
 :wd:a)/rnoii+n   irreg_decl3 masc/fem gen/dat dual epic
 :wd:a)/rnes   irreg_decl3 masc/fem nom/voc pl
 :wd:a)rnw=n   irreg_decl3 masc/fem gen pl
+:wd:a)/rnwn   irreg_decl3 masc/fem gen pl aeolic
 :wd:a)/rnasin   irreg_decl3 masc/fem dat pl nu_movable
 :wd:a)/rnasi   irreg_decl3 masc/fem dat pl
 :wd:a)/rnessin   irreg_decl3 masc/fem dat pl epic nu_movable
@@ -63,10 +65,11 @@
 :wd:a)/rnas   irreg_decl3 masc/fem acc pl
 
 :le:bou=s
-:wd:bou=n irreg_decl3 irreg_decl3 acc sg masc fem
-:wd:bw=n irreg_decl3 irreg_decl3 acc sg masc fem epic
-:wd:bou=s irreg_decl3 irreg_decl3 nom voc sg masc fem 
-:wd:bou=s irreg_decl3 irreg_decl3 nom voc pl masc fem 
+:wd:bou=s irreg_decl3 nom voc sg masc fem
+:wd:bou=n irreg_decl3  acc sg masc fem
+:wd:bw=n irreg_decl3  acc sg masc fem epic
+:wd:bw=s irreg_decl3  nom  sg masc fem 
+:wd:bou=s irreg_decl3 nom voc pl masc fem 
 :wd:bw=n irreg_decl3 irreg_decl3 gen pl masc fem epic
 :wd:bousi/ irreg_decl3 irreg_decl3 dat pl masc fem 
 :wd:bou=s irreg_decl3 irreg_decl3 acc pl masc fem attic
@@ -117,6 +120,7 @@
 :wd:gou/nwn   irreg_decl3 neut gen pl epic ionic contr
 :wd:go/nasin   irreg_decl3 neut dat pl nu_movable
 :wd:go/nasi   irreg_decl3 neut dat pl
+:wd:go/nnois  irreg_decl3 neut dat pl aeolic
 :wd:gona/tesin   irreg_decl3 neut dat pl nu_movable poetic
 :wd:gona/tesi   irreg_decl3 neut dat pl poetic
 :wd:go/nassin   irreg_decl3 neut dat pl epic nu_movable
@@ -151,6 +155,7 @@
 :wd:grhu=s irreg_decl3 fem epic nom sg
 :wd:grh=us irreg_decl3 fem epic nom sg
 :wd:grhu+/s irreg_decl3 fem epic nom sg
+:wd:grhu+/n irreg_decl3 fem epic ionic acc sg
 :wd:grhi+/ irreg_decl3 fem epic dat sg
 :wd:grhu= irreg_decl3 fem epic voc sg
 :wd:grhu+/ irreg_decl3 fem epic voc sg
@@ -183,17 +188,19 @@
 :wd:gunaikw=n   irreg_decl3 fem gen pl
 :wd:gunai/kwn   irreg_decl3 fem gen pl aeolic
 :wd:gunaici/n   irreg_decl3 fem dat pl nu_movable
+:wd:gu/naicin   irreg_decl3 fem dat pl nu_movable aeolic
 :wd:gunaici/   irreg_decl3 fem dat pl
 :wd:gunai/kesin   irreg_decl3 fem dat pl nu_movable poetic
 :wd:gunai/kesi   irreg_decl3 fem dat pl poetic
-:wd:gunaici/n   irreg_decl3 fem dat pl epic nu_movable
-:wd:gunaici/   irreg_decl3 fem dat pl epic
+:wd:gunaici/n   irreg_decl3 fem dat pl  nu_movable
 :wd:gunai/kessin   irreg_decl3 fem dat pl epic aeolic nu_movable
 :wd:gunai/kessi   irreg_decl3 fem dat pl epic aeolic
 :wd:gunai=kas   irreg_decl3 fem acc pl
 :wd:gunai/kan   irreg_decl3 fem acc sg late
 :wd:gunai=kan irreg_decl3 fem acc sg late
 :wd:gunai/ka   irreg_decl3 fem nom  sg late
+:wd:gunai=ci   irreg_decl3 fem dat pl late
+:wd:gunai=cin   irreg_decl3 fem dat pl late nu_movable
 
 :le:dei=na
 :wd:dei=na pron3 masc fem neut nom sg
@@ -268,6 +275,8 @@
 :wd:dou/resi   irreg_decl3 neut dat pl epic poetic
 :wd:dora/tessin   irreg_decl3 neut dat pl epic aeolic nu_movable
 :wd:dora/tessi   irreg_decl3 neut dat pl epic aeolic
+:wd:dou/reos irreg_decl3 neut gen sg late
+:wd:dou/rea  irreg_decl3 neut nom acc voc pl late
 
 :le:dru=s
 :wd:dru=s irreg_decl3 fem nom voc sg
@@ -306,6 +315,7 @@
 :aj:i) irreg_decl3 epic sg os_h_on neut dat sg suff_acc *il. epic
 :wd:e(no/s   irreg_decl3 masc/neut gen sg
 :wd:e(ni/   irreg_decl3 masc/neut dat sg
+:wd:e)/ni   irreg_decl3 masc/neut dat sg aeolic
 :wd:e(/na   irreg_decl3 masc acc sg
 :wd:mi/a| irreg_decl3 sg os_h_on dat fem late
 :wd:mi/as irreg_decl3 sg os_h_on gen fem late
@@ -316,9 +326,7 @@
 :le:e)gw/
 :wd:e)gw/ pron1  1st sg masc fem nom voc   
 :wd:e)gw/n pron1  1st sg masc fem nom voc    epic
-:wd:i(w/nga pron1  1st sg masc fem nom  boeotian
 :wd:i(w/nei pron1  1st sg masc fem nom  boeotian
-:wd:e)/gwge pron1  1st sg masc fem nom voc 
 :wd:e)mou= pron1 1st sg masc fem gen 
 :wd:e)meu= pron1 1st sg masc fem gen  epic ionic
 :wd:mou pron1 1st sg masc fem gen enclitic
@@ -332,10 +340,8 @@
 :wd:e)/moi pron1 1st sg masc fem dat aeolic
 :wd:moi pron1 1st sg masc fem dat enclitic
 :wd:e)mi/n pron1 1st sg masc fem dat doric
-:wd:e)/moige pron1 1st sg masc fem dat 
 :wd:e)me/ pron1 1st sg masc fem acc
 :wd:e)/me pron1 1st sg masc fem acc aeolic
-:wd:e)/mege pron1 1st sg masc fem acc
 :wd:me pron1 1st sg masc fem acc enclitic
 :wd:nw/ pron1 dual masc fem nom voc acc
 :wd:nw=e pron1 dual masc fem nom voc acc boeotian
@@ -350,12 +356,15 @@
 :wd:a)me/s pron1 1st pl masc fem nom doric
 :wd:h(mw=n pron1 1st pl masc fem gen
 :wd:h(me/wn pron1 1st pl masc fem gen epic ionic
+:wd:h)me/wn pron1 1st pl masc fem gen ionic rare
 :wd:a)mme/wn pron1 1st pl masc fem gen aeolic
 :wd:h(mei/wn pron1 1st pl masc fem gen epic
 :wd:a(mw=n pron1 1st pl masc fem gen doric
 :wd:h(mi=n pron1 1st pl masc fem dat
 :wd:h(=min pron1 1st pl masc fem dat attic poetic
 :wd:h(=min pron1 1st pl masc fem dat epic
+:wd:h)mi=n pron1 1st pl masc fem dat ionic rare
+:wd:h)=min pron1 1st pl masc fem dat ionic rare
 :wd:h(/min pron1 1st pl masc fem dat epic
 :wd:h(mi/n pron1 1st pl masc fem dat attic poetic 
 :wd:a)/mmin pron1 1st pl masc fem dat aeolic  epic
@@ -367,23 +376,25 @@
 :wd:h(ma=s pron1 1st pl masc fem acc
 :wd:h(=mas pron1 1st pl masc fem acc epic
 :wd:h(me/as pron1 1st pl masc fem acc epic ionic
+:wd:h)me/as pron1 1st pl masc fem acc ionic rare
 :wd:a)/mme pron1 1st pl masc fem acc aeolic
 :wd:a(me/ pron1 1st pl masc fem acc doric
 :wd:a)/mes pron1 1st pl masc fem nom doric late
 
 :le:e)mautou=
-:wd:e)mautou=   pron1 masc/neut gen sg
-:wd:e)mewutou=   pron1 masc/neut gen sg ionic
-:wd:e)mwutou=   pron1 masc/neut gen 1st sg ionic suff_acc
-:wd:e)mautw=   pron1 masc/neut gen sg doric aeolic
-:wd:e)mautoi=o   pron1 masc/neut gen sg epic
+:wd:e)mautou=   pron1 masc gen sg
+:wd:e)mewutou=   pron1 masc  gen sg ionic
+:wd:e)mwutou=   pron1 masc gen 1st sg ionic suff_acc
+:wd:e)mautw=   pron1 masc gen sg doric aeolic
+:wd:e)mautoi=o   pron1 masc gen sg epic
 :wd:e)mauth=s   pron1 fem gen sg attic epic ionic
 :wd:e)mewuth=s   pron1 fem gen sg ionic
 :wd:e)mwuth=s   pron1 fem gen 1st sg ionic suff_acc
 :wd:e)mauta=s   pron1 fem gen sg doric aeolic
-:wd:e)mautw=|   pron1 masc/neut dat sg
-:wd:e)mewutw=|   pron1 masc/neut dat sg ionic
-:wd:e)mwutw=|   pron1 masc/neut dat 1st sg ionic suff_acc
+:wd:e)mautw=|   pron1 masc dat sg
+:wd:e)mau/tw|   pron1 masc dat sg aeolic
+:wd:e)mewutw=|   pron1 masc dat sg ionic
+:wd:e)mwutw=|   pron1 masc  dat 1st sg ionic suff_acc
 :wd:e)mauth=|   pron1 fem dat sg attic epic ionic
 :wd:e)mewuth=|   pron1 fem dat sg ionic
 :wd:e)mwuth=|   pron1 fem dat 1st sg ionic suff_acc
@@ -395,34 +406,17 @@
 :wd:e)mewuth/n   pron1 fem acc sg ionic
 :wd:e)mwuth/n   pron1 fem acc 1st sg ionic suff_acc
 :wd:e)mauta_/n   pron1 fem acc sg doric aeolic
-:wd:e)mauto/n   pron1 neut acc sg
-:wd:e)mewuto/n   pron1 neut acc sg ionic
-:wd:e)mwuto/n   pron1 neut acc 1st sg ionic suff_acc
-:wd:e)mautoi=n   pron1 masc/neut gen/dat dual
-:wd:e)mautoi=i+n   pron1 masc/neut gen/dat dual epic
+:wd:e)mautoi=n   pron1 masc gen/dat dual
+:wd:e)mautoi=i+n   pron1 masc gen/dat dual epic
 :wd:e)mautai=n   pron1 fem gen/dat dual
-:wd:e)mautw/   pron1 masc/neut acc dual
+:wd:e)mautw/   pron1 masc acc dual
 :wd:e)mauta_/   pron1 fem acc dual
-:wd:e)mautw=n   pron1 masc/neut gen pl
+:wd:e)mautw=n   pron1 masc gen pl
 :wd:e)mauta=n   pron1 masc/fem gen pl doric
 :wd:e)maute/wn   pron1 masc/fem gen pl epic ionic
-:wd:e)mauta_/wn   pron1 masc/fem gen pl epic aeolic
-:wd:e)mautw=n   pron1 fem gen pl
-:wd:e)mautoi=s   pron1 masc/neut dat pl
 :wd:e)mauto/fi   pron1 masc/neut dat pl epic
-:wd:e)mautoi=sin   pron1 masc/neut dat pl epic ionic aeolic nu_movable
-:wd:e)mautoi=si   pron1 masc/neut dat pl epic ionic aeolic
-:wd:e)mautai=s   pron1 fem dat pl
-:wd:e)mauth=|s   pron1 fem dat pl epic
-:wd:e)mauth=fi   pron1 fem dat pl epic
-:wd:e)mauth=|sin   pron1 fem dat pl epic ionic nu_movable
-:wd:e)mauth=|si   pron1 fem dat pl epic ionic
-:wd:e)mautai=sin   pron1 fem dat pl epic ionic aeolic nu_movable poetic
-:wd:e)mautai=si   pron1 fem dat pl epic ionic aeolic poetic
 :wd:e)mautou/s   pron1 masc acc pl
 :wd:e)mautw/s   pron1 masc acc pl doric
-:wd:e)mauta_/s   pron1 fem acc pl
-:wd:e)mauta/   pron1 neut acc pl
 
 :le:*zeu/s
 :wd:*zeu/s irreg_decl3 masc sg pers_name nom
@@ -642,6 +636,7 @@
 :wd:neo/s irreg_decl3 fem ionic epic gen sg
 :wd:nhi/+ irreg_decl3 fem ionic epic dat sg
 :wd:ne/a irreg_decl3 fem ionic epic acc sg
+:wd:nhu=n irreg_decl3 fem ionic epic acc sg late
 :wd:ne/es irreg_decl3 fem ionic epic nom pl
 :wd:new=n irreg_decl3 fem ionic epic gen pl
 :wd:ne/as irreg_decl3 fem ionic epic acc pl
@@ -740,8 +735,10 @@
 
 :le:o(
 :wd:o( article  nom masc sg proclitic
+:wd:o) article  nom masc sg proclitic aeolic poetic
 :wd:o(/ge article  nom masc sg proclitic poetic
 :wd:h( article  nom fem sg proclitic
+:wd:h) article  nom fem sg proclitic ionic rare
 :wd:h(/ge article  nom fem sg proclitic poetic
 :wd:a_( article  nom fem sg proclitic doric 
 :wd:to/ article  nom acc neut sg 
@@ -756,11 +753,13 @@
 :wd:toi=n article fem gen/dat dual
 :wd:tou=   article masc/neut gen sg
 :wd:tw=   article masc/neut gen sg doric aeolic
+:wd:tw/   article masc/neut gen sg aeolic poetic
 :wd:toi=o   article masc/neut gen sg epic
 :wd:th=s   article fem gen sg attic epic ionic
 :wd:ta=s   article fem gen sg doric aeolic
 :wd:ta/s   article fem gen sg  aeolic
 :wd:tw=|   article masc/neut dat sg
+:wd:tw/|   article masc/neut dat sg aeolic poetic
 :wd:th=|   article fem dat sg attic epic ionic
 :wd:ta=|   article fem dat sg doric aeolic
 :wd:to/n   article masc acc sg
@@ -833,6 +832,7 @@
 :wd:e(ou=per rel_pron gen sg masc neut epic
 :wd:e(h=sper rel_pron gen sg fem epic
 :wd:e(oi=per rel_pron dat sg masc neut epic
+:wd:w)=nper rel_pron gen pl masc fem neut ionic poetic
 
 :le:o(/ste
 :wd:o(/ste rel_pron attic poetic masc nom voc sg
@@ -938,7 +938,7 @@
 
 :le:ou)/tis
 :wd:ou)/-ti^s pron_adj3 nom sg masc fem
-:wd:ou)/-ti^ pron_adj3 nom voc acc sg neut
+:wd:ou)/-ti^ pron_adj3 nom acc sg neut
 :wd:ou)/tinos   pron_adj3 gen sg
 :wd:ou)/tini   pron_adj3 dat sg
 :wd:ou)/tina   pron_adj3 masc/fem acc sg
@@ -947,7 +947,8 @@
 :wd:ou)ti/noii+n   pron_adj3 gen/dat dual epic
 :wd:ou)/tines   pron_adj3 masc/fem nom/voc pl
 :wd:ou)/tina   pron_adj3 neut nom/voc/acc pl
-:wd:ou)ti/nwn   pron_adj3 gen pl
+:wd:ou)ti/nwn   pron_adj3 masc fem neut gen pl
+:wd:ou)tinw=n   pron_adj3 masc fem neut gen pl
 :wd:ou)/tisin   pron_adj3 dat pl nu_movable
 :wd:ou)/tisi   pron_adj3 dat pl
 :wd:ou)ti/nesin   pron_adj3 dat pl nu_movable poetic
@@ -960,6 +961,7 @@
 
 :le:ou(=tos
 :wd:ou(=tos pron_adj1 nom voc masc sg
+:wd:ou)=tos pron_adj1 nom voc masc sg aeolic
 :wd:au(/th pron_adj1 nom voc fem sg
 :wd:au(/ta pron_adj1 nom voc fem sg doric aeolic
 :wd:au)/th pron_adj1 nom voc fem sg ionic *herodas
@@ -1373,6 +1375,7 @@
 :wd:teu= pron1 2nd sg gen  doric
 :wd:teu pron1 2nd sg gen  doric enclitic
 :wd:teu=s pron1 2nd sg gen  doric
+:wd:teus pron1 2nd sg gen  doric enclitic
 :wd:teou= pron1 2nd sg gen  doric
 :wd:teoi=o pron1 2nd sg gen  epic
 :wd:soi/ pron1 2nd sg dat
@@ -1393,17 +1396,20 @@
 :wd:sfw=in pron1 2nd dual gen dat epic
 :wd:sfw=|n pron1 2nd dual gen dat attic
 :wd:u(mei=s pron1 2nd pl nom 
+:wd:u)mei=s pron1 2nd pl nom ionic rare
 :wd:ou(me/s pron1 2nd pl nom boeotian doric
 :wd:e)sei=s pron1 2nd pl nom late
 :wd:u)/mmes pron1 2nd pl nom aeolic epic
 :wd:u(_me/s pron1 2nd pl nom doric
 :wd:u(mw=n pron1 2nd pl gen
 :wd:u(_me/wn pron1 2nd pl gen doric epic
+:wd:u)me/wn pron1 2nd pl gen ionic rare
 :wd:u(mei/wn pron1 2nd pl gen epic
 :wd:u(mi=n pron1 2nd pl dat
 :wd:u(mi/n pron1 2nd pl dat  poetic
 :wd:u(/min pron1 2nd pl dat  poetic epic
 :wd:u(=min pron1 2nd pl dat  doric
+:wd:u)=min pron1 2nd pl dat  ionic  rare
 :wd:u)mmi/^ pron1 2nd pl dat aeolic epic
 :wd:u)mmi/^n pron1 2nd pl dat aeolic epic
 :wd:u)/mmi^ pron1 2nd pl dat aeolic epic
@@ -1413,6 +1419,7 @@
 :wd:e)sa=s pron1 2nd pl acc late
 :wd:u(_me/ pron1 2nd pl acc doric
 :wd:u(me/as pron1 2nd pl acc epic
+:wd:u)me/as pron1 2nd pl acc ionic rare
 :wd:u)/mme pron1 2nd pl acc epic aeolic
 
 :le:sfei=s
@@ -1442,6 +1449,7 @@
 :wd:sfwe pron3 masc fem dual nom voc acc epic enclitic
 :wd:sfw pron3 masc fem dual nom voc acc enclitic
 :wd:sfea pron3  pl neut ionic *hdt. enclitic
+:wd:ye pron3 pl masc fem acc enclitic
 
 :le:tis
 :wd:tis indef_pron enclitic masc fem nom sg 
@@ -1639,6 +1647,7 @@
 :wd:xei=res   irreg_decl3 fem nom pl
 :wd:xe/res   irreg_decl3 fem nom pl poetic
 :wd:xeirw=n   irreg_decl3 fem gen pl poetic
+:wd:xeire/wn   irreg_decl3 fem gen pl ionic
 :wd:xerw=n   irreg_decl3 fem gen pl
 :wd:xersi/n   irreg_decl3 fem dat pl nu_movable
 :wd:xersi/   irreg_decl3 fem dat pl
@@ -1707,6 +1716,7 @@
 :wd:fre/noii+n   hn_enos fem gen/dat dual epic
 :wd:fre/nes   hn_enos fem nom/voc pl
 :wd:frenw=n   hn_enos fem gen pl
+:wd:fre/nwn   hn_enos fem gen pl aeolic
 :wd:fresi/n   hn_enos fem dat pl nu_movable
 :wd:fresi/   hn_enos fem dat pl
 :wd:fre/nesin   hn_enos fem dat pl nu_movable poetic
