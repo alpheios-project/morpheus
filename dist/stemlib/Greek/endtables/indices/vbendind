@@ -66,7 +66,7 @@ ahsqa ami_aor
 ahsqe ami_aor
 ahte ami_aor
 ahton ami_aor
-a| ami_short aor1 ath_primary aw_fut aw_pr hCs_h perfp_vow
+ai ami_pr ami_short aor1 ath_primary aw_fut aw_pr hCs_h perfp_vow
 aiato ami_pr ami_short aor1
 aien ajw_pr ami_aor ami_pr aor1 ath_h_aor aw_pr
 aih ajw_pr ami_aor ami_pr ath_h_aor aw_pr
@@ -92,7 +92,7 @@ aimeqa ami_aor ami_pr ami_short aor1
 aimes aor1
 aimesqa ami_aor ami_pr ami_short aor1
 aimhn ami_aor ami_pr ami_short aor1
-aimi aor1
+aimi ami_pr aor1
 a|n aw_pr
 ainto ami_aor ami_pr ami_short aor1
 aio ami_aor ami_pr ami_short aor1
@@ -526,8 +526,8 @@ eisqon emi_aor emi_pr evw_pr ew_fut ew_pr
 eisqw evw_pr ew_pr
 eisqwn evw_pr ew_pr
 eisqwsan evw_pr ew_pr
-eissi aor2_pass aor_pass ath_primary emi_aor emi_pr
-eissin aor2_pass aor_pass ath_primary emi_aor emi_pr
+eissi ath_primary emi_aor emi_pr
+eissin ath_primary emi_aor emi_pr
 eiswn aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 eitai evw_pr ew_fut ew_pr
 eite aor2_pass aor_pass emi_aor emi_pr evw_pr ew_fut ew_pr perf_act
@@ -597,15 +597,15 @@ entai emi_pr
 entas aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 ente aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 entes aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
-entesfi aor2_pass aor_pass ath_primary emi_aor emi_pr
-entesfin aor2_pass aor_pass ath_primary emi_aor emi_pr
+entesfi ath_primary emi_aor emi_pr
+entesfin ath_primary emi_aor emi_pr
 entesi aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 entesin aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 entessi aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 entessin aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 enti aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 ento emi_aor emi_pr
-entoiin aor2_pass aor_pass ath_primary emi_aor emi_pr
+entoiin ath_primary emi_aor emi_pr
 entoin aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 entos aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
 entwn aor2_pass aor_pass ath_primary emi_aor emi_pr ew_pr
@@ -2567,8 +2567,24 @@ xmenas perfp_g
 xmenawn perfp_g
 xmene perfp_g
 xmenes perfp_g
+xmenewn perfp_g
+xmenh perfp_g
+xmenhfi perfp_g
+xmenhfin perfp_g
+xmenh| perfp_g
+xmenh|fi perfp_g
+xmenh|fin perfp_g
+xmenh|s perfp_g
+xmenh|si perfp_g
+xmenh|sin perfp_g
+xmenhn perfp_g
+xmenhs perfp_g
+xmenofi perfp_g
+xmenofin perfp_g
 xmenoi perfp_g
+xmenoiin perfp_g
 xmenoin perfp_g
+xmenoio perfp_g
 xmenois perfp_g
 xmenoisi perfp_g
 xmenoisin perfp_g
