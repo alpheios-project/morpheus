@@ -16,6 +16,6 @@ h/twsan aor_pass 3rd pl aor pass imperat attic
 hs@pr_inf_mp aor_pass fut pass inf  
 hs@pr_ind_mp aor_pass fut pass ind
 hs@pr_opt_mp aor_pass fut pass opt
-e@s_sa_n aor_pass aor pass part needs_acc
-e@s_sa_n aor_pass aor pass part aeolic
+e@s_sa_n aor_pass aor pass part suff_acc attic ionic doric
+e@s_sa_n aor_pass aor pass part aeolic ant_acc
 hsomen@adj1 aor_pass fut part pass

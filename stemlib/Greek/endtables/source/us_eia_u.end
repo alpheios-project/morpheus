@@ -11,8 +11,9 @@ e-@decl3 us_eia_u masc neut sg  not nom acc voc sg
 e@decl3 us_eia_u dat gen masc neut
 ea us_eia_u neut nom voc acc pl
 e-w^n us_eia_u masc neut gen pl
-e-@decl3 us_eia_u masc neut dual pl  not nom voc acc masc
+e-@decl3 us_eia_u masc neut dual pl
 e-es us_eia_u masc nom voc pl epic ionic
+e-e us_eia_u masc nom voc dual late
 ees us_eia_u masc nom voc acc pl attic 
 e-as us_eia_u acc pl masc epic ionic
 hos us_eia_u gen sg epic masc neut

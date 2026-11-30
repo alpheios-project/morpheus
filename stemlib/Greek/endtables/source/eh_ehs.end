@@ -1,2 +1,3 @@
-e@decl1 eh_ehs not gen pl
+e@decl1 eh_ehs
 e/-wn eh_ehs gen pl
+#allowing w=n genitive now, was 'not gen pl'
